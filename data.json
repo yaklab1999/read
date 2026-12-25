@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": 1798201150,
+  "updated": 1798226476,
   "categories": [
     {
       "id": "ai",
@@ -834,8 +834,48 @@
           "name": "NHK 経済",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat5.xml",
           "status": "ok",
-          "updated": 1798201147,
+          "updated": 1798226473,
           "articles": [
+            {
+              "title": "ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261226de97918",
+              "summary": "経営再建中の日産自動車に対し、資本提携を含めさらなる関係強化を打診しているホンダが、EV用の電池の分野で連携を検討していることがわかりました。ホンダは今後、日産の株式の取得についても交渉したい考えです…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798215003
+            },
+            {
+              "title": "イケア 外部委託先へ不正アクセス 個人情報288万人分漏えいか",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97901",
+              "summary": "家具や生活雑貨を扱うイケア・ジャパンは商品レビューの管理を委託している会社が不正アクセスを受け、会員の名前やメールアドレスなどおよそ288万人分の個人情報が漏えいした可能性があると発表しました。\n会…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798209720
+            },
+            {
+              "title": "トランプ大統領“半導体の輸出規制強化法案に署名成立させる”",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97312",
+              "summary": "アメリカのトランプ大統領は、中国などへの先端半導体や半導体製造装置の輸出規制を強化する法案に署名し成立させる意向を明らかにしました。中国が強く反発しているほか、法案には、同盟国に対し半導体製造装置の輸…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798208244
+            },
+            {
+              "title": "神戸 食品メーカー「フジッコ」 240万件余の顧客情報流出",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97902",
+              "summary": "神戸市の食品メーカーの「フジッコ」は通販サイトのサーバーが外部から不正アクセスを受けた影響で、保存していたクレジットカード番号の一部など240万件余りの顧客情報が漏えいしたと発表しました。",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798207949
+            },
+            {
+              "title": "2027年度予算案 閣議決定 151兆円超 過去最大 物価高に政治は",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
+              "summary": "弁当に国産牛肉。\n25日に発表された東京23区の消費者物価指数は上昇しました。\n物価高が続く状況に政治はどう対応するのか。\n政府は来年度の予算案を閣議決定。\n151兆円を超え、過去最大となりま…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798204786
+            },
             {
               "title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
               "link": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
@@ -850,7 +890,7 @@
               "summary": "古川デジタル大臣は、オンライン上で行政手続きができる「マイナポータル」のシステムに不正なアクセスがあった影響で、およそ9000人分のマイナンバーを含む、およそ30万人分の個人情報が漏えいした可能性があ…",
               "image": "",
               "source": "NHK 経済",
-              "published": 1798197506
+              "published": 1798197480
             },
             {
               "title": "農水省 管理行き届かない農地の課税を強化へ 農地の集約化促す",
@@ -995,14 +1035,6 @@
               "image": "",
               "source": "NHK 経済",
               "published": 1798166172
-            },
-            {
-              "title": "トランプ大統領“半導体の輸出規制強化法案に署名成立させる”",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97312",
-              "summary": "アメリカのトランプ大統領は、中国などへの先端半導体や半導体製造装置の輸出規制を強化する法案に署名し成立させる意向を明らかにしました。中国が強く反発しているほか、法案には、同盟国に対し半導体製造装置の輸…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798165200
             },
             {
               "title": "11月の有効求人倍率 全国平均1.20倍 前月を0.01ポイント上回る",
@@ -1443,38 +1475,6 @@
               "image": "",
               "source": "NHK 経済",
               "published": 1797934448
-            },
-            {
-              "title": "来年度予算案の編成大詰め 閣僚折衝始まる",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261222de95556",
-              "summary": "大詰めを迎えている来年度予算案の編成作業は22日から片山財務大臣と各大臣による閣僚折衝が始まりました。政府は一般会計の総額を150兆円を超える規模とする方向で調整していて、23日にかけて閣僚間で個別項…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797932640
-            },
-            {
-              "title": "円相場 小幅な値動き 為替介入への警戒感あり慎重な取り引き",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261222de95887",
-              "summary": "22日の東京外国為替市場、円相場は1ドル＝161円台後半での小幅な値動きでした。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797930674
-            },
-            {
-              "title": "アメリカ議会 中国などへの半導体輸出 規制強化の法案可決",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261222de95507",
-              "summary": "アメリカ連邦議会は、中国などへの先端半導体や半導体製造装置の輸出規制を強化する法案を可決しました。\n法案には、同盟国に対し半導体製造装置の輸出規制の強化を求める内容も含まれていて、日本のメーカーにも影…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797929940
-            },
-            {
-              "title": "日経平均株価 値下がり 半導体関連銘柄を中心に売り注文",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261222de95567",
-              "summary": "22日の東京株式市場、半導体関連の銘柄を中心に売り注文が出て、日経平均株価は値下がりしました。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797923599
             }
           ]
         },
@@ -1969,8 +1969,16 @@
           "name": "Motor1 Industry",
           "url": "https://www.motor1.com/rss/category/industry/",
           "status": "ok",
-          "updated": 1798172927,
+          "updated": 1798226473,
           "articles": [
+            {
+              "title": "GM And Toyota Head For A Tight Sales Race As 2026 Comes To A Close",
+              "link": "https://www.motor1.com/news/820047/gm-toyota-q4-sales-gap/",
+              "summary": "Cox Automotive forecasts a sub-6,000 unit edge for General Motors as US new-vehicle sales slip 1.6 percent for 2026.",
+              "image": "",
+              "source": "Motor1 Industry",
+              "published": 1798200000
+            },
             {
               "title": "Court Dismisses JLR Lawsuit Against BYD In Legal Battle Over Ti 7 SUV",
               "link": "https://www.motor1.com/news/819998/jaguar-land-rover-byd-ti7/",
@@ -2122,14 +2130,6 @@
               "image": "",
               "source": "Motor1 Industry",
               "published": 1797240600
-            },
-            {
-              "title": "Volvo CEO Warns Employees Situation Is 'Critical' Ahead Of Today’s Staff Meeting",
-              "link": "https://www.motor1.com/news/818667/volvo-warns-employees-critical-situation/",
-              "summary": "Hakan Samuelsson reportedly told employees the automaker must quickly strengthen its cost-cutting plan.",
-              "image": "",
-              "source": "Motor1 Industry",
-              "published": 1797231615
             }
           ]
         }
@@ -3493,7 +3493,7 @@
           "name": "designboom",
           "url": "https://www.designboom.com/feed/",
           "status": "ok",
-          "updated": 1798201148,
+          "updated": 1798226474,
           "articles": [
             {
               "title": "inside a french chapel, wooden automata set silk in motion to reveal the invisible language of air",
@@ -3510,6 +3510,14 @@
               "image": "https://www.designboom.com/wp-content/uploads/2026/12/christmas-gift.hut-ulf-mejergren-architects-uma-sweden-designboom-700-500x400-22b08q85r638.jpg",
               "source": "designboom",
               "published": 1798183540
+            },
+            {
+              "title": "200 illuminated bubbles form inflatable canopy suspended above eindhoven square",
+              "link": "https://www.designboom.com/art/200-illuminated-bubbles-inflatable-canopy-suspended-eindhoven-square-bubbelbath/",
+              "summary": "playing with surreal shifts in scale, the light installation places visitors beneath a giant, glowing bubble bath overhead.\nThe post 200 illuminated bubbles form inflatable canopy suspended above eindhoven square appeared first on designboom.",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/glow-eindhoven-studio-koen-steger-atelier-hendriksen-bubbelbath-light-installation-designboom-700-500x400-22b08q85r087.jpg",
+              "source": "designboom",
+              "published": 1798182331
             },
             {
               "title": "TOP 10 public spaces of 2026",
@@ -3566,14 +3574,6 @@
               "image": "https://www.designboom.com/wp-content/uploads/2026/12/hong-kong-design-centre-designboom-700-1-500x400-22b08q85r109.jpg",
               "source": "designboom",
               "published": 1798018224
-            },
-            {
-              "title": "TOP 10 fashion design moments of 2026",
-              "link": "https://www.designboom.com/design/top-10-fashion-design-moments-2026/",
-              "summary": "from a closed-loop breaking wave in paris to dresses wired with 2,000 E Ink scales, we look back at the ten fashion moments that stood out in 2026.\nThe post TOP 10 fashion design moments of 2026 appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/giant-flowers-twisting-vines-bureau-betak-enchanted-garden-chanel-designboom-700-2-500x400-22b08q85r744.jpg",
-              "source": "designboom",
-              "published": 1797975335
             }
           ]
         }
@@ -3588,8 +3588,32 @@
           "name": "CoinPost",
           "url": "https://coinpost.jp/?feed=rss2",
           "status": "ok",
-          "updated": 1798201148,
+          "updated": 1798226475,
           "articles": [
+            {
+              "title": "ビットコイン、市場全体の含み損が21日連続＝アナリスト",
+              "link": "https://coinpost.jp/?p=753877",
+              "summary": "オンチェーンアナリストのアクセル・アドラーJr.氏は25日、ビットコイン市場全体の含み損を示すMVRV Zスコアのマイナスが21日続いたと分析した。24日終値は4万9,213ドルで、短期保有者の実現価格を19.9％下回る。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798205417
+            },
+            {
+              "title": "コインベース、130億円相当のハッキング疑惑で自社資金の盗難認める",
+              "link": "https://coinpost.jp/?p=753893",
+              "summary": "米仮想通貨取引所大手コインベースが、不具合の悪用による自社資金の盗難を認めた。約8,000万ドルの引き出しでハッキング疑惑が浮上していたが、被害額は「少額」とし、顧客資産に影響はないと説明した。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798204855
+            },
+            {
+              "title": "ヘイズ氏、ビットコイン最大9万ドルへ反発も 仮想通貨の冬は続くと予想",
+              "link": "https://coinpost.jp/?p=753808",
+              "summary": "アーサー・ヘイズ氏は、ビットコインが2027年第1四半期に7万から8万ドル、場合によっては9万ドルまで反発する可能性があると述べた。FRBの短期国債購入を根拠に挙げる一方、AIバブル崩壊時は仮想通貨も急落すると警告した。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798203636
+            },
             {
               "title": "機関12社の2026年ビットコイン・仮想通貨予測の結果、的中率47％",
               "link": "https://coinpost.jp/?p=753656",
@@ -3693,30 +3717,6 @@
               "image": "",
               "source": "CoinPost",
               "published": 1798158957
-            },
-            {
-              "title": "ビットコイン、現物買い主導で5万ドルに迫る メジャーSQの需給に注目｜仮想NISHI",
-              "link": "https://coinpost.jp/?p=753671",
-              "summary": "仮想通貨ビットコインは25日未明に心理的節目の5万ドル近くまで上昇し、執筆時点では4万8,800ドル付近で推移している。今回の反発局面では、現物市場の取引高の増加に加え、先物市場におけるショートポジションの強制決済に伴う買い戻しが上昇に寄与したとみられる。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798156832
-            },
-            {
-              "title": "ビットコインや銀行の暗号技術SHA-256、簡略版が突破されるも完全版に影響なし",
-              "link": "https://coinpost.jp/?p=753659",
-              "summary": "ビットコインが使う暗号技術SHA-256で、全64段階の計算を42段階に減らした簡略版が突破された。異なるデータから同じ計算結果が出る例が見つかったもので、論文は仮想通貨ビットコインも使う完全版には影響しないとしている。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798153559
-            },
-            {
-              "title": "バイナンス、量子対策で1週間に50万BTCを移動、リスクのある保有分は21％まで減少",
-              "link": "https://coinpost.jp/?p=753638",
-              "summary": "仮想通貨取引所大手バイナンスが、量子コンピュータの脅威に備え、6日から12日にかけて50万6,000BTCを新しいアドレスへ移した。公開鍵が露出した使い回しのアドレスに置かれた割合は、3週間足らずで保有分の81％から21％に下がった。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798152036
             }
           ]
         },
@@ -3724,8 +3724,16 @@
           "name": "Cointelegraph Japan",
           "url": "https://jp.cointelegraph.com/rss",
           "status": "ok",
-          "updated": 1798201148,
+          "updated": 1798226474,
           "articles": [
+            {
+              "title": "匿名の投稿からAIが338人中226人の身元を特定 10年前の写真も見直すべきか、プライバシーを揺るがす5つの事例",
+              "link": "https://cointelegraph.jp/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "名前を伏せた投稿も、位置情報を消した写真も、公開した当時と今では読み取れる情報が違う。暗号資産の保有者にとっても切実な5つの事例を追った。専門家が警戒するのは、AIが間違えた時の危うさだ。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798201260
+            },
             {
               "title": "米通貨監督庁、ステーブルコイン発行の資金要件を再検討 運営費12カ月分の確保、業界は広告費の除外を要望",
               "link": "https://cointelegraph.jp/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3957,14 +3965,6 @@
               "image": "",
               "source": "Cointelegraph Japan",
               "published": 1798066260
-            },
-            {
-              "title": "ビットコイン、23日に一時4万9000ドル突破 Claudeが量子攻撃への備えを検証、ジーキャッシュは19％超上昇",
-              "link": "https://cointelegraph.jp/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "アンソロピックがビットコインの予備署名案を検証した結果を公表。ビットコインは上げ幅を縮めた後も前日比5.7％高を保ち、ジーキャッシュは時価総額上位100銘柄で上昇率トップに立った。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798063380
             }
           ]
         }
@@ -3979,8 +3979,48 @@
           "name": "NHK 国際",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
           "status": "ok",
-          "updated": 1798201148,
+          "updated": 1798226474,
           "articles": [
+            {
+              "title": "キーウでクリスマスのパレード「平穏な時間を最大限楽しむ」",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261226de97937",
+              "summary": "ロシアとの一時的な停戦が2日目を迎えたウクライナの首都キーウでは伝統的な装いでクリスマスを祝うパレードが行われ、市民の間からはつかの間の停戦を喜ぶ声が聞かれました。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798218925
+            },
+            {
+              "title": "ローマ教皇 ウクライナ民間人の犠牲増加など懸念 平和実現訴え",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261226de97932",
+              "summary": "ローマ教皇レオ14世はクリスマスのメッセージで、ロシアによる軍事侵攻が続くウクライナや世界各地で続く紛争に言及したうえで、「力による支配ではなく法の力を信じる人々に感謝する」と述べ、平和の実現を訴えま…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798218479
+            },
+            {
+              "title": "ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261226de97918",
+              "summary": "経営再建中の日産自動車に対し、資本提携を含めさらなる関係強化を打診しているホンダが、EV用の電池の分野で連携を検討していることがわかりました。ホンダは今後、日産の株式の取得についても交渉したい考えです…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798215003
+            },
+            {
+              "title": "茂木外相 韓国外相と電話会談“首脳会談で具体的成果を”",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97916",
+              "summary": "茂木外務大臣と韓国のイム・ウンスン（任雄淳）外相による初めての電話会談が行われ、日韓関係を安定的に発展させる重要性を共有するとともに、1月に行う方向となっている首脳会談で具体的な成果を出せるよう調整を…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798214227
+            },
+            {
+              "title": "トランプ大統領“半導体の輸出規制強化法案に署名成立させる”",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97312",
+              "summary": "アメリカのトランプ大統領は、中国などへの先端半導体や半導体製造装置の輸出規制を強化する法案に署名し成立させる意向を明らかにしました。中国が強く反発しているほか、法案には、同盟国に対し半導体製造装置の輸…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798208244
+            },
             {
               "title": "北京 冬でも楽しみたい 中国伝統の「夏の音」",
               "link": "https://news.web.nhk/newsweb/na/nd-20261218de93957",
@@ -4028,14 +4068,6 @@
               "image": "",
               "source": "NHK 国際",
               "published": 1798165724
-            },
-            {
-              "title": "トランプ大統領“半導体の輸出規制強化法案に署名成立させる”",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97312",
-              "summary": "アメリカのトランプ大統領は、中国などへの先端半導体や半導体製造装置の輸出規制を強化する法案に署名し成立させる意向を明らかにしました。中国が強く反発しているほか、法案には、同盟国に対し半導体製造装置の輸…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798165200
             },
             {
               "title": "米国防総省が新サイバー戦略 対中抑止や民間企業活用を重視",
@@ -4468,22 +4500,6 @@
               "image": "",
               "source": "NHK 国際",
               "published": 1797901140
-            },
-            {
-              "title": "ウクライナ インフラへの攻撃相次ぐ中 公共交通機関を無料に",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261222de95429",
-              "summary": "ウクライナ各地で橋などのインフラにロシア軍の攻撃が相次ぐ中、公共交通機関を無料にする措置が首都キーウなどで始まりました。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1797885989
-            },
-            {
-              "title": "イラン 平日に再び政府機関を閉鎖 攻撃で燃料不足が深刻化",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261222de95430",
-              "summary": "アメリカとイスラエルによる攻撃などで燃料不足が深刻化するイランでは、政府が再び平日に政府機関などを閉鎖する措置をとり、エネルギーの節約を呼びかける事態となっています。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1797885301
             }
           ]
         },
@@ -4491,23 +4507,39 @@
           "name": "BBC World",
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
           "status": "ok",
-          "updated": 1798201148,
+          "updated": 1798226474,
           "articles": [
+            {
+              "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+              "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+              "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798214940
+            },
+            {
+              "title": "Why are tensions high between the US and Cuba right now?",
+              "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+              "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798210553
+            },
+            {
+              "title": "China warns of global economic chaos over US chip law",
+              "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+              "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798207280
+            },
             {
               "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
               "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
               "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
               "image": "",
               "source": "BBC World",
-              "published": 1798200592
-            },
-            {
-              "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-              "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-              "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798161675
+              "published": 1798203828
             },
             {
               "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
@@ -5066,8 +5098,24 @@
           "name": "gamebiz",
           "url": "https://gamebiz.jp/feed.rss",
           "status": "ok",
-          "updated": 1798201149,
+          "updated": 1798226475,
           "articles": [
+            {
+              "title": "U-NEXTと円谷プロ、配信とイベントでパートナーシップ連携…ウルトラマン60周年にあわせイベント独占ライブ配信や配信作品を順次拡大",
+              "link": "https://gamebiz.jp/news/437273",
+              "summary": "U-NEXTが運営する動画配信サービス「U-NEXT」は、円谷プロダクションと配信およびイベント領域でパートナーシップ連携を締結した。本連携により、『ウルトラマン』シリーズをはじめとする円谷プロダクション作品150タイトル以上を順次追加配信するほか、2027年1月上旬にはサービス内に「特撮」ジャンルを新設し、イベントの独占ライブ配信やキッズジャンルとの連携強化などを展開する。\n1966年の…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798212000
+            },
+            {
+              "title": "UMURO、刀で鬼の大群を斬り開くサバイバー系ローグライト『Soulburst Survivors: Slayer of the Demons』を27年1月15日にリリース",
+              "link": "https://gamebiz.jp/news/437272",
+              "summary": "UMUROは、大正時代風の妖怪と鬼があふれる世界を舞台にしたハックアンドスラッシュ・サバイバー系ローグライト『Soulburst Survivors: Slayer of the Demons』を、2027年1月15日にNintendo Switch(ニンテンドーeショップ)で配信する。価格は1,599円(税込)で、Nintendo Switch 2でのプレイにも対応している。\n本作は、黄…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798210740
+            },
             {
               "title": "コーエーテクモゲームス、『Winning Post DREAMS』を使った「有馬記念」シミュレーション映像を公開",
               "link": "https://gamebiz.jp/news/437269",
@@ -5211,22 +5259,6 @@
               "image": "",
               "source": "gamebiz",
               "published": 1798184760
-            },
-            {
-              "title": "BOIの品質最優先のものづくりを支える人材戦略 専門性と創造性を発揮できる開発組織の構築へ",
-              "link": "https://gamebiz.jp/news/437224",
-              "summary": "バンク・オブ・イノベーション(BOI)<4393>の経営戦略と人材戦略には、一貫した考え方が見て取れる。企業理念として掲げる「世界で一番『思い出』をつくるエンターテイメント企業」の実現に向け、品質を最優先するものづくりを事業戦略の中心に据え、その実現を担う専門人材の確保・育成・定着を進めている。\n同社の特徴は、単に人材の採用や育成を強化するのではなく、どのようなサービスを生み出したいのかと…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798183680
-            },
-            {
-              "title": "オルトプラスHD、ジーイエットを割当先とする新株式の発行と第13回～第15回新株予約権の発行に関する払込みが完了",
-              "link": "https://gamebiz.jp/news/437253",
-              "summary": "オルトプラスホールディングス<3672>は、本日（12月25日）、11月12日付で発表したジーイエットを割当先とする第三者割当による新株式の発行と、G Future Fund1号投資事業有限責任組合（Gファンド）およびEVO FUNDを割当先とする第13回～第15回新株予約権の発行に関する払込みが完了したことを確認したと発表した。\n調達された金額は、新株式の払込金額の総額690…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798182120
             }
           ]
         },
