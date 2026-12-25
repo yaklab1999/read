@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf9f6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="READ">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src https: data:; connect-src https:; base-uri 'none'; form-action 'none'">
+<title>READ — Personal News</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg:#faf9f6; --surface:#fff; --ink:#20221f; --muted:#71736e;
+  --line:#e3e2dd; --accent:#3d6352; --soft:#e9eee8; --danger:#9c5a24;
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans",sans-serif;
+}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#151714;--surface:#1c1f1b;--ink:#efefea;--muted:#a3a79d;
+  --line:#333831;--accent:#b0d3b4;--soft:#29392e;--danger:#e1aa72}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);-webkit-text-size-adjust:100%}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.shell{max-width:960px;margin:auto;padding:0 22px calc(36px + env(safe-area-inset-bottom))}
+.masthead{display:flex;justify-content:space-between;align-items:center;gap:12px;
+  padding:calc(22px + env(safe-area-inset-top)) 0 16px;border-bottom:1px solid var(--line)}
+.brand{font-size:32px;font-weight:850;letter-spacing:-2.3px;line-height:1}
+.brand small{display:block;font-size:10px;font-weight:600;letter-spacing:1.2px;color:var(--muted);margin-top:6px}
+.icon-button{border:1px solid var(--line);background:var(--surface);border-radius:50%;
+  height:44px;width:44px;font-size:23px;display:grid;place-items:center}
+.icon-button:disabled{opacity:.45;cursor:wait}
+.nav{display:flex;gap:8px;flex-wrap:wrap;padding:16px 0 19px}
+.tab{flex:0 0 auto;min-height:42px;background:var(--surface);border:1px solid var(--line);
+  padding:9px 14px;border-radius:8px;white-space:nowrap;font-size:12px;font-weight:650}
+.tab[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;
+  margin:0 0 13px}
+h1{font-size:clamp(21px,4vw,30px);line-height:1.3;margin:0 0 5px;letter-spacing:-.045em}
+.status{font-size:12px;color:var(--muted);line-height:1.5}
+.switch{display:flex;gap:4px;padding:3px;border:1px solid var(--line);border-radius:9px;
+  background:var(--surface);flex-shrink:0}
+.switch button{border:0;background:transparent;color:var(--muted);border-radius:6px;
+  min-height:36px;padding:6px 11px;font-size:12px;font-weight:650}
+.switch button[aria-pressed=true]{background:var(--soft);color:var(--ink)}
+.notice{font-size:12px;color:var(--danger);line-height:1.6;margin:0 0 12px}
+.list{border-top:1px solid var(--line)}
+.article{border-bottom:1px solid var(--line);min-width:0;overflow:hidden}
+.article-head{width:100%;display:flex;align-items:center;gap:13px;text-align:left;
+  padding:17px 1px;background:transparent;border:0}
+.article-head:active{opacity:.7}
+.article-head>div:not(.thumb){flex:1;min-width:0}
+.meta{display:flex;align-items:center;flex-wrap:wrap;gap:5px 9px;margin-bottom:7px;
+  font-size:11px;font-weight:550;color:var(--muted)}
+.meta .source{color:var(--accent);font-weight:750}
+.article-title{font-weight:650;font-size:16px;line-height:1.5;letter-spacing:-.018em;
+  margin:0;overflow-wrap:anywhere}
+.article.read .article-title{color:var(--muted);font-weight:550}
+.article.read.open .article-title{color:var(--ink)}
+.chevron{font-size:22px;font-weight:400;color:var(--muted);flex:none;line-height:1;transition:transform .15s}
+.article.open .chevron{transform:rotate(90deg)}
+.thumb{width:112px;height:84px;flex:0 0 112px;border-radius:7px;background:var(--soft);
+  overflow:hidden;display:grid;place-items:center;color:var(--muted);font-size:10px}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.details{padding:0 18px 19px 1px}
+.details[hidden]{display:none}
+.summary{font-size:15px;line-height:1.85;white-space:pre-line;overflow-wrap:anywhere;margin:0 0 16px}
+.original{display:inline-flex;align-items:center;gap:5px;min-height:44px;border:1px solid var(--line);
+  padding:10px 13px;color:var(--accent);background:var(--surface);border-radius:8px;
+  font-size:13px;font-weight:700;text-decoration:none}
+.empty{color:var(--muted);padding:38px 12px;line-height:1.7;text-align:center;font-size:14px}
+.sources{margin-top:25px;color:var(--muted);font-size:12px;line-height:1.8}
+.sources summary{padding:10px 0;cursor:pointer}
+.sources a{color:var(--accent);overflow-wrap:anywhere}
+@media(min-width:740px){
+  .visual-list{display:grid;grid-template-columns:1fr 1fr;column-gap:22px;align-items:start}
+  .visual-list .article-head{align-items:flex-start}
+  .visual-list .thumb{width:145px;height:109px;flex-basis:145px}
+}
+@media(max-width:600px){
+  .shell{padding-left:16px;padding-right:16px}
+  .masthead{padding-bottom:13px}
+  .nav{display:grid;grid-auto-flow:column;grid-template-rows:repeat(2,42px);
+    grid-template-columns:none;grid-auto-columns:max-content;overflow-x:auto;
+    margin:0 -16px;padding:12px 16px 16px;scrollbar-width:none;gap:7px}
+  .nav::-webkit-scrollbar{display:none}
+  .tab{padding:8px 11px;font-size:12px}
+  .article-head{padding:16px 0;gap:10px}
+  .article-title{font-size:15px}
+  .section-head{align-items:center}
+  .switch button{padding:5px 8px}
+  .thumb{width:104px;height:83px;flex-basis:104px}
+  .details{padding:0 0 17px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="masthead">
+    <div class="brand">READ<small>PERSONAL NEWS</small></div>
+    <button id="refresh" class="icon-button" aria-label="最新のRSSを取得" title="更新">↻</button>
+  </header>
+  <nav id="nav" class="nav" aria-label="ニュースカテゴリ"></nav>
+  <main>
+    <div class="section-head">
+      <div>
+        <h1 id="heading">ニュース</h1>
+        <div id="status" class="status" role="status" aria-live="polite">RSSを取得中…</div>
+      </div>
+      <div class="switch" aria-label="表示切替">
+        <button id="all" aria-pressed="true">すべて</button>
+        <button id="unread" aria-pressed="false">未読</button>
+      </div>
+    </div>
+    <div id="notice" class="notice" role="status" hidden></div>
+    <div id="articles" class="list" aria-busy="true"></div>
+    <details class="sources">
+      <summary>このカテゴリのRSS配信元</summary>
+      <div id="sources"></div>
+    </details>
+  </main>
+</div>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const el = (tag, className, text) => {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+};
+function getLocal(key, fallback) {
+  try { return JSON.parse(localStorage.getItem(key)) ?? fallback; }
+  catch { return fallback; }
+}
+function setLocal(key, value) {
+  try { localStorage.setItem(key, JSON.stringify(value)); } catch {}
+}
+const categories = [
+  {
+    "id": "ai",
+    "label": "AI",
+    "visual": false,
+    "sources": [
+      {
+        "name": "ITmedia AI＋",
+        "url": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml"
+      },
+      {
+        "name": "OpenAI News",
+        "url": "https://openai.com/news/rss.xml"
+      }
+    ]
+  },
+  {
+    "id": "economy",
+    "label": "経済",
+    "visual": false,
+    "sources": [
+      {
+        "name": "NHK 経済",
+        "url": "https://news.web.nhk/n-data/conf/na/rss/cat5.xml"
+      },
+      {
+        "name": "BBC Business",
+        "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
+      }
+    ]
+  },
+  {
+    "id": "auto-industry",
+    "label": "自動車業界ニュース",
+    "visual": false,
+    "sources": [
+      {
+        "name": "レスポンス",
+        "url": "https://response.jp/rss/index.rdf",
+        "filter": "業界|企業|経営|業績|決算|販売台数|生産|工場|投資|提携|協業|買収|事業|市場|供給|政策|規制|関税|自動車メーカー|部品|サプライ"
+      },
+      {
+        "name": "Motor1 Industry",
+        "url": "https://www.motor1.com/rss/category/industry/"
+      }
+    ]
+  },
+  {
+    "id": "car-design",
+    "label": "カーデザイン業界ニュース",
+    "visual": true,
+    "sources": [
+      {
+        "name": "Auto & Design",
+        "url": "https://autodesignmagazine.com/en/feed/"
+      },
+      {
+        "name": "Motor1 Design",
+        "url": "https://www.motor1.com/rss/category/design/"
+      }
+    ]
+  },
+  {
+    "id": "new-cars",
+    "label": "新車情報",
+    "visual": false,
+    "sources": [
+      {
+        "name": "Car Watch",
+        "url": "https://car.watch.impress.co.jp/data/rss/1.0/car/feed.rdf",
+        "filter": "新型|新車|新モデル|発表|発売|初公開|改良|マイナーチェンジ|受注|コンセプト|モデルチェンジ|世界初|予約"
+      },
+      {
+        "name": "Motor1 Official",
+        "url": "https://www.motor1.com/rss/category/official/"
+      }
+    ]
+  },
+  {
+    "id": "auto-tech",
+    "label": "自動車新技術情報",
+    "visual": false,
+    "sources": [
+      {
+        "name": "MONOist オートモーティブ",
+        "url": "https://rss.itmedia.co.jp/rss/2.0/mn_carele.xml"
+      },
+      {
+        "name": "Motor1 Technology",
+        "url": "https://www.motor1.com/rss/category/technology/"
+      }
+    ]
+  },
+  {
+    "id": "creative",
+    "label": "デザイン・クリエイティブ情報",
+    "visual": true,
+    "sources": [
+      {
+        "name": "JDN",
+        "url": "https://www.japandesign.ne.jp/feed/"
+      },
+      {
+        "name": "AXIS",
+        "url": "https://www.axismag.jp/feed/"
+      },
+      {
+        "name": "designboom",
+        "url": "https://www.designboom.com/feed/"
+      }
+    ]
+  },
+  {
+    "id": "crypto",
+    "label": "仮想通貨",
+    "visual": false,
+    "sources": [
+      {
+        "name": "CoinPost",
+        "url": "https://coinpost.jp/?feed=rss2"
+      },
+      {
+        "name": "Cointelegraph Japan",
+        "url": "https://jp.cointelegraph.com/rss"
+      }
+    ]
+  },
+  {
+    "id": "geopolitics",
+    "label": "地政学",
+    "visual": false,
+    "sources": [
+      {
+        "name": "NHK 国際",
+        "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
+        "filter": "外交|安全保障|戦争|紛争|軍|停戦|制裁|関税|国際|首脳|外交|選挙|政権|原油|領土|資源|関係|中東|ウクライナ|ロシア|中国|台湾|米国|アメリカ|イラン|イスラエル|北朝鮮"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "filter": "war|military|diploma|sanction|tariff|trade|president|government|election|minister|ceasefire|attack|conflict|israel|gaza|iran|ukraine|russia|china|taiwan|korea|nato|border|security|oil"
+      }
+    ]
+  },
+  {
+    "id": "games",
+    "label": "ゲームおよびゲーム業界",
+    "visual": false,
+    "sources": [
+      {
+        "name": "AUTOMATON",
+        "url": "https://automaton-media.com/feed/"
+      },
+      {
+        "name": "gamebiz",
+        "url": "https://gamebiz.jp/feed.rss"
+      },
+      {
+        "name": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/feed/news"
+      }
+    ]
+  }
+];
+let category = getLocal("read-category", "ai");
+let read = new Set(getLocal("read-articles", []));
+let onlyUnread = false, payload = null, requestId = 0, currentOpen = null;
+
+const dateFormat = new Intl.DateTimeFormat("ja-JP", {
+  month:"numeric", day:"numeric", hour:"2-digit", minute:"2-digit", hour12:false
+});
+function formatDate(seconds) {
+  return seconds ? dateFormat.format(new Date(seconds * 1000)) : "日時不明";
+}
+function webURL(raw) {
+  try { const u = new URL(raw); return ["http:","https:"].includes(u.protocol) ? u.href : ""; }
+  catch { return ""; }
+}
+// RSS集約エンジン：公開フィードだけを取得。APIキー・サーバー不要。
+const CACHE_TTL = 5 * 60 * 1000;
+const MAX_BYTES = 8 * 1024 * 1024;
+const MAX_PER_FEED = 80, MAX_ARTICLES = 100;
+const CACHE_PREFIX = "read-feed-v2:";
+const feedMemory = new Map(), pending = new Map(), cooldown = new Map();
+const XML_NS = "http://www.w3.org/XML/1998/namespace";
+
+// 生XMLを維持できる公開プロキシを優先。HTTPエラー、CORSエラー、
+// タイムアウト、XML/JSON解析失敗で次の独立経路へ切り替える。
+const ROUTES = [
+  {name:"Hexlet AllOrigins", type:"xml", timeout:9000,
+    url:u=>"https://allorigins.hexlet.app/raw?url="+encodeURIComponent(u)},
+  {name:"rss2json", type:"json", timeout:9000,
+    url:u=>"https://api.rss2json.com/v1/api.json?rss_url="+encodeURIComponent(u)},
+  {name:"AllOrigins", type:"xml", timeout:7000,
+    url:u=>"https://api.allorigins.win/raw?url="+encodeURIComponent(u)},
+  {name:"直接取得", type:"xml", timeout:6000, url:u=>u}
+];
+
+function safeURL(raw, base) {
+  if (typeof raw !== "string" || !raw.trim()) return "";
+  try {
+    const u = new URL(raw.trim(), base);
+    if (!["http:","https:"].includes(u.protocol) || u.username || u.password) return "";
+    return u.href;
+  } catch { return ""; }
+}
+function safeImage(raw, base) {
+  if (!raw || /pixel|spacer|tracking|beacon|gravatar|\/ads?\//i.test(raw)) return "";
+  const url = safeURL(raw,base);
+  if (!url) return "";
+  // GitHub PagesはHTTPSなので、混在コンテンツを発生させない。
+  const parsed = new URL(url);
+  if (parsed.protocol === "http:") parsed.protocol = "https:";
+  return parsed.href;
+}
+function smallImage(node) {
+  return ["width","height"].some(k=>{
+    const v=node.getAttribute(k); return v && /^\d+$/.test(v) && +v < 40;
+  });
+}
+function htmlParts(raw) {
+  // templateの内容は不活性。外部のHTMLを実際の画面に挿入しない。
+  const template = document.createElement("template");
+  template.innerHTML = String(raw || "");
+  const lines = [], images=[];
+  const skip = new Set(["SCRIPT","STYLE","IFRAME","OBJECT","NOSCRIPT","SVG","VIDEO","AUDIO","FORM","TEMPLATE","EMBED"]);
+  const blocks = new Set(["P","DIV","BR","LI","H1","H2","H3","BLOCKQUOTE","SECTION","ARTICLE","TR"]);
+  function walk(node) {
+    if (node.nodeType === 3) { lines.push(node.nodeValue); return; }
+    if (node.nodeType === 1) {
+      const tag=node.tagName.toUpperCase();
+      if (skip.has(tag)) return;
+      if (blocks.has(tag)) lines.push("\n");
+      if (tag === "IMG" && !smallImage(node)) {
+        const src = node.getAttribute("data-src") || node.getAttribute("data-lazy-src") || node.getAttribute("src");
+        if (src) images.push(src);
+      }
+      for (const child of node.childNodes) walk(child);
+      if (blocks.has(tag)) lines.push("\n");
+    } else if (node.nodeType === 11) {
+      for (const child of node.childNodes) walk(child);
+    }
+  }
+  walk(template.content);
+  return {text:lines.join("").split(/\r?\n/).map(x=>x.replace(/\s+/g," ").trim()).filter(Boolean).join("\n"),images};
+}
+const localName = node => (node.localName || node.nodeName || "").split(":").pop();
+const kids = (node,...names)=>Array.from(node.children || []).filter(x=>names.includes(localName(x)));
+function nodeText(node) {
+  if (!node) return "";
+  if (!node.children.length) return node.textContent || "";
+  return Array.from(node.childNodes).map(x=>x.nodeType === 3 || x.nodeType === 4
+    ? x.nodeValue : new XMLSerializer().serializeToString(x)).join("");
+}
+function val(node,...names) {
+  for (const name of names) {
+    for (const child of kids(node,name)) {
+      const v=nodeText(child).trim(); if(v) return v;
+    }
+  }
+  return "";
+}
+function parseDate(raw) {
+  if (!raw) return 0;
+  let v=String(raw).trim();
+  // rss2jsonの時刻はUTC（タイムゾーン省略の形式）。
+  if (/^\d{4}-\d{2}-\d{2}[ T]\d{2}:\d{2}:\d{2}(?:\.\d+)?$/.test(v)) {
+    v=v.replace(" ","T")+"Z";
+  }
+  const ms=Date.parse(v);
+  return Number.isFinite(ms) ? ms/1000 : 0;
+}
+function isSponsored(title,tags) {
+  return /^\s*(?:[【\[（(]\s*(?:PR|広告|AD|Sponsored|求人情報)\s*[】\]）)]|(?:PR|広告|Sponsored)\s*[:：])/i.test(title)
+    || tags.some(t=>/^(?:PR|広告|Sponsored|Advertisement|Advertorial|求人情報)$/i.test(String(t).trim()));
+}
+function normalizeArticle({title,link,description,content,date,tags,images,source,base,visual}) {
+  title=htmlParts(title).text.replace(/\n/g," ");
+  link=safeURL(link,base);
+  if (!title || !link || isSponsored(title,tags || [])) return null;
+  const first=htmlParts(description || content || "");
+  const second=visual && description && content ? htmlParts(content) : {images:[]};
+  let summary=first.text;
+  if (summary.length>1800) summary=summary.slice(0,1800).trimEnd()+"…";
+  let image="";
+  if (visual) {
+    for (const candidate of [...(images || []),...first.images,...second.images]) {
+      image=safeImage(candidate,link);
+      if (image) break;
+    }
+  }
+  return {title,link,summary,image,source,published:parseDate(date)};
+}
+function parseXML(text, spec, visual) {
+  if (/<!DOCTYPE/i.test(text)) throw new Error("DOCTYPE付きRSS");
+  const doc=new DOMParser().parseFromString(text,"application/xml");
+  if (doc.getElementsByTagName("parsererror").length || !doc.documentElement ||
+      !["rss","rdf","feed"].includes(localName(doc.documentElement).toLowerCase())) {
+    throw new Error("RSS/Atomではありません");
+  }
+  const entries=Array.from(doc.querySelectorAll("*")).filter(n=>["item","entry"].includes(localName(n)));
+  const articles=[];
+  // 大規模フィード（OpenAIなど）も日時を先に並べ、最新80本だけ解析。
+  const ordered=entries.map(item=>({item,date:val(item,"pubDate","published","date","updated")}))
+    .sort((a,b)=>parseDate(b.date)-parseDate(a.date));
+  for (const {item,date} of ordered) {
+    let base=spec.url;
+    // xml:base（祖先の指定も継承）を使うAtomフィードに対応。
+    const ancestors=[]; for(let n=item;n&&n.nodeType===1;n=n.parentElement) ancestors.unshift(n);
+    for (const n of ancestors) {
+      base=safeURL(n.getAttributeNS(XML_NS,"base"),base)||base;
+    }
+    let link="";
+    for (const node of kids(item,"link")) {
+      if ((node.getAttribute("rel")||"alternate")==="alternate") {
+        link=safeURL(node.getAttribute("href")||node.textContent,base);
+        if (link) break;
+      }
+    }
+    if (!link) continue;
+    const images=[];
+    if (visual) {
+      for (const node of item.querySelectorAll("*")) {
+        const n=localName(node), u=node.getAttribute("url")||node.getAttribute("href")||"";
+        if (smallImage(node)) continue;
+        if (n==="thumbnail" || (["content","enclosure"].includes(n) &&
+          (node.getAttribute("medium")==="image" || (node.getAttribute("type")||"").startsWith("image/") ||
+            /\.(?:jpe?g|png|webp|gif|avif)(?:[?#]|$)/i.test(u)))) {
+          if (u) images.push(u);
+        } else if (n==="image") {
+          const img=u||val(node,"url"); if(img) images.push(img);
+        }
+      }
+    }
+    const a=normalizeArticle({
+      title:val(item,"title"),link,description:val(item,"description","summary"),
+      content:val(item,"encoded","content"),date,
+      tags:kids(item,"category").map(x=>x.getAttribute("term")||x.textContent),
+      images,source:spec.name,base,visual
+    });
+    if(a) articles.push(a);
+    if(articles.length>=MAX_PER_FEED)break;
+  }
+  // XMLアイテムが存在するのに全てリンク不明なら、別経路を試す。
+  if(entries.length && !articles.length) throw new Error("有効な記事なし");
+  return articles.sort((a,b)=>b.published-a.published).slice(0,MAX_PER_FEED);
+}
+function parseJSON(text, spec, visual) {
+  const data=JSON.parse(text);
+  if(data.status!=="ok" || !Array.isArray(data.items)) throw new Error("rss2json RSS取得失敗");
+  const result=[];
+  for (const item of data.items) {
+    const enc=item.enclosure || {};
+    const images=[item.thumbnail,enc.thumbnail,item.image];
+    if (enc.link || enc.url) {
+      const u=enc.link||enc.url;
+      if (/image\//i.test(enc.type||"") || /\.(?:jpe?g|png|webp|gif|avif)(?:[?#]|$)/i.test(u)) images.push(u);
+    }
+    const a=normalizeArticle({
+      title:item.title,link:item.link,description:item.description,content:item.content,
+      date:item.pubDate||item.published,tags:Array.isArray(item.categories)?item.categories:[],
+      images,source:spec.name,base:spec.url,visual
+    });
+    if(a)result.push(a);
+  }
+  if(data.items.length&&!result.length)throw new Error("有効な記事なし");
+  return result.sort((a,b)=>b.published-a.published).slice(0,MAX_PER_FEED);
+}
+async function fetchRoute(route,spec,visual) {
+  const controller=new AbortController();
+  const timer=setTimeout(()=>controller.abort(),route.timeout);
+  try {
+    const res=await fetch(route.url(spec.url),{
+      signal:controller.signal,mode:"cors",credentials:"omit",referrerPolicy:"no-referrer"
+    });
+    if (!res.ok) {
+      // プロキシ側のレート制限時、同じサービスの連続再試行を抑える。
+      if ([423,429,503].includes(res.status)) {
+        const retry=res.headers.get("Retry-After");
+        const seconds=Number(retry);
+        const wait=retry && Number.isFinite(seconds) ? seconds*1000 :
+          retry && Number.isFinite(Date.parse(retry)) ? Date.parse(retry)-Date.now() : 120000;
+        cooldown.set(route.name,Date.now()+Math.max(60000,wait));
+      }
+      throw new Error("HTTP "+res.status);
+    }
+    if (Number(res.headers.get("Content-Length"))>MAX_BYTES) throw new Error("応答が大きすぎます");
+    const body=await res.text();
+    if(body.length>MAX_BYTES)throw new Error("応答が大きすぎます");
+    const articles=route.type==="json"?parseJSON(body,spec,visual):parseXML(body,spec,visual);
+    return articles;
+  } finally { clearTimeout(timer); }
+}
+function localFeed(spec) {
+  if(feedMemory.has(spec.url))return feedMemory.get(spec.url);
+  const stored=getLocal(CACHE_PREFIX+spec.url,null);
+  if(stored && Array.isArray(stored.articles) && Number.isFinite(stored.fetched)) {
+    feedMemory.set(spec.url,stored);return stored;
+  }
+  return null;
+}
+function storeFeed(spec,record) {
+  feedMemory.set(spec.url,record);
+  // 通信が途絶えてもSafari内で前回記事を読めるように保持。
+  try { localStorage.setItem(CACHE_PREFIX+spec.url,JSON.stringify({...record,articles:record.articles.slice(0,40)})); }
+  catch {
+    try { localStorage.setItem(CACHE_PREFIX+spec.url,JSON.stringify({...record,articles:record.articles.slice(0,15)})); } catch {}
+  }
+}
+// 連続でカテゴリを切り替えても、プロキシへの並行要求を3本以下にする。
+let active=0; const queue=[];
+function limitRequest(fn) {
+  return new Promise((resolve,reject)=>{
+    queue.push({fn,resolve,reject}); pump();
+  });
+}
+function pump() {
+  while(active<3 && queue.length) {
+    const task=queue.shift(); active++;
+    Promise.resolve().then(task.fn).then(task.resolve,task.reject).finally(()=>{active--;pump();});
+  }
+}
+async function retrieveFeed(spec,visual,force) {
+  const old=localFeed(spec);
+  if(old && Date.now()-old.fetched<CACHE_TTL && !force) {
+    return {...old,cached:true,error:false};
+  }
+  if(pending.has(spec.url))return pending.get(spec.url);
+  const job=limitRequest(async()=>{
+    for (const route of ROUTES) {
+      if((cooldown.get(route.name)||0)>Date.now())continue;
+      try {
+        const articles=await fetchRoute(route,spec,visual);
+        const record={articles,fetched:Date.now(),route:route.name};
+        storeFeed(spec,record);
+        return {...record,cached:false,error:false};
+      } catch(err) { console.info("[RSS]",spec.name,route.name,err.message); }
+    }
+    return {articles:old?.articles||[],fetched:old?.fetched||0,route:old?.route||"",
+      error:true,stale:!!old?.articles?.length,cached:!!old};
+  });
+  pending.set(spec.url,job);
+  try {return await job;} finally {pending.delete(spec.url);}
+}
+function combineCategory(c,records) {
+  const items=[],seen=new Set(),warnings=[],feedStates=[];
+  let updated=0;
+  c.sources.forEach((spec,i)=>{
+    const record=records[i];
+    if(!record)return;
+    if(record.error)warnings.push({source:spec.name,stale:record.stale});
+    updated=Math.max(updated,record.fetched||0);
+    feedStates.push({source:spec.name,route:record.route||"",error:!!record.error,cached:!!record.cached});
+    for(const a of record.articles) {
+      if(spec.filter && !new RegExp(spec.filter,"i").test(a.title+" "+a.summary))continue;
+      const u=safeURL(a.link,spec.url);if(!u)continue;
+      const key=u.split("#")[0];
+      if(seen.has(key))continue;
+      seen.add(key);
+      items.push({...a,link:u,image:c.visual?a.image:""});
+    }
+  });
+  return {category:c.id,label:c.label,visual:c.visual,articles:items.sort((a,b)=>b.published-a.published).slice(0,MAX_ARTICLES),
+    warnings,feedStates,updated:updated/1000};
+}
+async function loadCategory(c,force,progress) {
+  const results=c.sources.map(spec=>{
+    const old=localFeed(spec);
+    return old?{...old,cached:true,error:false}:null;
+  });
+  if(results.some(Boolean))progress(combineCategory(c,results),0,c.sources.length);
+  let done=0;
+  await Promise.all(c.sources.map(async(spec,i)=>{
+    results[i]=await retrieveFeed(spec,c.visual,force);
+    progress(combineCategory(c,results),++done,c.sources.length);
+  }));
+  return combineCategory(c,results);
+}
+
+function drawNav() {
+  $("nav").replaceChildren();
+  for (const c of categories) {
+    const button = el("button", "tab", c.label);
+    button.type = "button";
+    button.dataset.category = c.id;
+    button.setAttribute("aria-pressed", String(c.id === category));
+    button.addEventListener("click", () => {
+      if (category === c.id && payload) return;
+      category = c.id;
+      setLocal("read-category", category);
+      selectCategory();
+    });
+    $("nav").append(button);
+  }
+}
+function selectCategory() {
+  currentOpen = null;
+  const selected = categories.find(c => c.id === category);
+  for (const button of $("nav").children) {
+    button.setAttribute("aria-pressed", String(button.dataset.category === category));
+    if (button.dataset.category === category)
+      button.scrollIntoView({block:"nearest", inline:"nearest"});
+  }
+  $("heading").textContent = selected.label;
+  $("sources").replaceChildren();
+  for (const source of selected.sources) {
+    const p = el("div");
+    p.dataset.source = source.name;
+    const link = el("a", "", source.name);
+    link.href = source.url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    p.append(link, el("span", "feed-state", ""));
+    $("sources").append(p);
+  }
+  payload = null;
+  $("articles").replaceChildren(el("div", "empty", "RSSを取得しています…"));
+  load(false);
+}
+function notice(text) {
+  $("notice").textContent = text;
+  $("notice").hidden = !text;
+}
+async function load(force) {
+  const id = ++requestId;
+  const selected=categories.find(c=>c.id===category);
+  $("refresh").disabled = true;
+  $("articles").setAttribute("aria-busy", "true");
+  $("status").textContent = "RSSを取得中…";
+  notice("");
+  try {
+    const next=await loadCategory(selected,force,(partial,done,total)=>{
+      if(id !== requestId) return;
+      if(partial.articles.length || done) {
+        payload=partial;
+        drawArticles();
+      }
+      if(done<total) $("status").textContent=(partial.articles.length?partial.articles.length+"件 · ":"")+
+        "取得中 "+done+"/"+total;
+    });
+    if (id !== requestId) return;
+    payload=next;
+    drawArticles();
+  } catch (err) {
+    if (id !== requestId) return;
+    if (!payload) {
+      $("articles").replaceChildren(el("div","empty","RSSを取得できませんでした。通信状況を確認し、右上の更新を押してください。"));
+      $("status").textContent = "取得失敗";
+    } else {
+      drawArticles();
+      notice("更新できなかったため、前回の記事を表示しています。");
+    }
+  } finally {
+    if (id === requestId) {
+      $("refresh").disabled = false;
+      $("articles").setAttribute("aria-busy", "false");
+    }
+  }
+}
+function markRead(link) {
+  read.delete(link);
+  read.add(link);
+  // 端末内の履歴を最大4000件に制限する。
+  read = new Set([...read].slice(-4000));
+  setLocal("read-articles", [...read]);
+}
+function drawArticles() {
+  if (!payload) return;
+  const all = payload.articles;
+  const visible = onlyUnread ? all.filter(a => !read.has(a.link) || a.link === currentOpen) : all;
+  const list = $("articles");
+  list.classList.toggle("visual-list", payload.visual);
+  list.replaceChildren();
+  $("status").textContent = visible.length + "件" +
+    (payload.updated ? " · 取得 " + formatDate(payload.updated) : "");
+  for(const row of $("sources").children) {
+    const state=payload.feedStates?.find(x=>x.source===row.dataset.source);
+    const label=row.querySelector(".feed-state");
+    if(label) label.textContent=state ? "  ·  "+(state.error ? (state.cached?"前回分":"取得失敗") : (state.cached?"キャッシュ":state.route)) : "";
+  }
+  notice(payload.warnings.map(w => w.source + "：取得失敗" +
+      (w.stale ? "（前回のデータ）" : "")).join(" / "));
+  if (!visible.length) {
+    list.append(el("div","empty",onlyUnread && all.length ? "未読記事はありません。" :
+      (payload.warnings.length ? "取得できる記事がありません。時間を置いて更新してください。" :
+       "このカテゴリの新着記事はありません。")));
+    return;
+  }
+  const fragment = document.createDocumentFragment();
+  visible.forEach((article, index) => {
+    const card = el("article", "article" + (read.has(article.link) ? " read" : ""));
+    const head = el("button","article-head");
+    head.type = "button";
+    const isOpen = currentOpen === article.link;
+    head.setAttribute("aria-expanded", String(isOpen));
+    const details = el("div","details");
+    details.id = "summary-" + index;
+    head.setAttribute("aria-controls", details.id);
+    details.hidden = !isOpen;
+    card.classList.toggle("open", isOpen);
+    if (payload.visual) {
+      const thumb = el("div","thumb");
+      if (safeImage(article.image,article.link)) {
+      const img = el("img");
+      img.alt = "";
+      img.loading = "lazy";
+      img.decoding = "async";
+      img.referrerPolicy = "no-referrer";
+      img.onerror = () => thumb.replaceChildren(el("span", "", "画像なし"));
+      img.src = safeImage(article.image,article.link);
+      thumb.append(img);
+      } else { thumb.append(el("span","","画像なし")); }
+      head.append(thumb);
+    }
+    const body = el("div");
+    const meta = el("div","meta");
+    meta.append(el("span","source",article.source), el("span","",formatDate(article.published)));
+    body.append(meta, el("h2","article-title",article.title));
+    head.append(body, el("span","chevron","›"));
+    const summary = el("p","summary",article.summary || "RSSに要約はありません。元記事でご確認ください。");
+    details.append(summary);
+    const originalURL = webURL(article.link);
+    if (originalURL) {
+      const original = el("a","original","元記事を開く ↗");
+      original.href = originalURL;
+      original.target = "_blank";
+      original.rel = "noopener noreferrer";
+      details.append(original);
+    }
+    head.addEventListener("click", () => {
+      const wasOpen = currentOpen === article.link;
+      // DOMを作り直さず展開するので、読んでいる場所がずれにくい。
+      for (const open of list.querySelectorAll(".article.open")) {
+        open.classList.remove("open");
+        open.querySelector(".article-head").setAttribute("aria-expanded","false");
+        open.querySelector(".details").hidden = true;
+      }
+      currentOpen = wasOpen ? null : article.link;
+      if (!wasOpen) {
+        markRead(article.link);
+        card.classList.add("read","open");
+        head.setAttribute("aria-expanded","true");
+        details.hidden = false;
+      }
+    });
+    card.append(head, details);
+    fragment.append(card);
+  });
+  list.append(fragment);
+}
+$("refresh").addEventListener("click", () => load(true));
+for (const [id, value] of [["all",false],["unread",true]]) {
+  $(id).addEventListener("click", () => {
+    onlyUnread = value; currentOpen = null;
+    $("all").setAttribute("aria-pressed", String(!value));
+    $("unread").setAttribute("aria-pressed", String(value));
+    drawArticles();
+  });
+}
+function init() {
+  if (!categories.some(c => c.id === category)) category = categories[0].id;
+  drawNav();
+  selectCategory();
+}
+init();
+</script>
+</body>
+</html>
