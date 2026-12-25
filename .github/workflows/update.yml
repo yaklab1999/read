@@ -1,0 +1,75 @@
+name: Update RSS and Deploy
+
+# 毎時17分（混雑しやすい毎時0分を避ける）と手動実行。
+"on":
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+# 同じリポジトリへのコミットやPages公開が重複しないよう直列化。
+concurrency:
+  group: read-pages-update
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Fetch public RSS feeds
+        run: python3 fetch_feeds.py
+
+      - name: Commit data.json if changed
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          if git diff --cached --quiet; then
+            echo "No RSS data changes."
+          else
+            git commit -m "Update RSS data"
+            git pull --rebase origin "$DEFAULT_BRANCH"
+            git push origin "HEAD:$DEFAULT_BRANCH"
+          fi
+
+      # GITHUB_TOKENによるコミットだけではPagesの再公開は起きない。
+      # このワークフロー内で公開用ファイルを直接デプロイする。
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Prepare static site
+        run: |
+          mkdir -p _site
+          cp index.html data.json _site/
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+          retention-days: 1
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
