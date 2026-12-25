@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": 1798172929,
+  "updated": 1798201150,
   "categories": [
     {
       "id": "ai",
@@ -834,8 +834,152 @@
           "name": "NHK 経済",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat5.xml",
           "status": "ok",
-          "updated": 1798172927,
+          "updated": 1798201147,
           "articles": [
+            {
+              "title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
+              "summary": "企業などへの不正アクセスによる個人情報の漏えいが相次いでいます。情報の漏えいを公表した企業や団体を一覧にまとめました。",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798197657
+            },
+            {
+              "title": "マイナポータル不正アクセス 約30万人分 情報漏えいか",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97443",
+              "summary": "古川デジタル大臣は、オンライン上で行政手続きができる「マイナポータル」のシステムに不正なアクセスがあった影響で、およそ9000人分のマイナンバーを含む、およそ30万人分の個人情報が漏えいした可能性があ…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798197506
+            },
+            {
+              "title": "農水省 管理行き届かない農地の課税を強化へ 農地の集約化促す",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97758",
+              "summary": "耕作放棄に歯止めをかけるため、農林水産省は、管理が行き届いていない農地の所有者に対して指導を行えるようにし、従わない場合は固定資産税を1.8倍に増やす方針を示しました。",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798195343
+            },
+            {
+              "title": "「セカンドストリート」展開の会社 顧客のクレカ情報漏えい",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97819",
+              "summary": "衣料品などの買い取り・販売を手がける「セカンドストリート」を展開する「セカンドリテイリング」は、不正アクセスを受けて、ネット通販を利用した顧客のクレジットカード番号の全桁や、セキュリティーコードを含む…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798194116
+            },
+            {
+              "title": "データセンター周辺住民が事業者提訴 全国初か 東京 昭島",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97653",
+              "summary": "東京・昭島市で進められているデータセンターなどの開発計画で、周辺環境が悪化するおそれがあるなどとして、近隣住民が25日、事業者に工事の差し止めを求める訴えを起こしました。原告側によりますと、データセン…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798193520
+            },
+            {
+              "title": "来年度予算案 閣議決定 総額151兆6587億円 過去最大【詳しく】",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
+              "summary": "政府は、25日の閣議で来年度、2027年度の予算案を決定しました。一般会計の総額を過去最大の151兆6587億円とする一方、税収を過去最高の99兆円余りと見込み、新たな国債発行額は39兆5120億円に…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798193432
+            },
+            {
+              "title": "総務相 岩手の系列異なる民放2社統合“社会的役割を一層期待”",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97442",
+              "summary": "岩手県にある日本テレビ系列のテレビ岩手とフジテレビ系列の岩手めんこいテレビが、来年4月に持ち株会社を設立し経営統合することを決めたことなどについて、藤井総務大臣は25日の閣議のあとの会見で、「ローカル…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798193180
+            },
+            {
+              "title": "コメ値下がりの1年 年明けから1600円余下落",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97523",
+              "summary": "全国のスーパーで12月20日までの1週間に販売されたコメの平均価格は、5キロあたり2727円でした。ことしのコメの販売価格は、過剰な在庫を背景に、去年の高値から一転して値下がりが続き、年明けからは16…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798191937
+            },
+            {
+              "title": "大手企業の冬ボーナス 平均104万9991円 2年連続で過去最高更新",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97705",
+              "summary": "大手企業のこの冬のボーナスは、従業員1人あたりの平均で104万9991円と、2025年の冬より4万5000円余り増加し、いまの方法で調査を始めた1981年以降、2年連続で過去最高を更新しました。",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798190343
+            },
+            {
+              "title": "円相場 小幅な値動き “クリスマス休暇”の海外投資家多く",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97765",
+              "summary": "25日の東京外国為替市場、円相場は小幅な値動きとなりました。",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798189999
+            },
+            {
+              "title": "1月使用分の電気料金 大手10社すべてで値下がり",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97648",
+              "summary": "1月に使用する分の電気料金は、政府による補助の影響で、大手10社すべてで前の月より値下がりします。",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798186918
+            },
+            {
+              "title": "税制改正大綱を閣議決定 税収格差是正やEV税制など",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
+              "summary": "政府は、25日の閣議で来年度の税制改正大綱を決定しました。東京とそれ以外の地域との税収格差の是正に向けて、法人事業税のうち地方に再配分する割合を引き上げることなどが盛り込まれています。",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798184877
+            },
+            {
+              "title": "防衛費 来年度予算案 過去最大の12.7兆円 今年度より3.9兆円増",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
+              "summary": "防衛省は来年度予算案に過去最大となる12兆7000億円の防衛費を計上しました。今年度の当初予算より3兆9000億円増え「新しい戦い方」に対応するための施策などを盛り込んでいます。",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798184000
+            },
+            {
+              "title": "株価 クリスマス休暇の外国人投資家多く 小幅な値動き",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97415",
+              "summary": "25日の東京株式市場、クリスマスで休暇を取っている外国人投資家が多いことなどから取り引きは低調で、株価も小幅な値動きとなりました。",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798183800
+            },
+            {
+              "title": "政府 内閣広報室関連経費に61億円計上 今年度予算の8倍超に",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97564",
+              "summary": "政府は来年度予算案に内閣広報室の関連経費として、61億円を計上しました。今年度の当初予算の8倍を超える金額となります。",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798182054
+            },
+            {
+              "title": "来年度の整備新幹線の事業費は3900億円余に 国負担分は803億円",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97538",
+              "summary": "政府は、来年度の整備新幹線の事業費について、国、沿線自治体、それにJR各社の負担をあわせた総額で3900億円あまりになると発表しました。",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798181880
+            },
+            {
+              "title": "国土交通省 メールシステムに不正アクセス 個人情報漏えいか",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97520",
+              "summary": "国土交通省は、今月16日にメールシステムが不正アクセスを受け、個人情報が漏えいしたおそれがあると発表しました。\n職員のメールの一部が第三者に閲覧された可能性があるということですが、漏えいした情報の内…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798178842
+            },
+            {
+              "title": "国交省 住宅ローン金利上昇で対策 10年固定型を提供へ",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97500",
+              "summary": "国土交通省は、金利の上昇に伴う住宅ローンの負担を軽減するため、来年春以降、10年間、金利が固定されるローンを従来より金利を抑え提供することを柱とした対策パッケージをまとめました。",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798177220
+            },
             {
               "title": "きょうのおはBiz 12/25(金) 日産 トヨタとホンダから提携打診",
               "link": "https://news.web.nhk/newsweb/na/nd-20261225de97311",
@@ -843,22 +987,6 @@
               "image": "",
               "source": "NHK 経済",
               "published": 1798171440
-            },
-            {
-              "title": "来年度予算案 閣議決定 総額151兆6587億円 過去最大",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
-              "summary": "政府は、25日の閣議で来年度、2027年度の予算案を決定しました。一般会計の総額を過去最大の151兆6587億円とする一方、税収を過去最高の99兆円余りと見込み、新たな国債発行額は39兆5120億円に…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798169633
-            },
-            {
-              "title": "株価 クリスマス休暇の外国人投資家多く 小幅な値動き",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97415",
-              "summary": "25日の東京株式市場、クリスマスで休暇を取っている外国人投資家が多いことなどから取り引きは低調で、株価も小幅な値動きとなっています。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798167833
             },
             {
               "title": "東京23区 12月の消費者物価指数 前年同月比3.1％上昇",
@@ -869,20 +997,12 @@
               "published": 1798166172
             },
             {
-              "title": "税制改正大綱を閣議決定 税収格差是正やEV税制など",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
-              "summary": "政府は、25日の閣議で来年度の税制改正大綱を決定しました。東京とそれ以外の地域との税収格差の是正に向けて、法人事業税のうち地方に再配分する割合を引き上げることなどが盛り込まれています。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798165403
-            },
-            {
               "title": "トランプ大統領“半導体の輸出規制強化法案に署名成立させる”",
               "link": "https://news.web.nhk/newsweb/na/nd-20261225de97312",
-              "summary": "アメリカのトランプ大統領は、中国などへの先端半導体や半導体製造装置の輸出規制を強化する法案に署名し成立させる意向を明らかにしました。\n中国が強く反発しているほか、法案には、同盟国に対し半導体製造装置…",
+              "summary": "アメリカのトランプ大統領は、中国などへの先端半導体や半導体製造装置の輸出規制を強化する法案に署名し成立させる意向を明らかにしました。中国が強く反発しているほか、法案には、同盟国に対し半導体製造装置の輸…",
               "image": "",
               "source": "NHK 経済",
-              "published": 1798165228
+              "published": 1798165200
             },
             {
               "title": "11月の有効求人倍率 全国平均1.20倍 前月を0.01ポイント上回る",
@@ -971,14 +1091,6 @@
               "image": "",
               "source": "NHK 経済",
               "published": 1798116983
-            },
-            {
-              "title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
-              "summary": "企業などへの不正アクセスによる個人情報の漏えいが相次いでいます。情報の漏えいを公表した企業や団体を一覧にまとめました。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798112838
             },
             {
               "title": "成長戦略の実行計画“5年間の官民投資想定額160兆円程度”",
@@ -1363,118 +1475,6 @@
               "image": "",
               "source": "NHK 経済",
               "published": 1797923599
-            },
-            {
-              "title": "ココスジャパン テイクアウト利用者の情報 約114万件漏えいか",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261222de95691",
-              "summary": "ゼンショーホールディングスは、子会社のココスジャパンが不正アクセスを受けた影響で、テイクアウトのサービスを利用した人の個人情報、114万件あまりが漏えいした可能性があると発表しました。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797922457
-            },
-            {
-              "title": "きょうのおはBiz 12月22日(火) 今年度の名目GDP 700兆円突破へ",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261222de95467",
-              "summary": "NHKニュース「おはよう日本」で平日朝に放送している経済ニュースコーナー「おはBiz」。最新のビジネストレンドや働き方、お役立ちサービスやスタートアップ企業の情報など、ギュギュっとコンパクトにお届けし…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797912753
-            },
-            {
-              "title": "独フォルクスワーゲン労働組合1月にストライキへ 交渉は継続",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261222de95444",
-              "summary": "厳しい経営環境が続くドイツの自動車大手、フォルクスワーゲンの従業員が加入する労働組合は賃金や労働時間などをめぐり、会社側の提案と大きな隔たりがあるとして、1月からストライキに踏み切ることを決めました。…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797892717
-            },
-            {
-              "title": "2026年度の名目GDP 初の700兆円突破の見通し",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261221de95384",
-              "summary": "2026年度の日本のGDP＝国内総生産が物価を反映させた名目で初めて700兆円を突破する見通しになりました。政府が近く、こうした見通しを示す方向で調整していて、デフレからインフレへと移行しつつある日本…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797889140
-            },
-            {
-              "title": "大和証券 地銀提携で地方の貯蓄から投資の動きをサポート",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261221de95367",
-              "summary": "証券大手、大和証券グループ本社の荻野明彦社長はNHKのインタビューに応じ、物価上昇に対する資産防衛の観点もあって貯蓄から投資への流れが一段と拡大し、地方でも投資ニーズが高まっているとして地方銀行との提…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797888439
-            },
-            {
-              "title": "脱脂粉乳の在庫が大幅増 生乳廃棄のおそれも 消費拡大呼びかけ",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261221de95396",
-              "summary": "牛乳の消費低迷を受けて、長く保存できる脱脂粉乳の在庫が大幅に増えています。農林水産省や業界では、重荷になりかねないとして在庫の削減に取り組むとともに、牛乳の消費がいっそう落ち込む年末年始には生乳の廃棄…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797887760
-            },
-            {
-              "title": "EU EV優遇措置年内合意見送り 導入の場合日本車に影響も",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261222de95425",
-              "summary": "EU＝ヨーロッパ連合の加盟国はEVの公共調達などでEU製を優遇する措置の導入を目指し詰めの協議を行っていますが意見が折り合わず年内の合意は見送られました。\n域外生産の日本車は優遇の対象外とする方向で…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797887640
-            },
-            {
-              "title": "関西財界代表団 中国副首相と会談 輸出規制強化の緩和求める",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261222de95428",
-              "summary": "日中関係が悪化した状態が続く中、中国・北京を訪問している関西の経済界の代表団は21日、中国政府で経済政策を統括する何立峰副首相と会談し、中国が行っているレアアースを含む軍民両用の品目の輸出規制の強化に…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797884712
-            },
-            {
-              "title": "「短時間でも働ける」正社員制度をすかいらーくHDが導入へ",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261221de95364",
-              "summary": "全国で10万人以上のアルバイト従業員が働く外食大手のすかいらーくホールディングスは、短い時間でも働くことができる正社員の制度を2027年3月から導入することになりました。短時間の勤務を希望する主婦層な…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797866048
-            },
-            {
-              "title": "国交省「社会的割引率」引き下げ提言 公共事業実施しやすく",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261221de95388",
-              "summary": "将来、公共事業でどのくらい効果を見込めるかを評価する際に使う「社会的割引率」という指標について、国土交通省は現在の4％から1ポイント程度、引き下げるべきと提言しました。引き下げは公共事業の実施しやすさ…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797858970
-            },
-            {
-              "title": "関西財界代表団 北京で中国副首相と会談",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261221de95055",
-              "summary": "日中関係が悪化した状態が続く中、中国・北京を訪問している関西の経済界の代表団は、21日午後、中国政府で経済政策を統括する何立峰副首相と会談し、代表団の側は、中国が行っているレアアースを含む軍民両用の品…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797850103
-            },
-            {
-              "title": "JR東日本のECサイト 不正アクセス 最大約15万人会員情報漏えい",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261221de95314",
-              "summary": "JR東日本は、自社のECサイト「JRE MALL」が不正アクセスを受け、最大でおよそ15万人の会員のログインIDや氏名、住所、電話番号、メールアドレスなどの個人情報が漏えいしたと発表しました。\nクレ…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797849985
-            },
-            {
-              "title": "三井住友銀行 古いスマホOSの場合サービス停止 銀行アプリで",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261221de95322",
-              "summary": "三井住友銀行は、スマートフォンから振り込みなどの手続きができる銀行アプリについて、スマートフォンの基本ソフトが古いバージョンの場合はサービスの提供を停止すると発表しました。不正アクセスによって、アプリ…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797849720
-            },
-            {
-              "title": "三井住友信託銀行 確定拠出年金の加入者情報漏えいの可能性",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261221de95327",
-              "summary": "三井住友信託銀行は、確定拠出年金の残高確認や運用商品の入れ替え手続きを行うことができるサービス、「三井住友信託ライフガイド」のシステムが不正アクセスを受け、加入者などの個人情報が外部に漏えいした可能性…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797848853
             }
           ]
         },
@@ -1482,7 +1482,7 @@
           "name": "BBC Business",
           "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
           "status": "ok",
-          "updated": 1798172927,
+          "updated": 1798201147,
           "articles": [
             {
               "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
@@ -1490,7 +1490,15 @@
               "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
               "image": "",
               "source": "BBC Business",
-              "published": 1798152843
+              "published": 1798186786
+            },
+            {
+              "title": "Christmas shows 'our fears can be met with hope beyond measure'",
+              "link": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
+              "summary": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
+              "image": "",
+              "source": "BBC Business",
+              "published": 1798185136
             },
             {
               "title": "Demand for cash jumps in Canada after cyber-attack warning",
@@ -1555,14 +1563,6 @@
               "image": "",
               "source": "BBC Business",
               "published": 1798098704
-            },
-            {
-              "title": "Almost four out of 10 pints are short measures",
-              "link": "https://www.bbc.co.uk/news/articles/cq8jj7497jw9o?at_medium=RSS&at_campaign=rss",
-              "summary": "Some customers were found to be missing out on up to 70p worth of beer per pint, a council says.",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1798093507
             },
             {
               "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
@@ -1897,8 +1897,40 @@
           "name": "レスポンス",
           "url": "https://response.jp/rss/index.rdf",
           "status": "ok",
-          "updated": 1798172927,
+          "updated": 1798201147,
           "articles": [
+            {
+              "title": "トヨタ米ウェストバージニア、第6世代ハイブリッドトランスアクスル生産開始…レクサス『NX』などに搭載",
+              "link": "https://response.jp/article/2026/12/25/420726.html",
+              "summary": "",
+              "image": "",
+              "source": "レスポンス",
+              "published": 1798188303
+            },
+            {
+              "title": "トヨタ車体の超小型EV『コムス』、2028年3月に生産終了へ…16年の歴史に幕",
+              "link": "https://response.jp/article/2026/12/25/420718.html",
+              "summary": "",
+              "image": "",
+              "source": "レスポンス",
+              "published": 1798182003
+            },
+            {
+              "title": "アイシンなど4社提案、「量子水準点インフラ」がNEDO事業に採択…光格子時計で地殻変動を常時観測へ",
+              "link": "https://response.jp/article/2026/12/25/420715.html",
+              "summary": "",
+              "image": "",
+              "source": "レスポンス",
+              "published": 1798179302
+            },
+            {
+              "title": "パナソニックHD、SCM事業の株式上場方針を取り下げ…Blue Yonderはデジタル・AIで貢献へ",
+              "link": "https://response.jp/article/2026/12/25/420713.html",
+              "summary": "",
+              "image": "",
+              "source": "レスポンス",
+              "published": 1798177503
+            },
             {
               "title": "報道まとめ：トヨタと日産の提携交渉、業界再編で新局面---注目点は5つ",
               "link": "https://response.jp/article/2026/12/25/420699.html",
@@ -1930,46 +1962,6 @@
               "image": "",
               "source": "レスポンス",
               "published": 1798159503
-            },
-            {
-              "title": "JFEスチール、ベトナム一貫製鉄所事業の株式を全売却…事業ポートフォリオ再構築の一環",
-              "link": "https://response.jp/article/2026/12/25/420680.html",
-              "summary": "",
-              "image": "",
-              "source": "レスポンス",
-              "published": 1798147802
-            },
-            {
-              "title": "マーレ、CDP「気候変動Aリスト」に3年連続選出…生産拠点のCO2は2019年比でほぼ半減",
-              "link": "https://response.jp/article/2026/12/24/420671.html",
-              "summary": "",
-              "image": "",
-              "source": "レスポンス",
-              "published": 1798101903
-            },
-            {
-              "title": "リチウムイオン電池の資源循環、販売から防爆回収・再資源化まで…大栄産業と元年が業務提携",
-              "link": "https://response.jp/article/2026/12/24/420665.html",
-              "summary": "",
-              "image": "",
-              "source": "レスポンス",
-              "published": 1798096503
-            },
-            {
-              "title": "デンソーの後藤正博氏、経済産業大臣表彰を受賞…自動車の電子・電装部品の国際標準化に貢献",
-              "link": "https://response.jp/article/2026/12/24/420663.html",
-              "summary": "",
-              "image": "",
-              "source": "レスポンス",
-              "published": 1798094702
-            },
-            {
-              "title": "ボッシュ、マイクロソフトと車載AIで協業拡大 「CES 2027」でソリューション展示",
-              "link": "https://response.jp/article/2026/12/24/420659.html",
-              "summary": "",
-              "image": "",
-              "source": "レスポンス",
-              "published": 1798091102
             }
           ]
         },
@@ -2415,8 +2407,72 @@
           "name": "Car Watch",
           "url": "https://car.watch.impress.co.jp/data/rss/1.0/car/feed.rdf",
           "status": "ok",
-          "updated": 1798172927,
+          "updated": 1798201148,
           "articles": [
+            {
+              "title": "HKS、トヨタ「GRヤリス（GEN1/GEN2）」向け新製品「HKS Body Kit TYPE-S Rear Wing」",
+              "link": "https://car.watch.impress.co.jp/docs/news/2168192.html",
+              "summary": "エッチ・ケー・エス（HKS）は12月25日、トヨタ「GRヤリス（GEN1/GEN2）」向けの新製品「HKS Body Kit TYPE-S Rear Wing」を発売した。価格は41万8000円。",
+              "image": "",
+              "source": "Car Watch",
+              "published": 1798191696
+            },
+            {
+              "title": "カワサキ、「KLX230 DF」2027年モデル 価格は68万2000円",
+              "link": "https://car.watch.impress.co.jp/docs/news/2168235.html",
+              "summary": "カワサキモータースジャパンは、デュアルパーパスモデル「KLX230 DF」の2027年モデルを2027年2月27日に発売する。価格は68万2000円。",
+              "image": "",
+              "source": "Car Watch",
+              "published": 1798189377
+            },
+            {
+              "title": "パイオニアとCarUX、「CES2027」に共同出展 両社の技術を融合したソリューションを一般公開するのは初",
+              "link": "https://car.watch.impress.co.jp/docs/news/2168165.html",
+              "summary": "パイオニアは12月25日、2027年1月6日～9日に米国ラスベガスで開催される「CES 2027」にCarUXと共同出展すると発表した。パイオニアが2025年12月にCarUXグループに加わって以来、両社の技術を組み合わせた車室内ソリューションを一般公開するのは初めて。",
+              "image": "",
+              "source": "Car Watch",
+              "published": 1798188824
+            },
+            {
+              "title": "いすゞA&Sが「クオン」のカスタム車を提案 「東京オートサロン2027」出展概要発表",
+              "link": "https://car.watch.impress.co.jp/docs/news/2168201.html",
+              "summary": "いすゞ自動車のグループ会社であるいすゞA&Sは12月25日、「東京オートサロン2027」（幕張メッセ：2027年1月15日～17日開催）の出展概要を発表。会場では、UDトラックスの大型トラック「クオン」のトラクタをベースにしたカスタム車をはじめ、計4台の車両が初公開される。",
+              "image": "",
+              "source": "Car Watch",
+              "published": 1798187990
+            },
+            {
+              "title": "ダムド、スズキ「スペーシア」向け新作ボディキット「SPACIA PAL」を東京オートサロン2027で初披露",
+              "link": "https://car.watch.impress.co.jp/docs/news/2168082.html",
+              "summary": "ダムドは12月25日、幕張メッセ（千葉県千葉市美浜区）で2027年1月15日～17日に開催される「東京オートサロン2027」の出展概要を発表した。ブースは北ホール（ホール9）No.940。",
+              "image": "",
+              "source": "Car Watch",
+              "published": 1798181236
+            },
+            {
+              "title": "HKS、新型「プレリュード」用ボディキットTYPE-T「フロントバンパースポイラー」「ダックテール」を設定",
+              "link": "https://car.watch.impress.co.jp/docs/news/2168129.html",
+              "summary": "エッチ・ケー・エス（HKS）は12月25日、ホンダ「プレリュード（BF1）」向けエアロパーツ「HKS BODY KIT TYPE-T F-Spoiler/Duck Tail」を発売した。価格はフロントバンパースポイラーが16万8300円、ダックテールが11万8800円。",
+              "image": "",
+              "source": "Car Watch",
+              "published": 1798180715
+            },
+            {
+              "title": "無限、「シビック TYPE R」「Super-ONE」のコンセプトモデルを東京オートサロン2027に出展 無限パーツを装着した「MUGEN Super-ONE」も展示",
+              "link": "https://car.watch.impress.co.jp/docs/news/2168133.html",
+              "summary": "無限（M-TEC）は12月24日、幕張メッセ（千葉県千葉市）で2027年1月15日～17日に開催される「東京オートサロン 2027」の出展概要を発表した。2027年はコンセプトに「MUGEN POWER 2027」を掲げ、さまざまなカスタマイズの可能性を提案する四輪車を出展する。",
+              "image": "",
+              "source": "Car Watch",
+              "published": 1798179798
+            },
+            {
+              "title": "オートエクゼ、新型「CX-5」用チューニングキット「KM-07」コンプリート発売",
+              "link": "https://car.watch.impress.co.jp/docs/news/2168049.html",
+              "summary": "オートエクゼは12月4日、マツダの新型「CX-5」（KM）用チューニングキット「KM-07」をコンプリート発売した。2026年5月に先行発売したスタイリングキットに加え、サスペンションやボディ補強、吸排気系などの機能パーツをそろえたコンプリートモデルとして展開する。",
+              "image": "",
+              "source": "Car Watch",
+              "published": 1798172594
+            },
             {
               "title": "EMTA、「東京オートサロン2027」で世界初公開する軽EVの特設ティザーサイト開設",
               "link": "https://car.watch.impress.co.jp/docs/news/2167997.html",
@@ -2560,70 +2616,6 @@
               "image": "",
               "source": "Car Watch",
               "published": 1797998252
-            },
-            {
-              "title": "トヨタ、元町工場量産ラインの全面改修を決定 2029年に生産停止、2033年再開予定",
-              "link": "https://car.watch.impress.co.jp/docs/news/2167257.html",
-              "summary": "トヨタ自動車は12月23日、愛知県豊田市にある元町工場量産ラインの全面改修を決定したと発表した。元町工場量産ラインでの生産を2029年に停止し、2033年に再開する予定。改修期間中も国内の他工場を活用するなどして、供給体制を維持するとしている。",
-              "image": "",
-              "source": "Car Watch",
-              "published": 1797997619
-            },
-            {
-              "title": "トヨタ、「技術IR」で次世代THSを組み込んだ新型直列4気筒1.5リッターエンジン公開 次期カローラなど広く搭載か？",
-              "link": "https://car.watch.impress.co.jp/docs/news/2167250.html",
-              "summary": "トヨタ自動車は12月22日、欧州や米国で開催した「技術IR（Investor Relations、投資家広報）」の内容をトヨタイムズなどに掲載した。これは第1弾～第3弾に分けて掲載されており、第3弾では『トヨタの技術開発の現在地「技術IR」電池・パワートレーン編』となっている。",
-              "image": "",
-              "source": "Car Watch",
-              "published": 1797997005
-            },
-            {
-              "title": "コンチネンタル、日本未発売のオールテレーンタイヤ「CrossContact A/T2」を東京オートサロン2027に参考出品",
-              "link": "https://car.watch.impress.co.jp/docs/news/2167241.html",
-              "summary": "コンチネンタルタイヤ・ジャパンは12月18日、日本未発売のオールテレーンタイヤ「CrossContact A/T2」を、2027年1月15日～17日に幕張メッセ（千葉県千葉市美浜区中瀬2-1）で開催される「東京オートサロン2027」に参考出品すると発表した。",
-              "image": "",
-              "source": "Car Watch",
-              "published": 1797996875
-            },
-            {
-              "title": "横浜ゴム、リバティーウォーク「シビックTYPE R（EK9）」や織戸学選手の「ポルシェ911 GT3」など東京オートサロン2027に展示",
-              "link": "https://car.watch.impress.co.jp/docs/news/2167237.html",
-              "summary": "横浜ゴムは12月17日、幕張メッセ（千葉県千葉市）で2027年1月15日～17日に開催される世界最大級のカスタムカーショー「TOKYO AUTO SALON 2027」の出展概要を発表した。タイヤブースとホイールブースがあり出展場所はともに西ホール。",
-              "image": "",
-              "source": "Car Watch",
-              "published": 1797996044
-            },
-            {
-              "title": "スズキ、「Hayabusa Tuned by JURI」国内30台限定発売 価格297万円の「ストリートファイター6」コラボモデル",
-              "link": "https://car.watch.impress.co.jp/docs/news/2167213.html",
-              "summary": "スズキは12月23日、大型二輪車「Hayabusa」とカプコンが展開するゲーム「ストリートファイター6」のコラボレーションモデル「Hayabusa Tuned by JURI」を、日本国内で30台限定にて発売すると発表した。価格は297万円。今後は、海外での発売も予定している。",
-              "image": "",
-              "source": "Car Watch",
-              "published": 1797994301
-            },
-            {
-              "title": "スズキ、パキスタンで660㏄エンジンを搭載した軽自動車サイズの新型「キャリイ」投入",
-              "link": "https://car.watch.impress.co.jp/docs/news/2167197.html",
-              "summary": "パキスタンにあるスズキの子会社パックスズキモーターは12月23日、日本の軽自動車と同じボディサイズ、エンジン排気量を採用した新型「キャリイ」を発表した。パックスズキのカラチの工場で生産し、2027年1月上旬よりパキスタン国内向けに販売を開始する。",
-              "image": "",
-              "source": "Car Watch",
-              "published": 1797992842
-            },
-            {
-              "title": "ランドローバー、「ディフェンダー」2027年モデルに新たな「アトラスカラー」全6色導入",
-              "link": "https://car.watch.impress.co.jp/docs/news/2167146.html",
-              "summary": "ジャガー・ランドローバー・ジャパンは12月22日、「DEFENDER（ディフェンダー）」2027年モデルに新たなカラーラインアップ「ATLAS COLOURS（アトラスカラー）」を導入すると発表した。",
-              "image": "",
-              "source": "Car Watch",
-              "published": 1797989400
-            },
-            {
-              "title": "ナビタイムジャパン、年末年始の高速道路渋滞予測を発表 最長は1月2日18時ごろの東北道上り岩舟JCT→浦和IC間約55km、下りピークは12月30日",
-              "link": "https://car.watch.impress.co.jp/docs/news/2167133.html",
-              "summary": "ナビタイムジャパンは12月22日、2026年12月25日～2027年1月4日の11日間における全国の主な高速道路（都市高速を含む）の渋滞予測を発表した。あわせて、詳細な予測を無料で確認できる渋滞情報マップ by NAVITIMEの特集ページ「渋滞予測カレンダー 年末年始版」を公開している。",
-              "image": "",
-              "source": "Car Watch",
-              "published": 1797987600
             }
           ]
         },
@@ -2806,8 +2798,24 @@
           "name": "MONOist オートモーティブ",
           "url": "https://rss.itmedia.co.jp/rss/2.0/mn_carele.xml",
           "status": "ok",
-          "updated": 1798172927,
+          "updated": 1798201148,
           "articles": [
+            {
+              "title": "ダイハツはおもろくて元気、109コラボのやみかわに「SR-XX」「ミラ ジーノ」も",
+              "link": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news080.html",
+              "summary": "ダイハツ工業は、「東京オートサロン2027」の出展概要を発表した。“おもろさ”と先進的な若者の感覚を融合したコンセプトカーやモータースポーツ車両などを4つのゾーンに分けて出展する。",
+              "image": "",
+              "source": "MONOist オートモーティブ",
+              "published": 1798176600
+            },
+            {
+              "title": "スズキ軽EV「e SKY」に日本製鉄のハイテン採用、最大21％軽量化",
+              "link": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news044.html",
+              "summary": "日本製鉄の980MPa級および1470MPa級ハイテンが、スズキの新型軽乗用EV「e SKY」の車体前部骨格部品の材料に採用された。",
+              "image": "",
+              "source": "MONOist オートモーティブ",
+              "published": 1798171200
+            },
             {
               "title": "日本にはテスラと同じ学びのサイクルがあった／国内初拠点「imec Hokkaido」発足",
               "link": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news067.html",
@@ -2819,7 +2827,7 @@
             {
               "title": "かつての日本はテスラと同じだった――日本のモノづくり現場に必要なSDx変革とは",
               "link": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news061.html",
-              "summary": "「EdgeTech+ 2026」の特別企画「オートモーティブソフトウェアエキスポ」内の基調講演に、イーソル 代表取締役社長CEO兼CTOの権藤正樹氏が登壇した。日本のモノづくり産業が直面する開発遅延やデジタル赤字の拡大といった課題に触れ、テスラや中国勢との差を生んでいる要因、SDx（Software Defined Everything）を軸とした開発変革や業界連携の方向性などを説明した。",
+              "summary": "「EdgeTech+ 2026」の特別企画「オートモーティブソフトウェアエキスポ」内の基調講演に、イーソル 代表取締役社長 CEO兼CTOの権藤正樹氏が登壇した。日本のモノづくり産業が直面する開発遅延やデジタル赤字の拡大といった課題に触れ、テスラや中国勢との差を生んでいる要因、SDx（Software Defined Everything）を軸とした開発変革や業界連携の方向性などを説明した。",
               "image": "",
               "source": "MONOist オートモーティブ",
               "published": 1798149600
@@ -3031,22 +3039,6 @@
               "image": "",
               "source": "MONOist オートモーティブ",
               "published": 1797382800
-            },
-            {
-              "title": "BIMモデル作成時間を80％削減、JR東日本コンサルタンツの鉄道設計自動化の現在地とAI活用",
-              "link": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news002.html",
-              "summary": "JR東日本コンサルタンツは、イタリア・ローマで開催された「Autodesk Rail Summit 2026」で、BIMと自動化技術を活用した鉄道構造物の設計効率化について紹介した。高架橋の部材形状をパラメーター化し、自社開発した「Autodesk Revit」向けアドインでモデル生成を自動化。高架橋4ブロックの事例では、BIMモデルの作成時間を約80％削減したという。さらに、AIによるモデル生成の高度化も目指す。",
-              "image": "",
-              "source": "MONOist オートモーティブ",
-              "published": 1797372000
-            },
-            {
-              "title": "ホンダのブランド拠点が青山で復活！ アヴァンシアを国内初披露、カフェも併設",
-              "link": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news079.html",
-              "summary": "ホンダは2027年1月末より、南青山に新ブランド発信拠点「Honda Welcome Plaza: Hub」をオープンする。新型SUV「アヴァンシア」や新型「プレリュード」の展示に加え、カフェやライブラリーも設ける。八重洲移転を見据えた中継地として顧客接点を広げる。",
-              "image": "",
-              "source": "MONOist オートモーティブ",
-              "published": 1797300000
             }
           ]
         },
@@ -3501,8 +3493,24 @@
           "name": "designboom",
           "url": "https://www.designboom.com/feed/",
           "status": "ok",
-          "updated": 1798172928,
+          "updated": 1798201148,
           "articles": [
+            {
+              "title": "inside a french chapel, wooden automata set silk in motion to reveal the invisible language of air",
+              "link": "https://www.designboom.com/art/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage/",
+              "summary": "seven wooden machines set silk flags in motion inside a chapel in france, turning air currents into a six-and-a-half-minute choreography of ripples, rotations, and falls.\nThe post inside a french chapel, wooden automata set silk in motion to reveal the invisible language of air appeared first on designboom.",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage-designboom-700-500x400-22b08q85r556.jpg",
+              "source": "designboom",
+              "published": 1798189654
+            },
+            {
+              "title": "ulf mejergren architects stacks wrapped christmas presents into tapering winter shelter",
+              "link": "https://www.designboom.com/art/ulf-mejergren-architects-uma-wrapped-christmas-presents-tapering-winter-shelter/",
+              "summary": "using cardboard boxes, wrapping paper, and ribbons as uniform building units, UMA applies principles of material accumulation to carve a small interior space inside a pile of christmas presents.\nThe post ulf mejergren architects stacks wrapped christmas presents into tapering winter shelter appeared first on designboom.",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/christmas-gift.hut-ulf-mejergren-architects-uma-sweden-designboom-700-500x400-22b08q85r638.jpg",
+              "source": "designboom",
+              "published": 1798183540
+            },
             {
               "title": "TOP 10 public spaces of 2026",
               "link": "https://www.designboom.com/architecture/top-10-public-spaces-2026/",
@@ -3544,14 +3552,6 @@
               "published": 1798024965
             },
             {
-              "title": "inside a french chapel, wooden automata set silk in motion to reveal the invisible language of air",
-              "link": "https://www.designboom.com/art/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage/",
-              "summary": "seven wooden machines set silk flags in motion inside a chapel in france, turning air currents into a six-and-a-half-minute choreography of ripples, rotations, and falls.\nThe post inside a french chapel, wooden automata set silk in motion to reveal the invisible language of air appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage-designboom-700-500x400-22b08q85r556.jpg",
-              "source": "designboom",
-              "published": 1798024054
-            },
-            {
               "title": "snøhetta and batlleiroig win competition for liceu mar, a cultural landmark on barcelona’s waterfront",
               "link": "https://www.designboom.com/architecture/snohetta-batlleiroig-competition-liceu-mar-cultural-landmark-barcelona-waterfront/",
               "summary": "the winning proposal allocates just 10–15% of the 46,000 sqm moll d’espanya site to the cultural building, prioritizing open space and public access to the mediterranean.\nThe post snøhetta and batlleiroig win competition for liceu mar, a cultural landmark on barcelona’s waterfront appeared first on designboom.",
@@ -3566,14 +3566,6 @@
               "image": "https://www.designboom.com/wp-content/uploads/2026/12/hong-kong-design-centre-designboom-700-1-500x400-22b08q85r109.jpg",
               "source": "designboom",
               "published": 1798018224
-            },
-            {
-              "title": "ulf mejergren architects stacks wrapped christmas presents into tapering winter shelter",
-              "link": "https://www.designboom.com/art/ulf-mejergren-architects-uma-wrapped-christmas-presents-tapering-winter-shelter/",
-              "summary": "using cardboard boxes, wrapping paper, and ribbons as uniform building units, UMA applies principles of material accumulation to carve a small interior space inside a pile of christmas presents.\nThe post ulf mejergren architects stacks wrapped christmas presents into tapering winter shelter appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/christmas-gift.hut-ulf-mejergren-architects-uma-sweden-designboom-700-500x400-22b08q85r638.jpg",
-              "source": "designboom",
-              "published": 1798010740
             },
             {
               "title": "TOP 10 fashion design moments of 2026",
@@ -3596,8 +3588,72 @@
           "name": "CoinPost",
           "url": "https://coinpost.jp/?feed=rss2",
           "status": "ok",
-          "updated": 1798172928,
+          "updated": 1798201148,
           "articles": [
+            {
+              "title": "機関12社の2026年ビットコイン・仮想通貨予測の結果、的中率47％",
+              "link": "https://coinpost.jp/?p=753656",
+              "summary": "ビットワイズやグレースケールなど4社が2026年に見込んだビットコインの最高値更新は実現せず、価格は年初来で約46％下落した。12社の予想94件の的中率は47％で、方向性だけを示した予想は75％が的中した。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798198252
+            },
+            {
+              "title": "enish、暗号資産トレジャリー事業を終了へ 量子懸念と資金確保で",
+              "link": "https://coinpost.jp/?p=753888",
+              "summary": "enishは25日、暗号資産を保有・運用するアクティブ・トレジャリー事業を12月末で終了すると発表した。暗号技術の安全性をめぐる懸念と手元資金の確保が理由。4億円の取得計画をやめ、ゲーム事業に7億8,700万円を充てる計画。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798191258
+            },
+            {
+              "title": "Zaif、モナコインなど4銘柄を取扱廃止へ",
+              "link": "https://coinpost.jp/?p=753882",
+              "summary": "仮想通貨取引所Zaifは、モナコイン（MONA）など4銘柄の取扱いを2027年2月3日に廃止する。板取引は1月22日に終了し、スケブコイン（SKEB）の出金申請は25日まで。残高の扱いと国内他社の取扱状況をまとめた。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798190481
+            },
+            {
+              "title": "JBA、暗号資産の源泉分離課税の選択制や法人税見直しなどを要望",
+              "link": "https://coinpost.jp/?p=753851",
+              "summary": "日本ブロックチェーン協会（JBA）は25日、2027年度の暗号資産税制改正要望を政府に提出した。確定申告が不要になる源泉分離課税の選択制、ステーキング報酬への20.315％の分離課税、交換時の課税繰延べなど9項目の内容を整理する。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798186400
+            },
+            {
+              "title": "JPYSC、1月6日にイーサリアム上で流通開始 税制大綱決定受け",
+              "link": "https://coinpost.jp/?p=753797",
+              "summary": "SBIグループの信託型円建てステーブルコイン「JPYSC」が2027年1月6日、イーサリアム上で流通を始める。税制改正大綱の閣議決定を受けた対応で、発行残高は325億円。入出庫の条件やトークン化MMFとの連携計画をまとめた。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798180705
+            },
+            {
+              "title": "証拠金利子の非課税特例、暗号資産デリバティブも対象へ 金融庁説明",
+              "link": "https://coinpost.jp/?p=753790",
+              "summary": "金融庁は2027年度税制改正の資料で、海外金融機関が受け取る証拠金利子の非課税特例に暗号資産デリバティブ取引を加えると説明した。これまで除外してきた理由と、登録済み銘柄に限る対象範囲、適用開始の時期を整理する。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798179544
+            },
+            {
+              "title": "中国、仮想通貨マイニング規制の対象を明確化へ 機器製造や修理も",
+              "link": "https://coinpost.jp/?p=753778",
+              "summary": "中国の国家発展改革委員会は12月22日、仮想通貨マイニングの定義を明確にする通知案を公表した。マイニング機器の輸入や製造、修理に加え、プールの運営も対象に挙げる。意見募集は2027年1月21日まで。2月の8部門通知との違いも整理する。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798178416
+            },
+            {
+              "title": "金融庁、補正予算案でサイバー対策に21.9億円 全体の6割",
+              "link": "https://coinpost.jp/?p=753782",
+              "summary": "金融庁は2026年度第2次補正予算案で、金融分野のサイバー対策に21.9億円を計上した。同庁分の約6割を占める。2027年度予算案の量子対策支援と、暗号資産交換業者に求める自己評価や疑似攻撃テストの内容をまとめる。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798178100
+            },
             {
               "title": "スタークウェアCEO、スタークネットの2027年予測を公開 耐量子L1立ち上げ予定",
               "link": "https://coinpost.jp/?p=753725",
@@ -3647,7 +3703,7 @@
               "published": 1798156832
             },
             {
-              "title": "ビットコイン暗号技術SHA-256、42段階の簡略版が突破されるも完全版に影響なし",
+              "title": "ビットコインや銀行の暗号技術SHA-256、簡略版が突破されるも完全版に影響なし",
               "link": "https://coinpost.jp/?p=753659",
               "summary": "ビットコインが使う暗号技術SHA-256で、全64段階の計算を42段階に減らした簡略版が突破された。異なるデータから同じ計算結果が出る例が見つかったもので、論文は仮想通貨ビットコインも使う完全版には影響しないとしている。",
               "image": "",
@@ -3661,70 +3717,6 @@
               "image": "",
               "source": "CoinPost",
               "published": 1798152036
-            },
-            {
-              "title": "日銀の植田総裁、AI動向を利上げ判断の点検ポイントに サイバー脅威も指摘",
-              "link": "https://coinpost.jp/?p=753639",
-              "summary": "日銀の植田総裁は24日、AIを巡る動向を利上げの時期やペースを検討する重要な点検ポイントの一つに挙げ、サイバーセキュリティの脅威の高まりも指摘した。暗号資産でもハッキング被害が過去最大となり、量子コンピュータへの備えが進んでいる。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798149939
-            },
-            {
-              "title": "セイラー会長が予測「最後のビットコイン採掘後の2140年もネットワークは強固」",
-              "link": "https://coinpost.jp/?p=753640",
-              "summary": "ストラテジーのセイラー会長が、最後のビットコインが採掘される2140年の予測をXに投稿した。新規発行の終了後もネットワークは強くなり続けると話した。一方、ヴィタリック・ブテリン氏は過去にマイナーの手数料収入の不足を指摘していた。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798148442
-            },
-            {
-              "title": "仮想通貨ウォレット接続サービスWalletConnectに不正アクセス、決済利用者の個人情報が対象に",
-              "link": "https://coinpost.jp/?p=753641",
-              "summary": "仮想通貨のウォレットとアプリをつなぐWalletConnectが、社内システムへの不正アクセスを公表した。決済サービスの一部利用者の個人情報が対象で、ウォレット接続や取引が侵害された形跡は現時点で見つかっていない。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798147244
-            },
-            {
-              "title": "XRPやソラナの現物ETFは2026年も流入超、ビットコインは1.2億兆円流出",
-              "link": "https://coinpost.jp/?p=753642",
-              "summary": "米国の仮想通貨現物ETFは2026年、ビットコインから約78億ドルが流出した一方、XRPやソラナは流入超を保った。累積流入額はXRPがソラナを超え、1本当たりの月平均流入額ではジーキャッシュが両銘柄を上回った。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798146046
-            },
-            {
-              "title": "21shares、HYPE2倍レバレッジ型など仮想通貨ETF6本を1月に提供終了へ",
-              "link": "https://coinpost.jp/?p=753632",
-              "summary": "21sharesが、HYPEの2倍レバレッジ型など米国上場の仮想通貨ETF6本を清算すると発表した。取引は2027年1月4日に終了し、8日に清算する予定で、未売却の保有分は純資産価値で自動的に現金化される。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798138813
-            },
-            {
-              "title": "ロシア最大手銀スベルバンク、アプリでビットコインとイーサリアムの売買開始",
-              "link": "https://coinpost.jp/?p=753602",
-              "summary": "ロシア最大手銀行スベルバンクは24日、銀行アプリでビットコイン（BTC）とイーサリアム（ETH）の売買を全顧客に開放したと発表。ウォレット開設の申請は4万件を超えた。USDTの追加時期や、一般投資家に課される年間購入上限も伝える。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798120826
-            },
-            {
-              "title": "イーサリアム供給が過去最多 2026年に約99万ETH増＝分析",
-              "link": "https://coinpost.jp/?p=753593",
-              "summary": "イーサリアムの供給量が過去最多となり、2026年は約99.4万ETH増えた。12月1日から22日の焼却などによる減少分は発行量の8.5％。保有者の持ち分への影響と、「ヘゴタ」候補から外れた発行量削減案の経緯をまとめた。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798119058
-            },
-            {
-              "title": "トム・リー氏、報酬約1.9億ドルを説明 ビットマインはETH含み損",
-              "link": "https://coinpost.jp/?p=753583",
-              "summary": "ETHを大量保有する米ビットマインのトム・リー会長が、2026年度の報酬1億8,808万ドルを擁護した。現金3,300万ドルは業績目標の達成を条件とせず、株式は最大600万株のうち450万株がETH保有比率や株価などに連動する。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798117242
             }
           ]
         },
@@ -3732,8 +3724,56 @@
           "name": "Cointelegraph Japan",
           "url": "https://jp.cointelegraph.com/rss",
           "status": "ok",
-          "updated": 1798172928,
+          "updated": 1798201148,
           "articles": [
+            {
+              "title": "米通貨監督庁、ステーブルコイン発行の資金要件を再検討 運営費12カ月分の確保、業界は広告費の除外を要望",
+              "link": "https://cointelegraph.jp/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "米国でステーブルコインの裏付け資産とは別に、発行会社が確保する運営資金の算定方法が争点となった。業界団体は広告宣伝費などを計算から外すよう求めている。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798195380
+            },
+            {
+              "title": "ウォレット追跡のCielo、年内にサービス終了 出金とデータの書き出しは1月20日まで",
+              "link": "https://cointelegraph.jp/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "利用者が75万人を超えたというCieloが、追跡と取引の両サービスを終了する。ソラナの自動売買ツールを買収してから約5カ月。来年分の利用料を前払いした対象者には暗号資産で返金する。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798189920
+            },
+            {
+              "title": "銀行が耐量子暗号への移行を前倒し、2027年に重点 AIの進歩で「3〜8年の計画が3〜12カ月に」ダニー・ライアン氏",
+              "link": "https://cointelegraph.jp/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "銀行がセキュリティー対策に人員や予算を振り向け始めた。一方、欧州の銀行の73％は委託先の移行計画を文書で把握していない。イーサリアムの大型更新を率いたダニー・ライアン氏に聞いた。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798186560
+            },
+            {
+              "title": "韓国の銀行・証券、7割がステーブルコインで提携や出資を計画 韓国銀行が31社を調査、実施済みは16.1％",
+              "link": "https://cointelegraph.jp/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "韓国の金融機関で、ステーブルコイン事業に他社との提携や出資を通じて参入しようとする動きが広がっている。一方、ハッキングなどのリスクを緊急時の対応計画に織り込んだとの回答は14.3％だった。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798184040
+            },
+            {
+              "title": "ウクライナ、暗号資産の利益に原則23％課税へ ゼレンスキー大統領が署名、暗号資産同士の交換は非課税",
+              "link": "https://cointelegraph.jp/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "ウクライナで暗号資産市場の規制と課税を定めた法律が成立した。主要規定は2027年7月1日に施行予定。施行前から保有する資産には売却代金の10％を納める経過措置も設けた。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798179780
+            },
+            {
+              "title": "米中の貿易休戦、来年7月まで延長 24日はビットコインとアジア株がそろって上昇、台湾株は2％高",
+              "link": "https://cointelegraph.jp/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "米中が関税引き上げの猶予を半年延ばした。ビットコインは24日午後4時に4万7595ドル（約771万円）をつけ、日経平均株価は0.7％上昇した。一方、先端AI半導体を巡る米中の対立は続く。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798175340
+            },
             {
               "title": "Evernode、攻撃受けネットワーク停止へ EVRの購入を控えるよう呼びかけ、新トークンで再始動を計画",
               "link": "https://cointelegraph.jp/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3925,54 +3965,6 @@
               "image": "",
               "source": "Cointelegraph Japan",
               "published": 1798063380
-            },
-            {
-              "title": "ビットコインは二つに分かれるのか 量子攻撃に備えた資産凍結案、サトシの110万BTCも焦点に",
-              "link": "https://cointelegraph.jp/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "量子コンピューターによる盗難を防ぐためなら、長く動いていないビットコインの送金を制限してもいいのか。ファイアブロックスの共同創業者は、意見の対立がネットワークの分裂に発展するとみている。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798032360
-            },
-            {
-              "title": "銀行預金と暗号資産、盗まれたお金は取り戻せるか AIと量子時代に問われる補償の範囲",
-              "link": "https://cointelegraph.jp/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "銀行は本人確認をやり直し、口座を復旧できる。暗号資産を自分で管理する場合、誰が被害を補償するのか。暗号技術が破られた場合に利用者を守る仕組みの違いを、研究者らに聞いた。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798028940
-            },
-            {
-              "title": "バングラデシュの銀行、ネット取引を順次再開 サイバー攻撃を警戒し数十行が制限、重大な被害報告なし",
-              "link": "https://cointelegraph.jp/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "中央銀行の警告を受け、同じようなソフトウエアを使う銀行にも予防的なサービス停止が広がった。全面再開に踏み切った銀行がある一方、一部では取引制限が続く。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798026060
-            },
-            {
-              "title": "AI同士の決済、2027年に商用化へ近づくか ChatGPTなど6モデルの予想は平均43.9％",
-              "link": "https://cointelegraph.jp/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "香港科技大学とハッシュキーが480のAIエージェントに来年の業界予測を評価させた。AIが自ら支払う仕組みの普及を巡り、企業が繰り返し使う理由やコストを削減できるかに疑問が集まった。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798023180
-            },
-            {
-              "title": "盗まれた資金は暗号資産に換えると追えないのか 仏銀行で推計2億2000万ユーロの被害、追跡巡り見解に差",
-              "link": "https://cointelegraph.jp/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "銀行が欧州中央銀行に報告したサイバー関連の事案は前年の45件から90件に増えた。盗まれた資金を暗号資産に換えた後、どこまで行方を追えるのか。銀行監督当局と調査会社の見方は分かれる。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798020960
-            },
-            {
-              "title": "エヌビディア株トークン、年初来の売買代金が1億ドル突破 テスラを逆転、51日間でそれまでの10カ月分を超える",
-              "link": "https://cointelegraph.jp/markets/nvidia-stock-token-trading-volume-100-million-kraken-tesla?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "クラーケンのドル建て市場で米テック大手7社の株式トークンを比べた。10月末までの累計で首位だったテスラをエヌビディアが11月に追い抜き、12月21日までに約2300万ドル（約37億円）の差をつけた。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798019460
             }
           ]
         }
@@ -3987,8 +3979,40 @@
           "name": "NHK 国際",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
           "status": "ok",
-          "updated": 1798172928,
+          "updated": 1798201148,
           "articles": [
+            {
+              "title": "北京 冬でも楽しみたい 中国伝統の「夏の音」",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261218de93957",
+              "summary": "中国 北京では、夏場に鳴くキリギリスの一種「グオグオ」を冬まで大切に育てて、鳴く音を楽しむ文化があります。\n近年は、都市化とともに少しずつ姿を消しつつある伝統ですが、いまも守り続ける人たちも。\n古…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798195400
+            },
+            {
+              "title": "【動画】トルコの郷土料理「ベイラン」 冬に大人気 その味は？",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261214de91184",
+              "summary": "冬になると氷点下の冷え込みになることもあるトルコ南部のガジアンテプ\n羊の肉とお米、とうがらしなどのスパイスを入れて強い火力で煮込むのが、郷土料理の「ベイラン」です\n地元の人たちに大人気の「ベイラン…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798190034
+            },
+            {
+              "title": "茂木外相 1月初旬に東南アジア3か国訪問を発表",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97573",
+              "summary": "茂木外務大臣は年明けからインドネシアやカンボジアなど東南アジア3か国を歴訪すると発表しました。12月に決定した新たな安全保障関連の3文書の内容などを説明し、具体的な協力を進めていく契機にしたいとしてい…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798183680
+            },
+            {
+              "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月25日の動き）",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261111de74086",
+              "summary": "ロシアによるウクライナに対する軍事侵攻が続いています。\nウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる25日（日本時間）の動きを…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798176360
+            },
             {
               "title": "イラク首相が来月訪日 9年ぶりの首脳会談へ",
               "link": "https://news.web.nhk/newsweb/na/nd-20261225de97438",
@@ -4008,10 +4032,10 @@
             {
               "title": "トランプ大統領“半導体の輸出規制強化法案に署名成立させる”",
               "link": "https://news.web.nhk/newsweb/na/nd-20261225de97312",
-              "summary": "アメリカのトランプ大統領は、中国などへの先端半導体や半導体製造装置の輸出規制を強化する法案に署名し成立させる意向を明らかにしました。\n中国が強く反発しているほか、法案には、同盟国に対し半導体製造装置…",
+              "summary": "アメリカのトランプ大統領は、中国などへの先端半導体や半導体製造装置の輸出規制を強化する法案に署名し成立させる意向を明らかにしました。中国が強く反発しているほか、法案には、同盟国に対し半導体製造装置の輸…",
               "image": "",
               "source": "NHK 国際",
-              "published": 1798165228
+              "published": 1798165200
             },
             {
               "title": "米国防総省が新サイバー戦略 対中抑止や民間企業活用を重視",
@@ -4460,46 +4484,6 @@
               "image": "",
               "source": "NHK 国際",
               "published": 1797885301
-            },
-            {
-              "title": "関西財界代表団 中国副首相と会談 輸出規制強化の緩和求める",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261222de95428",
-              "summary": "日中関係が悪化した状態が続く中、中国・北京を訪問している関西の経済界の代表団は21日、中国政府で経済政策を統括する何立峰副首相と会談し、中国が行っているレアアースを含む軍民両用の品目の輸出規制の強化に…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1797884712
-            },
-            {
-              "title": "ヒズボラ「武装解除を拒否」 レバノンで大規模な反政府デモ",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261221de95389",
-              "summary": "中東のレバノンで、政府とイスラム教シーア派組織ヒズボラが武装解除をめぐり対立を深めるなか、ヒズボラの支持者が武装解除に反対する大規模な反政府デモを行い混乱の拡大が懸念されています。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1797860119
-            },
-            {
-              "title": "ゼレンスキー大統領“ドイツから防空システム追加供与”",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261221de95381",
-              "summary": "ウクライナで防空能力の強化が課題となる中、ゼレンスキー大統領は、ドイツから新たな防空システムが追加で供与されたと述べ、謝意を示しました。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1797857729
-            },
-            {
-              "title": "中国軍空母が遠方海域の実戦想定訓練を終了 2か月余りは最長",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261221de95374",
-              "summary": "中国海軍の空母「遼寧」は西太平洋などで行った実戦を想定した訓練を21日終了しました。訓練期間は2か月余りにおよび、海上展開の記録としては最も長いとしています。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1797855216
-            },
-            {
-              "title": "【詳細】ロシア ウクライナに軍事侵攻（12月21日の動き）",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261111de74082",
-              "summary": "ロシアによるウクライナに対する軍事侵攻が続いています。\nウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる21日（日本時間）の動きを…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1797853980
             }
           ]
         },
@@ -4507,15 +4491,15 @@
           "name": "BBC World",
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
           "status": "ok",
-          "updated": 1798172928,
+          "updated": 1798201148,
           "articles": [
             {
-              "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+              "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
               "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-              "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+              "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
               "image": "",
               "source": "BBC World",
-              "published": 1798168582
+              "published": 1798200592
             },
             {
               "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
@@ -4610,8 +4594,88 @@
           "name": "AUTOMATON",
           "url": "https://automaton-media.com/feed/",
           "status": "ok",
-          "updated": 1798172928,
+          "updated": 1798201148,
           "articles": [
+            {
+              "title": "Steamの積みゲーを本気で崩そうと「1年で160本以上クリア」したゲーマーあらわる。頭脳と根性のスパルタ消化術、なお今年買ったゲームは100本以上",
+              "link": "https://automaton-media.com/articles/newsjp/20261225-487135/",
+              "summary": "“積みゲー”消化に本気で取り組み、1年で160本以上をクリアしたプレイヤーが現れた。しかし、今年新たに購入したゲームは100本以上あるそうだ。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798184061
+            },
+            {
+              "title": "VTuber特化のAWUがSteam向けに「3つのゲームブランド」を一挙新設。VTuberと広げる新レーベル、“パーティーゲームのパブリッシング”もがっつり支援",
+              "link": "https://automaton-media.com/articles/newsjp/20261225-487132/",
+              "summary": "AWUは12月25日、Steamで展開する3つのゲームブランドを新設した。自社開発だけでなく、作品のパブリッシングを手がけるブランドもあるという。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798180114
+            },
+            {
+              "title": "最大4人協力・“地球まるごと皮むき”ゲーム『Peel the Earth』発表。緑の大地がどんどん茶色く、素手から始める壮大すぎ環境破壊労働",
+              "link": "https://automaton-media.com/articles/newsjp/20261225-487122/",
+              "summary": "kohlgamesは12月24日、『Peel the Earth』を発表した。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798173404
+            },
+            {
+              "title": "「圧倒的に好評」な個性派ダンスバトル『亜電』の続編、『萌学亜電』発表。今度はダンスの力で学園から脱出",
+              "link": "https://automaton-media.com/articles/newsjp/20261225-487112/",
+              "summary": "鷹館氏は12月25日、『萌学亜電』を発表した。本作は2024年12月にリリースされたSFダンスバトル『亜電』の続編となる。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798172078
+            },
+            {
+              "title": "協力マルチ対応の新たなゾンビサバイバル『Zeverland』来年2月17日早期アクセス配信へ。日用品から珍武器DIY、“武装キャンピングカー”で終末世界を駆け抜ける",
+              "link": "https://automaton-media.com/articles/newsjp/20261225-487101/",
+              "summary": "Quantum Quirksは12月24日、『Zeverland』を2027年2月17日に早期アクセス配信すると発表した。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798170304
+            },
+            {
+              "title": "基本プレイ無料『白銀の城』の事件では推理をミスると偽エンディング、“推しキャラ”すら安全じゃない。太ももやタイツとスリルが入り混じるガチミステリー",
+              "link": "https://automaton-media.com/articles/columnjp/20261225-487061/",
+              "summary": "『白銀の城』のストーリーやサブクエストの“容赦ない作り”に肝を冷やすことになった。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798167608
+            },
+            {
+              "title": "日テレの現実侵食系ミステリーゲーム『流出したドラマ台本』がっつり1650円引きセール中。『Her Story』風の映像検索に“本物の地上波ドラマ”まで絡んでくる不穏な謎解きARG",
+              "link": "https://automaton-media.com/articles/newsjp/20261225-487080/",
+              "summary": "日本テレビが展開するARGブランドMinibreak.は12月25日、ミステリーゲーム『流出したドラマ台本』の年末年始限定セールを開始した。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798167601
+            },
+            {
+              "title": "Nintendo Switch 2/Switchの新作もお安い「新春セール」12月28日より開催へ。激レア『マインクラフト』や、『ゼルダ無双 封印戦記』『FFレゾナンス』などがセール対象に",
+              "link": "https://automaton-media.com/articles/newsjp/20261225-487050/",
+              "summary": "任天堂は12月25日、ニンテンドーeショップ・Nintendo Storeにて、「ニンテンドーeショップ 新春セール」を12月28日から開催すると発表した。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798163031
+            },
+            {
+              "title": "ニンテンドープリペイドカード9000円をコンビニで買うとさらに1000円分もらえるキャンペーン、なんと2年ぶりに開催へ。セブン、ファミマ、ローソンにて",
+              "link": "https://automaton-media.com/articles/newsjp/20261225-487053/",
+              "summary": "セブン‐イレブン、ファミリーマート、ローソンのコンビニエンスストアにて、ニンテンドープリペイドカードを対象とした期間限定キャンペーンが12月28日より開催されることが発表された。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798162851
+            },
+            {
+              "title": "アクションゲームの「1対多」がなんとかなるのは、実は“見えない順番待ち”があるから。『時オカ』のZ注目にも使われた、殺陣の流儀",
+              "link": "https://automaton-media.com/articles/newsjp/20261225-487043/",
+              "summary": "3Dアクションゲームでは、1対多の状況でも切り抜けられることが多い。袋叩きにされずに済むのは、ゲーム内での工夫があるという。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798159270
+            },
             {
               "title": "高評価ドット絵RPG『Sea of Stars』24時間限定で無料配布中、Epic Gamesストアにて。定価3380円の完全版がタダ",
               "link": "https://automaton-media.com/articles/newsjp/20261225-487029/",
@@ -4995,94 +5059,6 @@
               "image": "",
               "source": "AUTOMATON",
               "published": 1797922154
-            },
-            {
-              "title": "ゲーム制作ツール「アクションゲームツクール G」大型アプデで、「オンラインマルチ」「物理演算」など解禁。初の“Godot採用”ツクール、進化続く",
-              "link": "https://automaton-media.com/articles/newsjp/20261222-486453/",
-              "summary": "Gotcha Gotcha Gamesは12月22日、ゲーム制作ツール「アクションゲームツクール G」向けに大型アップデートVer.2.2を配信した。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797919013
-            },
-            {
-              "title": "『アークナイツ：エンドフィールド』バージョン2.0先行プレイ感想。「辛さ」のあるストーリー、「理解しやすい」工業要素、「やり込みがいのある」新戦闘コンテンツ。自ら積み残した宿題に応える『エンドフィールド』新進化",
-              "link": "https://automaton-media.com/articles/reportjp/ake-20261222-486420/",
-              "summary": "サービス開始からまもなく1周年を迎えようとしている『アークナイツ：エンドフィールド』。過去最大のアップデートとなるバージョン2.0を先行してプレイする機会に恵まれたため、その模様をお届けしよう。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797912015
-            },
-            {
-              "title": "『鳴潮』Ver4.0実装予定の装着型メカを先行して体験してきた。空を飛んだり、海に潜ったり、実質的にバトルで4人目の存在となったりする頼もしいメカ",
-              "link": "https://automaton-media.com/articles/reportjp/wuwa-20261222-486398/",
-              "summary": "『鳴潮』のVer4.0をひと足早く体験する機会を得た。弊誌は中国・広州で行われたメディア向け試遊イベントに参加し、約2時間試遊した感想を本稿でお届けしたい。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797908484
-            },
-            {
-              "title": "東方二次創作“マッスル”対戦アクション『東方肉弾幕』無料版公開。みんな筋肉ムキムキの謎異変に拳で闘う“肉弾幕ごっこ”、製品版とも対戦できる",
-              "link": "https://automaton-media.com/articles/newsjp/20261222-486378/",
-              "summary": "同人ゲームサークル領域ZEROの代表ずっき氏は12月22日、3D対戦アクションゲーム『東方肉弾幕』の無料プレイ版を公開した。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797908404
-            },
-            {
-              "title": "OpenAIの“3Dゲーム開発にも強い”最新AI「GPT-Ada」発表。2週間で作ったゲーム2本をいきなり無料公開",
-              "link": "https://automaton-media.com/articles/newsjp/20261222-486386/",
-              "summary": "OpenAIは12月21日、3D表現に強い最新AIモデル「GPT-Ada」を発表した。あわせて、GPT-Adaを利用して2週間で作成したという2本のゲームがPC向けに無料公開されている。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797906669
-            },
-            {
-              "title": "突如現れた『アランドラ』の怪しいSteam移植版、開発元マトリックスが「一切関与してない」と明言。“勝手移植”疑惑に、本家が動く",
-              "link": "https://automaton-media.com/articles/newsjp/20261222-486370/",
-              "summary": "株式会社マトリックスは12月21日、先日突然公開された『ALUNDRA（アランドラ）』のSteamストアページについて声明を発表。同社が開発・販売等に一切関与していないことを明らかにした。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797902884
-            },
-            {
-              "title": "ぶっ壊れ麻雀ローグライク『黄泉に落ちても麻雀』24時間限定で無料配布中、Epic Gamesストアにて。定価1650円の「圧倒的に好評」ゲーム",
-              "link": "https://automaton-media.com/articles/newsjp/20261222-486360/",
-              "summary": "Epic Gamesストアにて12月22日、『黄泉に落ちても麻雀』の無料配布が開始された。中国式麻雀をベースにデッキ構築ローグライク要素を加えたゲームだ。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797868857
-            },
-            {
-              "title": "「圧倒的に好評」“輪”リズムゲーム『Beatblock』正式リリース。ぐるぐるパドルでビートを刻む人気作、日本語テストも開始",
-              "link": "https://automaton-media.com/articles/newsjp/20261221-486348/",
-              "summary": "SKY HOUR WORKSは12月16日、BubbleTabbyが手がける『Beatblock』を正式リリースした。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797850011
-            },
-            {
-              "title": "『The Witness』開発者による新作『Order of the Sinking Star』、PS5/Switch 2版が「20％オフ」の初セール中。気が遠のく“1000問超え”濃厚パズル天国",
-              "link": "https://automaton-media.com/articles/newsjp/20261221-486331/",
-              "summary": "弊社アクティブゲーミングメディアのパブリッシングブランドPLAYISMは12月21日、『Order of the Sinking Star』Nintendo Switch 2/PS5版のセールを開始した。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797845386
-            },
-            {
-              "title": "作業集中アプリ『gogh』大型アプデで、「フレンドを無料で招待」できるように。大人数ならもっとはかどる",
-              "link": "https://automaton-media.com/articles/newsjp/20261221-486313/",
-              "summary": "株式会社ambrは12月21日、『gogh: Focus with Your Avatar』向けに大型無料アップデートv4.2.0を配信した。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797841845
-            },
-            {
-              "title": "RPG制作ツール「RPG Developer Bakin」アプデでイベントがさらに作りやすく、まずはベータ向けとして。変数選択の改善なども実施",
-              "link": "https://automaton-media.com/articles/newsjp/20261221-486218/",
-              "summary": "スマイルブームは12月21日、「RPG Developer Bakin」のアップデートVer.2.8をベータ版として配信開始した。イベントパネルの挿入方法追加や、変数選択の改善などが実施されている。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797840002
             }
           ]
         },
@@ -5090,87 +5066,151 @@
           "name": "gamebiz",
           "url": "https://gamebiz.jp/feed.rss",
           "status": "ok",
-          "updated": 1798172929,
+          "updated": 1798201149,
           "articles": [
             {
-              "title": "【お知らせ】エンタメ業界特化の人材派遣・案件紹介サービス『gamebiz Career』を本日よりプレオープン！",
-              "link": "https://gamebiz.jp/news/437232",
-              "summary": "株式会社gamebizは、エンタメ業界に特化した人材派遣及びフリーランスへの案件紹介サービス『gamebiz Career』の企画・プロデュースを行い、同サービスが2026年12月25日よりTHE FIRST株式会社によって提供開始されることをお知らせいたします。\nエンタメ業界では今、プロジェクト単位での人材確保が大きな課題となっています。\n新作リリースや大型アップデート、イベントの前な…",
+              "title": "コーエーテクモゲームス、『Winning Post DREAMS』を使った「有馬記念」シミュレーション映像を公開",
+              "link": "https://gamebiz.jp/news/437269",
+              "summary": "コーエーテクモゲームスは、2027年3月25日に発売を予定している競馬シミュレーションゲーム「ウイニングポスト」シリーズの最新作『Winning Post DREAMS』(PlayStation 5 / Nintendo Switch 2 / Nintendo Switch / Windows(Steam))について、12月27日に発走予定の中央競馬のGIレース「有馬記念」をシミュレーション…",
               "image": "",
               "source": "gamebiz",
-              "published": 1798172160
+              "published": 1798196160
             },
             {
-              "title": "QualiArtsとカバー、『ホロドリ』が1月21日から台北南港展覧館1館で開催される「台北ゲームショウ2027」にブース出展",
-              "link": "https://gamebiz.jp/news/437231",
-              "summary": "QualiArtsは、本日（12月25日）、カバー<5253>と共同で開発・運営する「ホロライブ」初の公式ゲーム『hololive Dreams（ホロライブドリームス）』（以下『ホロドリ』）が、2027年1月21日から24日まで台北南港展覧館1館で開催される「台北ゲームショウ2027（Taipei Game Show 2027）」にブース出展することを発表した。\n会場では、ホロライ…",
+              "title": "CTW、新作ゲーム『神契学園(しんけいがくえん)』の正式サービスを「G123」で開始",
+              "link": "https://gamebiz.jp/news/437268",
+              "summary": "CTWは、2026年12月25日、新作ゲーム『神契学園(しんけいがくえん)』の正式サービスを無料ゲームサービス「G123」で開始した。基本プレイ無料(ゲーム内アイテム課金制)で、ダウンロード不要のままスマートフォンやPCのブラウザからプレイできる。また、正式サービスの開始にあわせてリリース記念PVも公開している。\n本作は、神話の神々の名を持つ美女「英霊」たちを集めて育てる学園放置RPG。ゼ…",
               "image": "",
               "source": "gamebiz",
-              "published": 1798172100
+              "published": 1798192080
             },
             {
-              "title": "GOODROID×ThinkingAI対談で見えた「AIと人の境界」― 世界で戦うカジュアルゲーム会社は、AIとどう向き合うのか",
-              "link": "https://gamebiz.jp/news/437159",
-              "summary": "ハイパーカジュアルゲームを軸に、世界市場で勝負を続けるGOODROID。2026年3月にグローバル配信を開始した『Bus Traffic Fever!』は、7月に日本国内での配信を始めた時点で全世界累計2,000万ダウンロードを突破している。ゲーム開発の現場で生成AIの活用が急速に広がる一方、「どこまでAIに任せ、何を人の手に残すのか」は各社がいまも模索を続けるテーマだ。今回は、GOODRO…",
+              "title": "Cygames、オウンドメディア『Cygames Magazine』にて【サイゲームス メモリーズ】アートでたどる『ワールドフリッパー』と題した記事を公開",
+              "link": "https://gamebiz.jp/news/437265",
+              "summary": "Cygamesはオウンドメディア『Cygames Magazine』において、【サイゲームス メモリーズ】アートでたどる『ワールドフリッパー』と題した記事を公開した。\n●記事概要サイゲームスは2026年5月9日に設立15周年を迎えた。\n「サイゲームス メモリーズ」はこの節目を機に、これまでにリリースしてきたゲーム作品を、アートを切り口にして振り返っていく連載企画。\n第8回で…",
               "image": "",
               "source": "gamebiz",
-              "published": 1798171200
+              "published": 1798191120
             },
             {
-              "title": "INDEXG、SNKオールスターRPG『SNKクロスオーバー』の正式サービス開始",
-              "link": "https://gamebiz.jp/news/437229",
-              "summary": "INDEXG LIMITEDは、2026年12月25日、iOS/Android向けオールスターRPG『SNKクロスオーバー』の正式サービスを開始した。価格は基本プレイ無料(アイテム課金あり)。あわせて、事前登録者数達成に応じた全プレイヤーへの特典配布や、公式Xでの記念キャンペーン、新サーバー限定イベントの開催についても発表を行っている。\n本作は、SNK公式ライセンスのもと歴代の人気タイトル…",
+              "title": "コナミアーケードゲームス、『麻雀ファイトガール』を「コナステ」でリリース決定…事前登録の受付開始",
+              "link": "https://gamebiz.jp/news/437267",
+              "summary": "コナミアーケードゲームスは、2026年12月25日、『麻雀ファイトガール』をスマートフォンでアーケードゲームが楽しめる「コナステ」で配信することを決定した。あわせて事前登録キャンペーンを開始したほか、12月29日から12月31日に東京ビッグサイトで開催される「コミックマーケット109」の麻雀ファイトガールブースにて、コナステ版『麻雀ファイトガール』の試遊を実施する。配信日は未定である。\n本…",
               "image": "",
               "source": "gamebiz",
-              "published": 1798170780
+              "published": 1798190040
             },
             {
-              "title": "セガ、『ペルソナ５: The Phantom X』Ver.5.1アップデートに新★5キャラ「エリザベス」が登場！",
-              "link": "https://gamebiz.jp/news/437228",
-              "summary": "セガは、『ペルソナ５: The Phantom X』において、Ver.5.1アップデートを実施した。今回のアップデートでは、『ペルソナ３ リロード』（以下、『P3R』）とのコラボイベント“月夜に旅立つ群青”を開催するほか、新★５キャラクターとして『P3R』の「エリザベス」が登場する。■Ver.5.1 アップデートを紹介した公式放送はこちら！\n◆コラボイベント“月夜に旅立つ群青”\nコラボイベン…",
+              "title": "U-NEXT、冬アニメ配信ラインナップを発表！『ひらやすみ』『異世界転生騒動記』など独占・地上波先行配信をチェック",
+              "link": "https://gamebiz.jp/news/437266",
+              "summary": "U-NEXTは、2027年1月からU-NEXTで順次配信となる冬アニメについて、最速配信ラインナップを公開した。アニメ『ひらやすみ』『異世界転生騒動記』はU-NEXT他にて独占配信。さらに『おデブ悪女に転生したら、なぜかラスボス王子様に執着されています』は地上波放送より1週間早く視聴できる。『電撃デイジー』『スピリットサークル』などは地上波放送と同時に、『風を継ぐもの』『SAKAMOTO…",
               "image": "",
               "source": "gamebiz",
-              "published": 1798170660
+              "published": 1798189680
             },
             {
-              "title": "ジー・モード、クリエイター鷹館が開発した『亜電』Nintendo Switch版の移植開発とパブリッシングを担当",
-              "link": "https://gamebiz.jp/news/437227",
-              "summary": "ジー・モードは、クリエイター鷹館が開発した『亜電(あでん)』について、Nintendo Switch版の移植開発とパブリッシングを担当することを発表した。配信日や価格、IARCレーティングはいずれも未定で、続報はジー・モード公式Xにて案内する予定だ。あわせて、『亜電』の続編となる『萌学亜電(もがくあでん)』の制作決定とSteamストアページの公開も明らかになっている。Nintendo Swi…",
+              "title": "GENDA、北米アミューズメント事業の立て直しへ 巡回の質と景品構成を見直し 既存店の収益改善を優先",
+              "link": "https://gamebiz.jp/news/437254",
+              "summary": "GENDA<9166>は12月25日、投資家から寄せられた質問と回答をまとめた「よくある質問と回答(2026年12月)」を公開した。今回の開示では、業績の下方修正の最大の要因となった北米アミューズメント事業について、取得後に生じたオペレーション上の課題や現在の状況、今後の改善策を詳しく説明している。\n同社は北米事業について、これまでの「投資を加速する分野」から、来期は「投資を厳選する分野」…",
               "image": "",
               "source": "gamebiz",
-              "published": 1798169760
+              "published": 1798189380
             },
             {
-              "title": "アピリッツFCP、『けものフレンズ３』で☆4「ホロケウ（CV. 早坂佳純）」が登場するすてっぷあっぷしょうたいを開催",
-              "link": "https://gamebiz.jp/news/437223",
-              "summary": "アピリッツ<4174>子会社のアピリッツ・ファンカルチャーパートナーは『けものフレンズ３』にて、『【神威のニホンオオカミ】』マカミすてっぷあっぷしょうたい』を開催中だ。\n今回、☆4『ホロケウ（CV. 早坂佳純）』が登場する。\nフレンズ紹介PVはこちら\n【タイトル概要】\n名称：けものフレンズ３\n対応OS：iOS / Android / PC\n価格：基本無…",
+              "title": "スクエニと第四境界、『パラノマサイト FILE444あわいの侵霊カメラ』無料配信を開始！呪いにまつわる変死事件を追うARG",
+              "link": "https://gamebiz.jp/news/437264",
+              "summary": "第四境界は、スクウェア・エニックスのミステリーアドベンチャーゲーム『パラノマサイト』シリーズとのコラボレーションARG『パラノマサイト FILE444あわいの侵霊カメラ』の配信を開始した。本作は完全無料で、スマートフォンのブラウザからすぐに体験できる。\n『パラノマサイト FILE444あわいの侵霊カメラ』はシリーズ初となる令和が舞台の作品で、ある呪いにまつわる変死事件を追う物語が展開さ…",
               "image": "",
               "source": "gamebiz",
-              "published": 1798169400
+              "published": 1798188660
             },
             {
-              "title": "中国スマホゲームヒットタイトルと日本発IPとのコラボ、2026年は前年同期比63.2%増の62件と大幅増【スパイスマート調査】",
-              "link": "https://gamebiz.jp/news/437226",
-              "summary": "スパイスマートは、中国App Storeの平均セールスランキングでTOP200に入った中国スマホゲームを対象に、2026年1月～11月に実施された日本発IPとの新規コラボイベントに関する調査結果を発表した。対象33タイトルで計62件の新規コラボを確認しており、対象月をそろえた1月～11月の前年同期比では、コラボ件数が38件から62件へと63.2%増(約1.6倍)、コラボ実施タイトル数も23タ…",
+              "title": "アプリボット、『ちいかわぽけっと』で「クリスマスの コーディネートガチャ」を開催中",
+              "link": "https://gamebiz.jp/news/437258",
+              "summary": "アプリボットが企画・制作・開発・運営を行う、「ちいかわ」初のスマホアプリ『ちいかわぽけっと』（以下、『ちいぽけ』）は、クリスマスの コーディネートガチャを開催中だ。\nクリスマスを彩る家具と部屋着を獲得できる 2つのコーディネートガチャをチェックしよう。\n『ちいかわぽけっと』概要・タイトル ： ちいかわぽけっと・価格 ： 基本プレイ無料（アプリ内課金あり）・対応OS ：…",
               "image": "",
               "source": "gamebiz",
-              "published": 1798168980
+              "published": 1798188540
             },
             {
-              "title": "WFS、『ヘブンバーンズレッド』最終章が2027年3⽉に開幕決定！ メインストーリーを⼀気に進められる「公式チートモード」を解放！",
-              "link": "https://gamebiz.jp/news/437225",
-              "summary": "ライトフライヤースタジオとKeyは、ドラマチック RPG『ヘブンバーンズレッド』において、12⽉24⽇配信の公式YouTube番組「ヘブバン情報局」にて、メインス トーリー最終章の開幕が2027年3⽉に決定したことを発表した。あわせて、3⽉の最終章開幕に向けて、12⽉25⽇11:00よりメインストーリ ーを⼀気に進められるメインストーリー「公式チートモード」を期間限定で解放！また、メ インストー…",
+              "title": "グリーHD、STRIVE元経営陣2名をファンド運営組合から除名 権限のない投資家対応や過去の運営上の疑義を指摘",
+              "link": "https://gamebiz.jp/news/437263",
+              "summary": "グリーホールディングス<3632>は12月25日、完全子会社のSTRIVEが運営するAT-Ⅱ投資事業有限責任組合(以下、AT-Ⅱファンド)の無限責任組合員であるSTRIVEⅡ有限責任事業組合について、元経営陣で組合員の2名を同日付で除名したと発表した。\n両氏は、STRIVEの代表取締役を務めていた人物で、グリーホールディングスは2026年3月30日、両氏について重大なコンプライアンス違反が…",
               "image": "",
               "source": "gamebiz",
-              "published": 1798168860
+              "published": 1798188540
             },
             {
-              "title": "春華堂、浜松市×『エヴァンゲリオン』のまち巡りイベント「ぐるっと！はまエヴァ」コラボ商品「うなぎパイミニ はまエヴァパッケージ」を27年1月10日より期間限定販売",
-              "link": "https://gamebiz.jp/news/437222",
-              "summary": "春華堂は、2027年1月10日（日）より、浜松市×『エヴァンゲリオン』のまち巡り大型イベント「ぐるっと！はまエヴァ」とコラボレーションしたオリジナル商品「うなぎパイミニ はまエヴァパッケージ」を、春華堂の直営店および一部の卸売店舗にて期間限定で販売する。\n春華堂が運営する「うなぎパイファクトリー」では、「ぐるっと！はまエヴァ」とのコラボレーションとして、工場見学の来場記念品を同イベ…",
+              "title": "CafeGroup、自社パブリッシング事業に参入…第1弾『ゲーム業界の七不思議』を発売 スターツ出版とのメディアミックスも展開",
+              "link": "https://gamebiz.jp/news/437249",
+              "summary": "CafeGroupは、12月23日、自社パブリッシングタイトルの第1弾となる『ゲーム業界の七不思議』を発売した。価格は2,990円（税込）。本作は、スターツ出版モキュメンタリーホラー小説コンテスト特別賞受賞作を原案としたARG（代替現実ゲーム）だ。連動企画として、同じ世界を舞台とした小説『「ゲーム業界の七不思議」完全攻略ガイド』も12月28日にスターツ出版より発売される。\n■ARG『ゲーム…",
               "image": "",
               "source": "gamebiz",
-              "published": 1798168500
+              "published": 1798187760
+            },
+            {
+              "title": "PandaShojo、AkoPaiさん主演のノベルゲームのタイトルを『むちむち看板娘のいる酒場 ～あこぱいと始める異世界スローライフ～』に決定",
+              "link": "https://gamebiz.jp/news/437261",
+              "summary": "サイバーステップのノベルゲームブランド「PandaShojo」は、コスプレやグラビアで活躍中のAkoPaiさんが主演・主役を務める新作ノベルゲームのタイトルが『むちむち看板娘のいる酒場 ～あこぱいと始める異世界スローライフ～』に決定したことを発表した。発売時期は2027年春を予定している(ゲーム概要欄には2026年冬予定とも記載)。また、ゲーム内で購入者の名前を呼んでくれる数量限定10名の受…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798187520
+            },
+            {
+              "title": "インフィニットループ、自分で作ったキャラクターがで動き出す『VRM Mate』配信開始！",
+              "link": "https://gamebiz.jp/news/437262",
+              "summary": "インフィニットループは、VRoid Hub の VRM モデルをデスクトップで動かせるデスクトップマスコットアプリ「VRM Mate」を、2026年12月25日に Steam でリリースした。価格は2,200円（税込）で、リリースから14日間は20%オフの1,760円（税込）。当初は11月30日の発売を予定していたが、Steam での配信に必要な手続きのため、発売を延期。今回満を持してリ…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798187400
+            },
+            {
+              "title": "enish、アクティブ・トレジャリー事業を12月末日をもって終了 主力であるゲーム事業に経営資源を集中へ",
+              "link": "https://gamebiz.jp/news/437260",
+              "summary": "enish<3667>は、12月25日、暗号資産の保有・運用を通じて財務収益機会の多様化を図るアクティブ・トレジャリー事業（以下「DAT事業」）を12月末日をもって終了し、主力であるゲーム事業に経営資源を集中することを発表した。\nまた、これに伴い、10月26日に公表した第24回新株予約権の発行および行使により調達する資金の使途を変更する。\n同社は、米国家安全保障局（NSA）による…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798187220
+            },
+            {
+              "title": "BOI、研究開発費が19億8700万円に拡大 大型RPG2本と新規サービス5本を軸に売上高1000億円を目指す",
+              "link": "https://gamebiz.jp/news/437240",
+              "summary": "バンク・オブ・イノベーション(BOI)<4393>の研究開発投資が拡大している。2026年9月期の研究開発費は19億8700万円となり、前期の12億4400万円から59.7%増加した。開発人員の拡充と複数の新作・新規サービスの開発を並行して進めており、同社が掲げる「大きく攻めるフェーズ」に向けた投資が本格化している。\n同社は「世界で一番『思い出』をつくるエンターテイメント企…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798186860
+            },
+            {
+              "title": "壽屋、VTuberグループプロジェクト『次元舞想 D:STAGIA』を2027年1月に始動と発表…「MAiV」のシルエットを公開！",
+              "link": "https://gamebiz.jp/news/437259",
+              "summary": "壽屋(コトブキヤ)<7809>は、同社が共同出資するVEIDがVTuberグループプロジェクト『次元舞想 D:STAGIA(ジゲンブソウ ディースタジア)』を2027年1月に始動すると発表した。あわせて、同プロジェクトから誕生する最初のグループ名称「MAiV(マイヴ)」およびメンバー5人のシルエットを公開し、ティザーサイトをオープンしている。\n『次元舞想 D:STAGIA』は、ステージパフ…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798186200
+            },
+            {
+              "title": "バンダイナムコENT、『学マス』で「初星フェス vol.8」を12月26日11時より開催",
+              "link": "https://gamebiz.jp/news/437252",
+              "summary": "バンダイナムコエンターテインメントは『学園アイドルマスター』で、「初星フェス vol.8」を12月26日 (土) 11時より開催する。\n初星フェス限定 Pアイドル\n【ガラクタロード】藤田ことね\n【ガラクタロード】花海佑芽\nSSR サポートカード\n『いたずらチャンス♪』\nガシャ開催期間：12/26 (土) 11:00 ～ (予定)\n…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798185300
+            },
+            {
+              "title": "【ゲームエンタメ株概況(12/25)】ポーカールーム「ROOTS」を運営するPOKER ROOMの買収を発表のGLOEがS高 PUXを連結子会社化の任天堂は3日続伸",
+              "link": "https://gamebiz.jp/news/437256",
+              "summary": "12月25日の東京株式市場では、日経平均は反落し、前日比370.35円安の6万245.04円で取引を終えた。米トランプ大統領が先端半導体や半導体製造装置の中国などへの輸出規制を強化する包括法案に近く署名する考えを示したことで米国市場で半導体関連が下落し、国内市場にもその流れが波及した。\n中で、GLOE<9565>が大幅反発し、ストップ高まで買われた。GLOEは、前日12月24日にポ…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798185060
+            },
+            {
+              "title": "セルシス、N高生徒が対象の「アニメーター職業体験プログラム」に協力…アニメ制作会社と連携し次世代クリエイター育成を支援",
+              "link": "https://gamebiz.jp/news/437255",
+              "summary": "セルシス<3663>は、ドワンゴ主催で「N高グループ」の生徒を対象とした「アニメーター職業体験プログラム」に協力したことを発表した。本プログラムは、12月7日から12月11日までの5日間にわたり実施された。\n会場となったKADOKAWAグループのアニメ制作会社、Studio One Baseの倉敷スタジオでは、プロのアニメーターによる直接指導が行われた。セルシスは実習用の制作ツールとしてイ…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798184760
             },
             {
               "title": "BOIの品質最優先のものづくりを支える人材戦略 専門性と創造性を発揮できる開発組織の構築へ",
@@ -5178,79 +5218,15 @@
               "summary": "バンク・オブ・イノベーション(BOI)<4393>の経営戦略と人材戦略には、一貫した考え方が見て取れる。企業理念として掲げる「世界で一番『思い出』をつくるエンターテイメント企業」の実現に向け、品質を最優先するものづくりを事業戦略の中心に据え、その実現を担う専門人材の確保・育成・定着を進めている。\n同社の特徴は、単に人材の採用や育成を強化するのではなく、どのようなサービスを生み出したいのかと…",
               "image": "",
               "source": "gamebiz",
-              "published": 1798167960
+              "published": 1798183680
             },
             {
-              "title": "【ゲームエンタメ株前場(12/25)】POKER ROOM子会社化のGLOEがS高 PUX子会社化の任天堂、SBIと提携のブシロードにも物色【チャート掲載】",
-              "link": "https://gamebiz.jp/news/437221",
-              "summary": "12月25日前場の東京株式市場は反落。日経平均株価は、前営業日比299円07銭安の6万0316円32銭で午前中の取引を終えた。売り優勢で始まった後、プラスに転じる場面もあった。クリスマス休暇と年末年始で市場参加者が少なく、方向感に乏しく、様子見ムードが強いという。\n【主要指数】・日経225: 60,316.32(-299.07)・TOPIX: 3,919.13(-6.20)・ドル/円: 1…",
+              "title": "オルトプラスHD、ジーイエットを割当先とする新株式の発行と第13回～第15回新株予約権の発行に関する払込みが完了",
+              "link": "https://gamebiz.jp/news/437253",
+              "summary": "オルトプラスホールディングス<3672>は、本日（12月25日）、11月12日付で発表したジーイエットを割当先とする第三者割当による新株式の発行と、G Future Fund1号投資事業有限責任組合（Gファンド）およびEVO FUNDを割当先とする第13回～第15回新株予約権の発行に関する払込みが完了したことを確認したと発表した。\n調達された金額は、新株式の払込金額の総額690…",
               "image": "",
               "source": "gamebiz",
-              "published": 1798166880
-            },
-            {
-              "title": "セガ、『サカつく2027』で秘書から監督へクリスマスプレゼント…ログインで「特別練習カードチケット」×10をゲット",
-              "link": "https://gamebiz.jp/news/437220",
-              "summary": "セガはPlayStation5／PlayStation4／iOS／Android／PC（Steam）向けゲーム『プロサッカークラブをつくろう！2027』（以下、『サカつく2027』）において、クリスマスを記念して秘書から監督へプレゼントが届けられることを発表した。\n今ならログインで「特別練習カードチケット」×10をGETできる！\n※プレゼントの受け取りは2026/12/2…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798166700
-            },
-            {
-              "title": "ブシロードクリエイティブ、デフォルメフィギュアブランド「PalVerse」の新商品「PalVerse Fate/Grand Order vol.1」を販売開始",
-              "link": "https://gamebiz.jp/news/437219",
-              "summary": "ブシロード<7803>グループのブシロードクリエイティブは、本日（12月25日）、デフォルメフィギュアブランド「PalVerse（パルバース）」の新商品「PalVerse Fate/Grand Order vol.1」を販売開始したことを発表した。\n■『Fate/Grand Order』がPalVerseに登場！\n『Fate/Grand Order』から、「マスター/主人公(…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798165920
-            },
-            {
-              "title": "スタジオレックス、BlasTrainと合併 「CEインタラクティブ・スタジオ株式会社」に社名変更",
-              "link": "https://gamebiz.jp/news/437218",
-              "summary": "スタジオレックスは、BlasTrainを吸収合併するとともに、社名を「CEインタラクティブ・スタジオ株式会社」に変更する。12月25日付の「官報」に掲載された「合併公告」において明らかになった。BlasTrainは解散する。\n両社は、もともとドリコムのグループ会社でゲームの企画・開発を行っていたが、今年3月にカルチュア・エンタテインメント グループの傘下となっていた。\nなお、ドリコムによ…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798164420
-            },
-            {
-              "title": "めちゃコミック、「年間ランキング2026」を発表 男性部門は『十字架のろくにん』、女性部門は『岩肌の花嫁は愛で溶かされる』が首位獲得",
-              "link": "https://gamebiz.jp/news/437216",
-              "summary": "電子コミック配信サービス「めちゃコミック」は、2026年1月から11月までの販売実績をもとにした「めちゃコミック年間ランキング2026」を、2026年12月25日10：00から特設ページで公開する。例年総合ランキングでの発表を行っていましたが、今年からは、男性部門、女性部門、BL部門、TL部門の4つのジャンルに分けて公開する。\n男性部門ランキングはこちらhttps://mechacom…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798164000
-            },
-            {
-              "title": "MIXI、『モンスト』のグローバル版『STRIKE WORLD』を大幅にリニューアル インドでの提供を再開 アジア太平洋地域全域でのソフトローンチも",
-              "link": "https://gamebiz.jp/news/437217",
-              "summary": "MIXI<2121>は、本日（12月25日）、『モンスターストライク』（以下『モンスト』）のグローバル版『STRIKE WORLD（ストライクワールド）』を大幅にリニューアルし、12月22日にインドでの提供を再開するとともに、フィリピンでソフトローンチとして提供を開始したことを発表した。\nさらに、12月24日には、ソフトローンチの対象地域を中東からオーストラリアまでを含むアジア太平…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798163640
-            },
-            {
-              "title": "スマホゲーム開発の1dot studioが解散したことが判明",
-              "link": "https://gamebiz.jp/news/437215",
-              "summary": "1dot studioが解散したことがわかった。12月25日付の「官報」に掲載された「解散公告」で判明した。コーポレートサイトも閉鎖されているようだ。\n同社は、 CLINKSのグループ会社で、ミューテーションズスタジオのゲーム開発と企画部門を受け継ぐ形で2014年12月に設立された。\n主にスマートフォン向けゲームアプリの企画・開発・運営、イラスト・UI・サウンド制作などを行っていたとのこ…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798162500
-            },
-            {
-              "title": "【App Store(12/25)】『シャドバWB』が新カードパック「トゥインクル・スノーフェスタ」提供開始で首位奪取 『Roblox (ロブロックス)』トップ20圏内に",
-              "link": "https://gamebiz.jp/news/437210",
-              "summary": "12月25日9時半現在のApp Storeセールスランキング(ゲームカテゴリー)は、Cygamesの『Shadowverse: Worlds Beyond』が首位を獲得した。\n『シャドバWB』は新カードパック「トゥインクル・スノーフェスタ ～不思議で素敵な贈り物～」の提供を12月24日メンテ後から開始しており、売上に繋がったようだ。\n【PR_自分のキャリアでセール…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798162200
-            },
-            {
-              "title": "【株式】GLOEがS高 ポーカールーム「ROOTS」を運営するPOKER ROOMの子会社化を発表で",
-              "link": "https://gamebiz.jp/news/437214",
-              "summary": "GLOE<9565>が大幅反発し、ストップ高まで買われた。\n前日12月24日にポーカールーム「ROOTS」を運営するPOKER ROOMの株式を取得し、子会社化すると発表したことが株価の刺激材料となっているもようだ。\n■関連記事\nGLOE、ポーカールーム「ROOTS」運営のPOKER ROOMを子会社化…ゲーム周辺領域の新規事業としてアミューズメントポーカーを拡大へ",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798161960
+              "published": 1798182120
             }
           ]
         },
