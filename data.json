@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": 1798264945,
+  "updated": 1798291056,
   "categories": [
     {
       "id": "ai",
@@ -834,8 +834,16 @@
           "name": "NHK 経済",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat5.xml",
           "status": "ok",
-          "updated": 1798243724,
+          "updated": 1798291053,
           "articles": [
+            {
+              "title": "旅行会社に予約システム提供の会社 個人情報約235万件漏えいか",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261226de98257",
+              "summary": "旅行会社向けに予約などのシステムを提供する「USAEL」は、不正アクセスを受けて旅行を予約した人などの個人情報およそ235万件が漏えいしたおそれがあると発表しました。",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798285305
+            },
             {
               "title": "来年度予算案 与党“年度内成立目指す”野党“内容精査を”",
               "link": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
@@ -1467,14 +1475,6 @@
               "image": "",
               "source": "NHK 経済",
               "published": 1797970500
-            },
-            {
-              "title": "平日の通勤コロナ禍前と同水準に 「出社回帰が進む」",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261222de96010",
-              "summary": "2025年の平日の通勤による外出は、前回・2021年の調査より増えて新型コロナウイルスによる影響が広がる前とほぼ同じ水準になったことが国土交通省の調査で分かりました。国土交通省は「コロナ禍のあと、出社…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797970140
             }
           ]
         },
@@ -1482,8 +1482,24 @@
           "name": "BBC Business",
           "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
           "status": "ok",
-          "updated": 1798243724,
+          "updated": 1798291053,
           "articles": [
+            {
+              "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+              "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+              "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+              "image": "",
+              "source": "BBC Business",
+              "published": 1798278653
+            },
+            {
+              "title": "Are influencers changing the way we see car boot sales?",
+              "link": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss",
+              "summary": "Three car boot experts explain why younger shoppers may be turning to second-hand finds.",
+              "image": "",
+              "source": "BBC Business",
+              "published": 1798269116
+            },
             {
               "title": "China warns of global economic chaos over US chip law",
               "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
@@ -1563,14 +1579,6 @@
               "image": "",
               "source": "BBC Business",
               "published": 1798106464
-            },
-            {
-              "title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
-              "link": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
-              "summary": "Christmas comes with new challenges and opportunities for young people not in employment or education.",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1798098704
             },
             {
               "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
@@ -1723,14 +1731,6 @@
               "image": "",
               "source": "BBC Business",
               "published": 1797832746
-            },
-            {
-              "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-              "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-              "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1797813794
             },
             {
               "title": "We're optimistic about the new Spanish government",
@@ -1897,7 +1897,7 @@
           "name": "レスポンス",
           "url": "https://response.jp/rss/index.rdf",
           "status": "ok",
-          "updated": 1798264942,
+          "updated": 1798291054,
           "articles": [
             {
               "title": "トヨタ米ウェストバージニア、第6世代ハイブリッドトランスアクスル生産開始…レクサス『NX』などに搭載",
@@ -1930,22 +1930,6 @@
               "image": "",
               "source": "レスポンス",
               "published": 1798177503
-            },
-            {
-              "title": "報道まとめ：トヨタと日産の提携交渉、業界再編で新局面---注目点は5つ",
-              "link": "https://response.jp/article/2026/12/25/420699.html",
-              "summary": "",
-              "image": "",
-              "source": "レスポンス",
-              "published": 1798165803
-            },
-            {
-              "title": "ポルシェ子会社Cetitec、TMCが事業を継承へ… 閉鎖の代替案として契約",
-              "link": "https://response.jp/article/2026/12/25/420697.html",
-              "summary": "",
-              "image": "",
-              "source": "レスポンス",
-              "published": 1798164903
             }
           ]
         },
@@ -3485,13 +3469,29 @@
           "name": "designboom",
           "url": "https://www.designboom.com/feed/",
           "status": "ok",
-          "updated": 1798243725,
+          "updated": 1798291054,
           "articles": [
+            {
+              "title": "a closer look inside james turrell’s as seen below through the lens of david altrath",
+              "link": "https://www.designboom.com/architecture/closer-look-james-turrell-as-seen-below-lens-david-altrath/",
+              "summary": "descending beneath a grassy landscape in αarhus, the subterranean installation transforms a circular architectural chamber into an ever-changing field of light.\nThe post a closer look inside james turrell’s as seen below through the lens of david altrath appeared first on designboom.",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/closer-look-james-turrell-as-seen-below-lens-david-altrath-designboom-700-500x400-22b08q85r212.jpg",
+              "source": "designboom",
+              "published": 1798285846
+            },
+            {
+              "title": "students adapt bangladeshi floodplain house into timber pavilion for delft’s botanical garden",
+              "link": "https://www.designboom.com/architecture/students-bangladeshi-floodplain-dohar-house-timber-pavilion-delft-botanical-garden/",
+              "summary": "developed within tu delft’s out of place? studio, the dohar pavilion reconfigures marina tabassum’s donated bangladeshi floodplain house into a temporary, reversible timber structure for delft’s botanical garden.\nThe post students adapt bangladeshi floodplain house into timber pavilion for delft’s botanical garden appeared first on designboom.",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/tu-delft-out-of-place-dohar-pavilion-bangladeshi-floodplain-house-temporary-timber-pavilion-designboom-700-1-500x400-22b08q85r500.jpg",
+              "source": "designboom",
+              "published": 1798269909
+            },
             {
               "title": "TOP 10 chairs of 2026",
               "link": "https://www.designboom.com/design/top-10-chairs-2026/",
               "summary": "from a mycelium chair grown underground to retired road-bike frames rebuilt as seating, we look back at the ten chair projects that we couldn’t stop thinking about in 2026.\nThe post TOP 10 chairs of 2026 appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/charlotte-kingsnorth-hybrid-furniture-craft-designboom-700-3-500x400-22b08q85r508.jpg",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/charlotte-kingsnorth-hybrid-furniture-craft-designboom-700-3-500x400-22b08q85r932.jpg",
               "source": "designboom",
               "published": 1798234512
             },
@@ -3499,7 +3499,7 @@
               "title": "inside a french chapel, wooden automata set silk in motion to reveal the invisible language of air",
               "link": "https://www.designboom.com/art/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage/",
               "summary": "seven wooden machines set silk flags in motion inside a chapel in france, turning air currents into a six-and-a-half-minute choreography of ripples, rotations, and falls.\nThe post inside a french chapel, wooden automata set silk in motion to reveal the invisible language of air appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage-designboom-700-500x400-22b08q85r556.jpg",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage-designboom-700-500x400-22b08q85r688.jpg",
               "source": "designboom",
               "published": 1798189654
             },
@@ -3550,22 +3550,6 @@
               "image": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-personal-gadgets-of-20261-500x400-22b08q85r441.jpg",
               "source": "designboom",
               "published": 1798072469
-            },
-            {
-              "title": "designboom listens: the festive soundtrack from our favorite holiday films",
-              "link": "https://www.designboom.com/design/designboom-listens-festive-soundtrack-favorite-holiday-films/",
-              "summary": "the designboom team shares the christmas songs and movie soundtracks that bring back memories, inspire traditions, and make the festive season feel special.\nThe post designboom listens: the festive soundtrack from our favorite holiday films appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/designboom-listens-festive-soundtrack-favorite-holiday-films-designboom-700-500x400-22b08q85r315.jpg",
-              "source": "designboom",
-              "published": 1798024965
-            },
-            {
-              "title": "snøhetta and batlleiroig win competition for liceu mar, a cultural landmark on barcelona’s waterfront",
-              "link": "https://www.designboom.com/architecture/snohetta-batlleiroig-competition-liceu-mar-cultural-landmark-barcelona-waterfront/",
-              "summary": "the winning proposal allocates just 10–15% of the 46,000 sqm moll d’espanya site to the cultural building, prioritizing open space and public access to the mediterranean.\nThe post snøhetta and batlleiroig win competition for liceu mar, a cultural landmark on barcelona’s waterfront appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/snohetta-batlleiroig-competition-liceu-mar-cultural-landmark-barcelona-waterfront-designboom-700-500x400-22b08q85r699.jpg",
-              "source": "designboom",
-              "published": 1798023375
             }
           ]
         }
@@ -3580,8 +3564,16 @@
           "name": "CoinPost",
           "url": "https://coinpost.jp/?feed=rss2",
           "status": "ok",
-          "updated": 1798264943,
+          "updated": 1798291055,
           "articles": [
+            {
+              "title": "将来の量子攻撃リスクがあるビットコイン、27％が289アドレスに集中",
+              "link": "https://coinpost.jp/?p=753923",
+              "summary": "将来の量子攻撃リスクがあるビットコイン約562万BTCのうち、27.2％の約153万BTCが289のアドレスに集中していることが、23日公開の調査で分かった。新しいアドレスへ移せば、リスクのある量を減らせる。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798268431
+            },
             {
               "title": "仮想通貨上位100銘柄、1年で上昇は12銘柄のみ 淘汰進む＝レポート",
               "link": "https://coinpost.jp/?p=753914",
@@ -3701,14 +3693,6 @@
               "image": "",
               "source": "CoinPost",
               "published": 1798179544
-            },
-            {
-              "title": "中国、仮想通貨マイニング規制の対象を明確化へ 機器製造や修理も",
-              "link": "https://coinpost.jp/?p=753778",
-              "summary": "中国の国家発展改革委員会は12月22日、仮想通貨マイニングの定義を明確にする通知案を公表した。マイニング機器の輸入や製造、修理に加え、プールの運営も対象に挙げる。意見募集は2027年1月21日まで。2月の8部門通知との違いも整理する。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798178416
             }
           ]
         },
@@ -3716,8 +3700,48 @@
           "name": "Cointelegraph Japan",
           "url": "https://jp.cointelegraph.com/rss",
           "status": "ok",
-          "updated": 1798264943,
+          "updated": 1798291054,
           "articles": [
+            {
+              "title": "ビットコインが100万ドルになっても成功とは言えない？ ウォール街が買い進める今、問われる原点",
+              "link": "https://cointelegraph.jp/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "米ビットコイン現物ETFの保有残高に占めるプロ投資家の比率は過去最高の26.5％に達した。金融機関を介さずにお金を動かせる仕組みが、金融機関に歓迎される時代。ビットコインは何を手に入れ、何を失いつつあるのか。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798285620
+            },
+            {
+              "title": "約130億円分のビットコイン、手数料は計約786円 クリスマスに同じアドレスへ4回の送金",
+              "link": "https://cointelegraph.jp/news/bitcoin-1630-btc-four-transfers-christmas-9855-satoshi-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "410枚、410枚、410枚、そして400枚。12月25日、同じアドレスに計1630BTCが届いた。4件の取引記録をたどると、約3万8407BTCの大口資金が小分けにされる様子が見えてくる。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798281420
+            },
+            {
+              "title": "ビットコインの5万ドル回復、どれだけ続いた？ 3取引所で終値がそろって上回ったのは最長3時間40分",
+              "link": "https://cointelegraph.jp/markets/bitcoin-50000-christmas-44-five-minute-closes-three-exchanges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "25日、ビットコインは3取引所でほぼ同時に5万ドル（約809万円）を回復した。最初の2回は次の5分足で大台を割り込んだ。3度目は44本連続で3社の終値が大台を上回った。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798276740
+            },
+            {
+              "title": "暗号資産、取引所にいくら残すべきか 年間の盗難被害は96億ドル超、専門家に聞いた6つの疑問",
+              "link": "https://cointelegraph.jp/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "ハードウェアウォレットはどこまで信用できるのか。AIに売買を任せるときに何が起きるのか。暗号資産の盗難被害が過去最悪となった2026年、利用者が抱く6つの疑問を専門家にぶつけた。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798269120
+            },
+            {
+              "title": "暗号資産取引所、年内の日本円出金はいつまで？ 国内5社を比較、BTCBOXは12月28日午後2時締め切り",
+              "link": "https://cointelegraph.jp/news/japan-crypto-exchanges-yen-withdrawal-deadlines-new-year-2026-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "12月30日朝に出金を申請しても、口座への振り込みは年明けになることがある。SBI VCトレードは午前7時、ビットトレードは1000万円以上の出金で午前9時が分かれ目だ。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798265160
+            },
             {
               "title": "アップル株トークン、売買代金はエヌビディアとテスラの合計の2.45倍 米国株の大引け後に何が起きたか",
               "link": "https://cointelegraph.jp/markets/apple-stock-token-volume-nvidia-tesla-christmas-close-kraken?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3917,46 +3941,6 @@
               "image": "",
               "source": "Cointelegraph Japan",
               "published": 1798101480
-            },
-            {
-              "title": "米下院議員、銀行や暗号資産業界に耐量子暗号への即時移行を要請 48団体に書簡「経済と安全保障の両面で失敗は許されない」",
-              "link": "https://cointelegraph.jp/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "米下院の金融サービス、情報両委員会の幹部が超党派で書簡を送った。AIの急速な進歩で、国家の支援を受けた攻撃者に加え、高性能なAIを使う犯罪組織にも警戒が必要だと訴えた。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798097100
-            },
-            {
-              "title": "暗号資産メディアのコインデスク、買収から3年で売却案が浮上 関係者が証言、2027年には記事の有料化も準備",
-              "link": "https://cointelegraph.jp/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "暗号資産取引所を運営するブリッシュ傘下のコインデスクで、売却の可能性が社内で話し合われていた。複数の関係者が明らかにした。買い手への打診など正式な手続きに入ったかは確認できていない。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798093020
-            },
-            {
-              "title": "イーサリアム、耐量子署名の導入案「PQ Orbit」を選定 署名サイズは従来の23倍、小規模な検証者は交代で投票へ",
-              "link": "https://cointelegraph.jp/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "イーサリアムの開発者らが次期改修「Izar」の柱に耐量子署名を選んだ。検証者の報酬のばらつきや、2027年3月末までに導入できるかを巡り、開発者の間で議論が続く。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798088280
-            },
-            {
-              "title": "ChatGPTのビットコイン予想、範囲内は356日中33日 GeminiとGrokの下限10万ドルには一度も届かず",
-              "link": "https://cointelegraph.jp/markets/chatgpt-bitcoin-price-prediction-2026-gemini-grok-reality-check?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "昨年末、生成AIの4モデルが示した2026年のビットコイン予想を日々の終値と照合した。最も低い予想下限は8万5000ドル（約1375万円）。これを割り込んだ日は全体の9割に上った。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798085820
-            },
-            {
-              "title": "年末年始のサイバー攻撃を警戒、日本でもオンライン業務を一時停止へ JICAの求人サイトや医薬品の電子申請が対象に",
-              "link": "https://cointelegraph.jp/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "休暇中の人手不足を狙うサイバー攻撃に備え、各国の公的機関がサービスをあらかじめ止める措置に動いている。オーストラリアやスイスでは、AIを使った攻撃を理由に挙げる機関も出てきた。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798083360
             }
           ]
         }
@@ -3971,23 +3955,23 @@
           "name": "NHK 国際",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
           "status": "ok",
-          "updated": 1798264943,
+          "updated": 1798291054,
           "articles": [
+            {
+              "title": "クリスマス停戦終了 キーウに再び弾道ミサイル攻撃 1人死亡",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261226de98037",
+              "summary": "クリスマスにあわせたロシアとウクライナの一時的な停戦の期間が日本時間の26日朝終了し、1時間後にはウクライナの首都キーウが攻撃されて1人が死亡しました。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798276740
+            },
             {
               "title": "富士山と米レーニア山 両国立公園が初の姉妹提携へ",
               "link": "https://news.web.nhk/newsweb/na/nd-20261226de98026",
               "summary": "日本とアメリカの2つの山、富士山とレーニア山がある国立公園どうしについて、両政府が姉妹公園として提携を結ぶ方向で調整していることがわかりました。\n日本と海外の国立公園が提携を結ぶのは初めてで、自然の…",
               "image": "",
               "source": "NHK 国際",
-              "published": 1798253220
-            },
-            {
-              "title": "クリスマスの一時停戦終了 キーウに再び弾道ミサイル攻撃",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261226de98037",
-              "summary": "クリスマスにあわせたロシアとウクライナの一時的な停戦の期間が日本時間の26日朝終了し、1時間後にはウクライナの首都キーウが弾道ミサイルで攻撃されました。\n攻撃が再び激しくなることが懸念されます。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798251019
+              "published": 1798269600
             },
             {
               "title": "フィンランド大統領“領空侵入はロシア巡航ミサイルの可能性”",
@@ -3995,7 +3979,7 @@
               "summary": "北欧フィンランドのストゥブ大統領は今週、フィンランドの領空に侵入し軍が撃墜した飛行物体がロシアの巡航ミサイルだった可能性が非常に高いと明らかにし、これを受けてNATO＝北大西洋条約機構は警戒する姿勢を…",
               "image": "",
               "source": "NHK 国際",
-              "published": 1798234575
+              "published": 1798234560
             },
             {
               "title": "「クリスマス停戦」終了 激しい戦闘の再開懸念も",
@@ -4011,7 +3995,7 @@
               "summary": "ロシアとの一時的な停戦が2日目を迎えたウクライナの首都キーウでは伝統的な装いでクリスマスを祝うパレードが行われ、市民の間からはつかの間の停戦を喜ぶ声が聞かれました。",
               "image": "",
               "source": "NHK 国際",
-              "published": 1798218925
+              "published": 1798218900
             },
             {
               "title": "ローマ教皇 ウクライナ民間人の犠牲増加など懸念 平和実現訴え",
@@ -4484,14 +4468,6 @@
               "image": "",
               "source": "NHK 国際",
               "published": 1797917040
-            },
-            {
-              "title": "【詳細】ロシア ウクライナに軍事侵攻（12月19日の動き）",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261111de74047",
-              "summary": "ロシアによるウクライナに対する軍事侵攻が続いています。\nウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる19日（日本時間）の動きを…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1797916984
             }
           ]
         },
@@ -4499,23 +4475,39 @@
           "name": "BBC World",
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
           "status": "ok",
-          "updated": 1798264943,
+          "updated": 1798291054,
           "articles": [
             {
-              "title": "Japan's defence minister admits communication failures in soldier's death",
+              "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+              "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+              "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798290314
+            },
+            {
+              "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+              "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+              "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798274060
+            },
+            {
+              "title": "Al Jazeera network banned from operating in Pakistan",
+              "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+              "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798268751
+            },
+            {
+              "title": "Japan's defence minister admits failures over soldier's death",
               "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
               "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
               "image": "",
               "source": "BBC World",
               "published": 1798261800
-            },
-            {
-              "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
-              "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-              "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798261152
             },
             {
               "title": "Rescuers search for survivors after deadly Ecuador landslides",
@@ -4578,8 +4570,40 @@
           "name": "AUTOMATON",
           "url": "https://automaton-media.com/feed/",
           "status": "ok",
-          "updated": 1798243725,
+          "updated": 1798291054,
           "articles": [
+            {
+              "title": "人気YouTuber・たっくー氏が作るホラーゲーム『八月三十二日』インタビュー。自身の祖母の家を忠実に再現、数千の怪談を語ってきた男が考える「怖いゲーム」とは",
+              "link": "https://automaton-media.com/articles/interviewsjp/20261226-487292/",
+              "summary": "本稿では和風ホラーゲーム『八月三十二日』を手がけたたっくー氏にインタビューを実施。同氏はYouTubeチャンネル「たっくーTVれいでぃお」を運営している。YouTuberという立場の同氏がなぜゲーム制作に踏み込んだか、その詳細を訊いた。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798272691
+            },
+            {
+              "title": "Steamで開発者の本人確認が「爆速化した」との報告相次ぐ、まずは段階的運用からか。「3か月待ちが5分で終わる」新システム、“審査遅れ”の解消に期待",
+              "link": "https://automaton-media.com/articles/newsjp/20261226-487288/",
+              "summary": "Steamで、開発者の本人確認プロセスが刷新されたとの報告が上がり始めている。部分的な導入と見られるが、審査が速やかに終わるとしてすでに話題となっているようだ。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798271675
+            },
+            {
+              "title": "因習村生活シム『ほの暮しの庭』、岐阜県各務原市の「ふるさと納税」の返礼品になる。実は日本一ソフトウェアと縁深い各務原市、寄附すればほのぼのホラー人気作がもらえる",
+              "link": "https://automaton-media.com/articles/newsjp/20261226-487281/",
+              "summary": "日本一ソフトウェアは12月26日、岐阜県各務原市のふるさと納税返礼品に『ほの暮しの庭』が追加されたと発表した。約3万円の寄附をすることで、Nintendo Switch/Nintendo Switch 2/PS5版から選択し、ゲームソフトを受け取ることが可能となっている。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798262896
+            },
+            {
+              "title": "開発終了のステルスアクション『Thick As Thieves』、ソースコードをGitHubで公開。“オープンソース化”で作品の未来をコミュニティに託す",
+              "link": "https://automaton-media.com/articles/newsjp/20261226-487271/",
+              "summary": "MegabitとOtherSide Entertainmentは12月23日、『Thick As Thieves』をオープンソース化すると発表した。本作は開発元の人員削減でサポート終了がアナウンスされていたが、ゲームの未来をコミュニティに託すために、オープンソース化したという。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798254242
+            },
             {
               "title": "タイムループ殺し屋FPS『DEATHLOOP』24時間限定で無料配布中、Epic Gamesストアにて。定価8778円の大作がタダ",
               "link": "https://automaton-media.com/articles/newsjp/20261225-487244/",
@@ -5011,45 +5035,13 @@
               "image": "",
               "source": "AUTOMATON",
               "published": 1797988854
-            },
-            {
-              "title": "5年かけたゲームを模倣され「AIなら20分、あなたの5年は無駄」と煽られた開発者が悲しみの引退表明。相次ぐ誹謗中傷、もうゲーム作りを楽しめない",
-              "link": "https://automaton-media.com/articles/newsjp/20261223-486541/",
-              "summary": "あるゲーム開発者が、5年以上かけて開発してきたゲームを生成AIを利用して模倣されたと報告。さらに模倣作品の制作者から「AIで20分で作れるゲームに、なぜ人生の5年間を無駄にしたのか」といった罵りまで受けたという。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797982951
-            },
-            {
-              "title": "高評価クレーンゲーム×ローグライク『ダンジョンクロウラー』24時間限定で無料配布中、Epic Gamesストアにて。定価1460円のゲーム",
-              "link": "https://automaton-media.com/articles/newsjp/20261223-486528/",
-              "summary": "Epic Gamesストアにて12月23日、『ダンジョンクロウラー幸運ウサギと魔法の爪』の無料配布が開始された。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797955203
-            },
-            {
-              "title": "『SEKIRO』アニメ映画が「実はTVシリーズの編集版だった」問題について、フロム・ソフトウェアまで謝罪。物議醸した“後出し”告知",
-              "link": "https://automaton-media.com/articles/newsjp/20261222-486521/",
-              "summary": "アニメ「SEKIRO: NO DEFEAT」製作委員会は12月22日、本作の情報解禁に関する謝罪声明を投稿。フロム・ソフトウェアの公式Xアカウントもユーザーへの謝罪を投稿している。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797940291
-            },
-            {
-              "title": "基本プレイ無料『白銀の城』の意外と知らない便利機能いろいろ紹介。宝箱は近づく必要なし、郵便ポストは漁り得",
-              "link": "https://automaton-media.com/articles/guide/20261222-486503/",
-              "summary": "『白銀の城』のフィールド探索を快適にする便利な要素をまとめて紹介していきたい。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797937582
             }
           ]
         },
         {
           "name": "gamebiz",
           "url": "https://gamebiz.jp/feed.rss",
-          "status": "ok",
+          "status": "stale",
           "updated": 1798264944,
           "articles": [
             {
