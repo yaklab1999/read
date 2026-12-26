@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": 1798226476,
+  "updated": 1798243727,
   "categories": [
     {
       "id": "ai",
@@ -11,8 +11,24 @@
           "name": "ITmedia AI＋",
           "url": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
           "status": "ok",
-          "updated": 1798172927,
+          "updated": 1798243724,
           "articles": [
+            {
+              "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+              "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+              "summary": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798239600
+            },
+            {
+              "title": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？",
+              "link": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+              "summary": "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か。「見栄えのいい資料では進まない」と現場の泥臭い変革を語るトップの本音と、「個人主権」の顔認証が拓く未来を振り返る。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798236000
+            },
             {
               "title": "「AIが鉄砲なら、データは火薬と鉛」 元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
               "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
@@ -156,22 +172,6 @@
               "image": "",
               "source": "ITmedia AI＋",
               "published": 1798072842
-            },
-            {
-              "title": "「どこもいない」AI人材、どう確保している？ AIソリューションを外販する矢崎総業に聞く",
-              "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
-              "summary": "「AI活用がなぜ成果につながらないのか」という問いに対し、「AI人材の不足」を挙げる企業は多い。では、AI活用を外販事業につなげている企業はAI人材をどのように確保しているのか。矢崎総業の丹下 博氏にその考え方と手法を聞いた。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798072200
-            },
-            {
-              "title": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
-              "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
-              "summary": "Cloudflareは、AIエージェントを用いたサイバー攻撃の実態を報告した。インシデント対応チームへの依頼は12月1日以降で3000％増えたという。開発用サイトやエラー情報を足掛かりに侵入する手口を解説したほか、通信の異常をAIで検知して遮断ルールを提案する「Autonomous WAF」も発表した。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798071801
             }
           ]
         },
@@ -834,8 +834,24 @@
           "name": "NHK 経済",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat5.xml",
           "status": "ok",
-          "updated": 1798226473,
+          "updated": 1798243724,
           "articles": [
+            {
+              "title": "来年度予算案 与党“年度内成立目指す”野党“内容精査を”",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
+              "summary": "政府が25日、決定した来年度予算案について、与党側は、来年の通常国会で年度内の成立を目指す方針です。これに対し野党側は、規模が大きく内容を精査する必要があるなどとして、国会審議でただすことにしています…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798230799
+            },
+            {
+              "title": "来年度予算案決定 成長実現できるか実効性が焦点に",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
+              "summary": "政府は25日、一般会計の総額が過去最大の151兆円余りとなる来年度予算案を決定しました。過去最高を見込む税収などに支えられ、新たな国債発行額は39兆円余りに抑えましたが、今後は安定した経済成長を実現で…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798229238
+            },
             {
               "title": "ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え",
               "link": "https://news.web.nhk/newsweb/na/nd-20261226de97918",
@@ -1459,22 +1475,6 @@
               "image": "",
               "source": "NHK 経済",
               "published": 1797970140
-            },
-            {
-              "title": "イオン九州 熊本地震で約50億円の特別損失を計上",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261222de95934",
-              "summary": "ことし7月の熊本地震のあと大規模な爆発があった「イオンモール熊本」などにスーパーを展開する「イオン九州」は、被害を受けた設備の修繕費用などとしておよそ50億円の特別損失を計上することになりました。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797934860
-            },
-            {
-              "title": "ユナイテッドアローズ 540万人余情報漏えい クレカ番号一部も",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261222de95927",
-              "summary": "セレクトショップ大手のユナイテッドアローズは、外部企業が管理している通販サイトの管理や分析に使うシステムが不正アクセスを受け、あわせて540万人余りの情報が漏えいしたと発表しました。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797934448
             }
           ]
         },
@@ -1482,8 +1482,16 @@
           "name": "BBC Business",
           "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
           "status": "ok",
-          "updated": 1798201147,
+          "updated": 1798243724,
           "articles": [
+            {
+              "title": "China warns of global economic chaos over US chip law",
+              "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+              "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+              "image": "",
+              "source": "BBC Business",
+              "published": 1798207280
+            },
             {
               "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
               "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
@@ -1739,14 +1747,6 @@
               "image": "",
               "source": "BBC Business",
               "published": 1797797113
-            },
-            {
-              "title": "I asked an AI bot to make my phone calls. Here's what happened",
-              "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-              "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1797727233
             },
             {
               "title": "What's your total Christmas present spend?",
@@ -2407,8 +2407,16 @@
           "name": "Car Watch",
           "url": "https://car.watch.impress.co.jp/data/rss/1.0/car/feed.rdf",
           "status": "ok",
-          "updated": 1798201148,
+          "updated": 1798243725,
           "articles": [
+            {
+              "title": "テイン、「東京オートサロン2027」で新型ダンパー初公開 シビック TYPE R（FL5）に装着",
+              "link": "https://car.watch.impress.co.jp/docs/news/2168288.html",
+              "summary": "テインは、2027年1月15日～17日に幕張メッセで開催される「東京オートサロン2027」に、BP・カストロールと共同で出展。北ホール（ホール9）のブースでは、新型ダンパーを装着したホンダ「シビック TYPE R（FL5）」を展示し、ダンパーの詳細を会場で初公開する。",
+              "image": "",
+              "source": "Car Watch",
+              "published": 1798236300
+            },
             {
               "title": "HKS、トヨタ「GRヤリス（GEN1/GEN2）」向け新製品「HKS Body Kit TYPE-S Rear Wing」",
               "link": "https://car.watch.impress.co.jp/docs/news/2168192.html",
@@ -2608,14 +2616,6 @@
               "image": "",
               "source": "Car Watch",
               "published": 1798012785
-            },
-            {
-              "title": "横浜ゴム、ヴィシャカパトナム工場で新たな生産ライン増設 インドの乗用車用タイヤ生産能力を年産620万本へ増強",
-              "link": "https://car.watch.impress.co.jp/docs/news/2167253.html",
-              "summary": "横浜ゴムは12月22日、インドでの乗用車用タイヤの生産能力を増強するため「Visakhapatnam（ヴィシャカパトナム）工場」に新たな乗用車用ラジアルタイヤ（PCR：Passenger Car Radial Tire）の生産ラインを増設すると発表した。",
-              "image": "",
-              "source": "Car Watch",
-              "published": 1797998252
             }
           ]
         },
@@ -2798,8 +2798,16 @@
           "name": "MONOist オートモーティブ",
           "url": "https://rss.itmedia.co.jp/rss/2.0/mn_carele.xml",
           "status": "ok",
-          "updated": 1798201148,
+          "updated": 1798243725,
           "articles": [
+            {
+              "title": "人より安いロボに月の砂で家づくり 年末年始に読みたい「次のモノづくり」",
+              "link": "https://monoist.itmedia.co.jp/mn/articles/2612/26/news005.html",
+              "summary": "2026年12月21～25日に公開された記事の中から、MONOist編集部が厳選した今週の注目ニュースをお届けします。",
+              "image": "",
+              "source": "MONOist オートモーティブ",
+              "published": 1798236000
+            },
             {
               "title": "ダイハツはおもろくて元気、109コラボのやみかわに「SR-XX」「ミラ ジーノ」も",
               "link": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news080.html",
@@ -3031,14 +3039,6 @@
               "image": "",
               "source": "MONOist オートモーティブ",
               "published": 1797384600
-            },
-            {
-              "title": "ブリヂストンの弾性車輪タイヤが月面探査ローバーで実証へ、2027年中に採用決断",
-              "link": "https://monoist.itmedia.co.jp/mn/articles/2612/16/news056.html",
-              "summary": "ispaceとブリヂストンは、2028年に開始予定のispaceのミッション3ローバーにおけるブリヂストンの月面探査車用タイヤ（弾性車輪）の採用に向け、性能評価に関する合意書を締結したと発表した。併せて、両社は走行試験などの地上実証を行い、2027年中の採用判断に向けた評価を進める。",
-              "image": "",
-              "source": "MONOist オートモーティブ",
-              "published": 1797382800
             }
           ]
         },
@@ -3493,8 +3493,16 @@
           "name": "designboom",
           "url": "https://www.designboom.com/feed/",
           "status": "ok",
-          "updated": 1798226474,
+          "updated": 1798243725,
           "articles": [
+            {
+              "title": "TOP 10 chairs of 2026",
+              "link": "https://www.designboom.com/design/top-10-chairs-2026/",
+              "summary": "from a mycelium chair grown underground to retired road-bike frames rebuilt as seating, we look back at the ten chair projects that we couldn’t stop thinking about in 2026.\nThe post TOP 10 chairs of 2026 appeared first on designboom.",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/charlotte-kingsnorth-hybrid-furniture-craft-designboom-700-3-500x400-22b08q85r508.jpg",
+              "source": "designboom",
+              "published": 1798234512
+            },
             {
               "title": "inside a french chapel, wooden automata set silk in motion to reveal the invisible language of air",
               "link": "https://www.designboom.com/art/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage/",
@@ -3566,14 +3574,6 @@
               "image": "https://www.designboom.com/wp-content/uploads/2026/12/snohetta-batlleiroig-competition-liceu-mar-cultural-landmark-barcelona-waterfront-designboom-700-500x400-22b08q85r699.jpg",
               "source": "designboom",
               "published": 1798023375
-            },
-            {
-              "title": "not a club for insiders: how hong kong design centre opens design to everyone",
-              "link": "https://www.designboom.com/design/hong-kong-design-centre-opens-design-to-everyone-interview/",
-              "summary": "from citywide activations to rent-free retail incubation, hong kong design centre bridges creative studios, global business, and the wider public.\nThe post not a club for insiders: how hong kong design centre opens design to everyone appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/hong-kong-design-centre-designboom-700-1-500x400-22b08q85r109.jpg",
-              "source": "designboom",
-              "published": 1798018224
             }
           ]
         }
@@ -3588,8 +3588,48 @@
           "name": "CoinPost",
           "url": "https://coinpost.jp/?feed=rss2",
           "status": "ok",
-          "updated": 1798226475,
+          "updated": 1798243726,
           "articles": [
+            {
+              "title": "ビットコイン採掘企業のAIデータセンター、原発約1.5基分の規模が収益化＝2026年12月時点",
+              "link": "https://coinpost.jp/?p=753898",
+              "summary": "ビットコイン採掘企業などが商業稼働させたAI向け設備が約1.5ギガワットに達した。貸し手6社の開示分では73％を米コアウィーブが借りており、米ライオットは契約容量の約2％でしか賃料収入を確認できていない。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798243228
+            },
+            {
+              "title": "JPモルガンのストラテジー株保有、9カ月で7割増も強気とは限らず",
+              "link": "https://coinpost.jp/?p=753900",
+              "summary": "米銀大手JPモルガンが開示したストラテジー株は9月末に約85万株と、昨年末から約7割増えた。顧客の運用資産を含むためJPモルガン自体が強気とは限らず、その後の株価下落で評価額は6割近く減った計算だ。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798238432
+            },
+            {
+              "title": "SBI、海外投資家が24時間取引できる円建てMMFをブロックチェーン上で提供へ",
+              "link": "https://coinpost.jp/?p=753901",
+              "summary": "SBIグローバルアセットマネジメントは、円建てMMFをトークン化した「JYM」を2027年1月15日からシンガポールで提供する予定だ。海外の適格投資家が24時間365日取引でき、円建てステーブルコインJPYSCでの決済も検討する。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798236933
+            },
+            {
+              "title": "政府、暗号資産ETFをNISA成長投資枠から除外する税制改正大綱を閣議決定",
+              "link": "https://coinpost.jp/?p=753902",
+              "summary": "政府は25日、暗号資産ETFをNISA成長投資枠から除外する2027年度税制改正大綱を閣議決定した。信託型ステーブルコインの調書提出は不要となり、海外金融機関が受け取る証拠金利子の非課税特例には一定の暗号資産デリバティブ取引が加わる。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798233340
+            },
+            {
+              "title": "高市首相、優先度の高い政府システムに2031年までの量子コンピュータ対策を指示",
+              "link": "https://coinpost.jp/?p=753897",
+              "summary": "高市首相は25日、優先度の高い政府システムの暗号技術を、2031年までに量子コンピュータでも解読が困難な方式へ移行するよう指示した。ビットコインなど暗号資産にも共通する解読リスクへの備えで、政府は2026年度中に工程表を策定する方針だ。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798232119
+            },
             {
               "title": "ビットコイン、市場全体の含み損が21日連続＝アナリスト",
               "link": "https://coinpost.jp/?p=753877",
@@ -3677,46 +3717,6 @@
               "image": "",
               "source": "CoinPost",
               "published": 1798178100
-            },
-            {
-              "title": "スタークウェアCEO、スタークネットの2027年予測を公開 耐量子L1立ち上げ予定",
-              "link": "https://coinpost.jp/?p=753725",
-              "summary": "スタークウェアのエリ・ベン＝サッソンCEOがスタークネットについて2027年の予測を投稿した。ハッシュ暗号の採用、RWAとステーブルコインの追加などを挙げている。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798169702
-            },
-            {
-              "title": "バーチャルオフィス料金、JPYC払いに対応へ 51拠点で27年2月頃",
-              "link": "https://coinpost.jp/?p=753741",
-              "summary": "バーチャルオフィス運営のワンストップビジネスセンターがJPYC社と業務提携。2027年2月頃から全国51拠点の月額利用料を円建てステーブルコインJPYCで支払えるようにする。会員向け割引の予定や、社内の経費精算での活用もまとめた。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798167611
-            },
-            {
-              "title": "アルゴランド、耐量子署名方式を1種類から5種類に拡充へ",
-              "link": "https://coinpost.jp/?p=753657",
-              "summary": "仮想通貨アルゴランド（ALGO）が、量子コンピュータによる解読に備えた署名方式を1種類から5種類に増やす計画だ。2027年1月初旬のアップデートを予定し、既存のアカウントも資金を移さずに切り替えられる。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798165855
-            },
-            {
-              "title": "仮想通貨スワップ「バターネットワーク」に攻撃、推計5億円超が流出",
-              "link": "https://coinpost.jp/?p=753678",
-              "summary": "仮想通貨交換サービスのButter Networkでコントラクト承認を悪用した攻撃が発生。推計約320万ドル超が流出し、利用者に承認の取り消しが呼びかけられている。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798160408
-            },
-            {
-              "title": "米財務省、2027年1月18日施行の「ジーニアス法」でステーブルコイン州規制の最終規則を決定",
-              "link": "https://coinpost.jp/?p=753658",
-              "summary": "米財務省は23日、ジーニアス法に基づく最終規則を公表した。流通額100億ドル以下のステーブルコイン発行企業が州の監督を選ぶための基準を定め、州認可の既存企業には2027年1月から最長12カ月の猶予を設けた。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798158957
             }
           ]
         },
@@ -3724,8 +3724,24 @@
           "name": "Cointelegraph Japan",
           "url": "https://jp.cointelegraph.com/rss",
           "status": "ok",
-          "updated": 1798226474,
+          "updated": 1798243725,
           "articles": [
+            {
+              "title": "コインベース、入金処理の不具合で自社資金が流出 「顧客資産に影響なし」被害額は公表せず",
+              "link": "https://cointelegraph.jp/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "米暗号資産取引所コインベースは25日、入金処理の不具合を悪用され、自社資金の一部を盗まれたと発表した。約8000万ドル（約129億円）の出金を指摘する報告との関連は明らかにしていない。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798240980
+            },
+            {
+              "title": "ビットコイン、5万ドル回復でも底打ちに疑問 過去の急落後は7回中6回が3カ月以内に安値更新",
+              "link": "https://cointelegraph.jp/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "ビットコインはクリスマスに一時5万667ドル（約820万円）まで上昇した。グラスノードの分析では、急落後にいったん上放れても、再び安値を割り込んだ例が目立つ。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798236240
+            },
             {
               "title": "匿名の投稿からAIが338人中226人の身元を特定 10年前の写真も見直すべきか、プライバシーを揺るがす5つの事例",
               "link": "https://cointelegraph.jp/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3949,22 +3965,6 @@
               "image": "",
               "source": "Cointelegraph Japan",
               "published": 1798071120
-            },
-            {
-              "title": "野村の暗号資産子会社、取引の大半を停止 ドバイでは勤務中にラケット競技に興じる社員もと報道",
-              "link": "https://cointelegraph.jp/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "野村ホールディングス傘下のレーザー・デジタルで、取引縮小後に幹部の退社が相次いだ。売却を検討していると報じられた同社は、暗号資産ファンドの運用や企業への投資を続けている。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798069140
-            },
-            {
-              "title": "暗号資産取引所パリブで1360万ドル流出、12分間に39件 顧客の損失は全額補償、ビットコインなどの出金を再開",
-              "link": "https://cointelegraph.jp/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "トルコの暗号資産取引所パリブが、不正出金で流出した約1360万ドル（約22億円）のうち約990万ドル（約16億円）がイーサリアム上の17のウォレットに残っていると明らかにした。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798066260
             }
           ]
         }
@@ -3979,8 +3979,24 @@
           "name": "NHK 国際",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
           "status": "ok",
-          "updated": 1798226474,
+          "updated": 1798243725,
           "articles": [
+            {
+              "title": "フィンランド大統領“領空侵入はロシア巡航ミサイルの可能性”",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261226de97945",
+              "summary": "北欧フィンランドのストゥブ大統領は今週、フィンランドの領空に侵入し軍が撃墜した飛行物体がロシアの巡航ミサイルだった可能性が非常に高いと明らかにし、これを受けてNATO＝北大西洋条約機構は警戒する姿勢を…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798234575
+            },
+            {
+              "title": "「クリスマス停戦」終了 激しい戦闘の再開懸念も",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261226de97922",
+              "summary": "クリスマスにあわせたロシアとウクライナの一時的な停戦は日本時間の26日午前6時すぎに期限を迎えて終了しました。双方は相手側に停戦違反があったと非難していて激しい戦闘の再開も懸念されます。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798233540
+            },
             {
               "title": "キーウでクリスマスのパレード「平穏な時間を最大限楽しむ」",
               "link": "https://news.web.nhk/newsweb/na/nd-20261226de97937",
@@ -4484,22 +4500,6 @@
               "image": "",
               "source": "NHK 国際",
               "published": 1797916020
-            },
-            {
-              "title": "北朝鮮キム・ジョンウン総書記「国家の核態勢を強化」",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261222de95586",
-              "summary": "北朝鮮のキム・ジョンウン（金正恩）総書記は、朝鮮労働党の重要会議で演説し、「国家の核態勢を強化する決定的な追加措置をとった」などと核戦力を増強する姿勢を強調しました。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1797911520
-            },
-            {
-              "title": "国連 女性幹部を“暫定”事務総長に任命へ 後任選び難航のなか",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261222de95449",
-              "summary": "国連の安全保障理事会は21日、事務総長の後任選びが難航するなか、女性幹部を暫定的な事務総長に任命するよう国連総会に推薦することを決めました。今後総会で正式に任命される予定です。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1797901140
             }
           ]
         },
@@ -4507,8 +4507,16 @@
           "name": "BBC World",
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
           "status": "ok",
-          "updated": 1798226474,
+          "updated": 1798243725,
           "articles": [
+            {
+              "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+              "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+              "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798240896
+            },
             {
               "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
               "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
@@ -4534,28 +4542,12 @@
               "published": 1798207280
             },
             {
-              "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-              "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-              "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798203828
-            },
-            {
               "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
               "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
               "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
               "image": "",
               "source": "BBC World",
               "published": 1798152949
-            },
-            {
-              "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-              "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-              "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798145762
             },
             {
               "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
@@ -4588,30 +4580,6 @@
               "image": "",
               "source": "BBC World",
               "published": 1798131488
-            },
-            {
-              "title": "US and China agree to extend trade truce by six months",
-              "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-              "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798122311
-            },
-            {
-              "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-              "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-              "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798115723
-            },
-            {
-              "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-              "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-              "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798082417
             }
           ]
         }
@@ -4626,8 +4594,64 @@
           "name": "AUTOMATON",
           "url": "https://automaton-media.com/feed/",
           "status": "ok",
-          "updated": 1798201148,
+          "updated": 1798243725,
           "articles": [
+            {
+              "title": "タイムループ殺し屋FPS『DEATHLOOP』24時間限定で無料配布中、Epic Gamesストアにて。定価8778円の大作がタダ",
+              "link": "https://automaton-media.com/articles/newsjp/20261225-487244/",
+              "summary": "Epic Gamesストアにて12月26日、『DEATHLOOP』の無料配布が開始された。配布期間は12月27日午前1時まで。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798214407
+            },
+            {
+              "title": "PS5『地球防衛軍6.2』最新生放送まとめ。新生物「危険植物」の“ぞわぞわムーブ”初披露、既存ミッションも敵倍増リニューアル",
+              "link": "https://automaton-media.com/articles/newsjp/20261225-487229/",
+              "summary": "『地球防衛軍6.2 INVADERS FROM ANOTHER WORLD』の既存ミッションの変化、新たな敵「危険植物」に関する新情報を発表した。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798206534
+            },
+            {
+              "title": "文化庁など主催、Steamの国産インディーゲームイベント「JAPAN INDIE GAME 祭」来年3月に開催へ。参加費無料",
+              "link": "https://automaton-media.com/articles/newsjp/20261225-487183/",
+              "summary": "日本のインディーゲーム作品を国内外のユーザーへ広く発信するSteam共同展示イベント「JAPAN INDIE GAME 祭」が実施される。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798192336
+            },
+            {
+              "title": "緊急メンテ中のCygames『アイドルマスター シンデレラガールズ スターライトステージ（デレステ）』12月28日ついにサービス再開へ。AWS移行含む復旧作業が進行中",
+              "link": "https://automaton-media.com/articles/newsjp/20261225-487182/",
+              "summary": "Cygamesは12月25日、『アイドルマスター シンデレラガールズ スターライトステージ（デレステ）』について、12月28日のサービス再開を目指して復旧作業を進めていると告知した。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798192062
+            },
+            {
+              "title": "『パズドラ』の放置ゲーム『タスクバー＆ドラゴンズ』来年3月に「Steamコミュニティマーケット」対応へ。売れるし買える、みんなやりたかったやつ",
+              "link": "https://automaton-media.com/articles/newsjp/20261225-487172/",
+              "summary": "2027年3月上旬には、Steamコミュニティマーケットへの対応が予定されているという。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798188483
+            },
+            {
+              "title": "『白銀の城』のドジっ子メイド「フウ」の“ちゃんと強い”戦法が話題に。顔面全弾ブチ込み反復縦跳び",
+              "link": "https://automaton-media.com/articles/newsjp/20261225-487145/",
+              "summary": "『白銀の城』のプレイアブルキャラのひとり「フウ」について、再び一風変わった戦法が編み出された。実用的なテクニックに加え見た目のインパクトも相まって、SNS上で話題となっている。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798187961
+            },
+            {
+              "title": "『スーパーマリオブラザーズ』、AIによって「1分でいきなりエンディング」バグが発見される。RTA界も騒然、ただし“クリア”と呼べるか否か",
+              "link": "https://automaton-media.com/articles/newsjp/20261225-487147/",
+              "summary": "エンディングに到達するまでのタイムを4分近く更新可能な「任意コード実行（ACE）」バグが発見され、コミュニティを騒がせている。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798185000
+            },
             {
               "title": "Steamの積みゲーを本気で崩そうと「1年で160本以上クリア」したゲーマーあらわる。頭脳と根性のスパルタ消化術、なお今年買ったゲームは100本以上",
               "link": "https://automaton-media.com/articles/newsjp/20261225-487135/",
@@ -5035,62 +5059,6 @@
               "image": "",
               "source": "AUTOMATON",
               "published": 1797937582
-            },
-            {
-              "title": "『Destiny』元ゲームデザイナーいわく、「熱心なファンの声に応じたゲーム作り」は危険。“プレイをやめた人”は意見を送らないという罠",
-              "link": "https://automaton-media.com/articles/newsjp/20261222-486489/",
-              "summary": "元Bungieで『Destiny 2』のゲームデザイナーを務めたMax Nichols氏は熱心なファンの意見によってゲームデザインを決定することは、非常に危険であると警告している。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797936168
-            },
-            {
-              "title": "明日サービス再開の『ウマ娘』、「ジュエル最大7000個超」の“詫び配布”決定。これまた豪華",
-              "link": "https://automaton-media.com/articles/newsjp/20261222-486496/",
-              "summary": "12月23日11時ごろにサービス再開予定。ジュエル最大7000個以上などを含むお詫びおよび補てんの内容も明かされている。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797932845
-            },
-            {
-              "title": "忍者TRPG「シノビガミ」新ルール「標」は“うちよそ”が捗りそう。忍者と“戦わない相棒”でタッグ、新サプリ「万戦集怪」を一足先に体験してきた",
-              "link": "https://automaton-media.com/articles/reportjp/shinobigami-20261222-486442/",
-              "summary": "忍術バトルRPG「シノビガミ」の追加サプリメント「万戦集怪」の掲載「標（しるべ）」ルールの先行プレイレポ。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797930688
-            },
-            {
-              "title": "『シャドウバース ワールズビヨンド』新カードパック「トゥインクル・スノーフェスタ」より、エルフの新カード「アイスハレーション・リリィ」を独占公開。器用な3コストフォロワー、スノーマンたちを従えて環境で活躍できるか",
-              "link": "https://automaton-media.com/articles/newsjp/20261222-486431/",
-              "summary": "本稿では新カードパック「トゥインクル・スノーフェスタ ～不思議で素敵な贈り物～」より、「アイスハレーション・リリィ」の情報をお届けする。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797930003
-            },
-            {
-              "title": "Epic Games、利用規約の“AI学習禁止”条項に「ダブルスタンダード」との批判殺到。CEOは「深読みしすぎ」と反論",
-              "link": "https://automaton-media.com/articles/newsjp/20261222-486478/",
-              "summary": "Epic Gamesが、2027年1月21日より発効予定の同社のサービス利用規約の改定版を公開。既に存在した“AI学習の禁止”に関する条項が改めて注目され、物議を醸している。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797925939
-            },
-            {
-              "title": "ゲーム音楽の名手・古代祐三氏、最新AIで「約18年前の自分の曲」復刻に挑む。本人ですら“再現ほぼ不可能”だった曲が、蘇る",
-              "link": "https://automaton-media.com/articles/newsjp/20261222-486463/",
-              "summary": "「GPT-6.3 Astra」を用いて、すでにファイルが完全な状態で残っていない旧作のサウンドトラックを復元する試みが注目を集めている。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797922975
-            },
-            {
-              "title": "『原神』ピンばあや、約6年越しにまさかのプレイアブル実装か。「歌塵浪市真君」こと萍末（ピンマ）のキャラクター紹介が公開",
-              "link": "https://automaton-media.com/articles/newsjp/20261222-486464/",
-              "summary": "HoYoverseは12月22日、『原神』の最新情報を公開した。公式X（旧Twitter）アカウントなどにて、「萍末（ピンマ）」のキャラクター紹介を公開した。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797922154
             }
           ]
         },
