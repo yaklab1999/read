@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": 1798243727,
+  "updated": 1798264945,
   "categories": [
     {
       "id": "ai",
@@ -1897,7 +1897,7 @@
           "name": "レスポンス",
           "url": "https://response.jp/rss/index.rdf",
           "status": "ok",
-          "updated": 1798201147,
+          "updated": 1798264942,
           "articles": [
             {
               "title": "トヨタ米ウェストバージニア、第6世代ハイブリッドトランスアクスル生産開始…レクサス『NX』などに搭載",
@@ -1946,22 +1946,6 @@
               "image": "",
               "source": "レスポンス",
               "published": 1798164903
-            },
-            {
-              "title": "1/21申込締切 「EV冬の時代」をどう過ごすのか？ 前提を問い直し、完成車・部品・IT・インフラが選び取る現実解",
-              "link": "https://response.jp/article/2026/12/25/420695.html",
-              "summary": "",
-              "image": "",
-              "source": "レスポンス",
-              "published": 1798163103
-            },
-            {
-              "title": "田中精密工業の子会社、半導体製造装置向け積層コア部品を量産受注",
-              "link": "https://response.jp/article/2026/12/25/420691.html",
-              "summary": "",
-              "image": "",
-              "source": "レスポンス",
-              "published": 1798159503
             }
           ]
         },
@@ -2407,8 +2391,16 @@
           "name": "Car Watch",
           "url": "https://car.watch.impress.co.jp/data/rss/1.0/car/feed.rdf",
           "status": "ok",
-          "updated": 1798243725,
+          "updated": 1798264942,
           "articles": [
+            {
+              "title": "「西部警察 PART-I」を約40年ぶり地上波全話連続放送 テレビ神奈川で2027年1月17日スタート",
+              "link": "https://car.watch.impress.co.jp/docs/news/2168331.html",
+              "summary": "テレビ神奈川（tvk）は12月25日、テレビ映画「西部警察 PART-I」を2027年1月17日より放送すると発表した。同作の地上波全話連続放送は約40年ぶりで、開局55周年を迎えるtvkの企画として実施される。",
+              "image": "",
+              "source": "Car Watch",
+              "published": 1798250580
+            },
             {
               "title": "テイン、「東京オートサロン2027」で新型ダンパー初公開 シビック TYPE R（FL5）に装着",
               "link": "https://car.watch.impress.co.jp/docs/news/2168288.html",
@@ -3588,8 +3580,16 @@
           "name": "CoinPost",
           "url": "https://coinpost.jp/?feed=rss2",
           "status": "ok",
-          "updated": 1798243726,
+          "updated": 1798264943,
           "articles": [
+            {
+              "title": "仮想通貨上位100銘柄、1年で上昇は12銘柄のみ 淘汰進む＝レポート",
+              "link": "https://coinpost.jp/?p=753914",
+              "summary": "Four Pillarsが2026年の仮想通貨市場を振り返り、投機的取引と金融インフラへの成長集中や収益重視の傾向を指摘した。ビットコインの量子耐性の課題も解説する。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798251935
+            },
             {
               "title": "ビットコイン採掘企業のAIデータセンター、原発約1.5基分の規模が収益化＝2026年12月時点",
               "link": "https://coinpost.jp/?p=753898",
@@ -3709,14 +3709,6 @@
               "image": "",
               "source": "CoinPost",
               "published": 1798178416
-            },
-            {
-              "title": "金融庁、補正予算案でサイバー対策に21.9億円 全体の6割",
-              "link": "https://coinpost.jp/?p=753782",
-              "summary": "金融庁は2026年度第2次補正予算案で、金融分野のサイバー対策に21.9億円を計上した。同庁分の約6割を占める。2027年度予算案の量子対策支援と、暗号資産交換業者に求める自己評価や疑似攻撃テストの内容をまとめる。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798178100
             }
           ]
         },
@@ -3724,8 +3716,40 @@
           "name": "Cointelegraph Japan",
           "url": "https://jp.cointelegraph.com/rss",
           "status": "ok",
-          "updated": 1798243725,
+          "updated": 1798264943,
           "articles": [
+            {
+              "title": "アップル株トークン、売買代金はエヌビディアとテスラの合計の2.45倍 米国株の大引け後に何が起きたか",
+              "link": "https://cointelegraph.jp/markets/apple-stock-token-volume-nvidia-tesla-christmas-close-kraken?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "米株式市場がクリスマス休場に入った後の24時間に、クラーケンのアップル株トークンの売買代金は約1億4500万円に達した。約3分の2が、引け直後の3時間に集中した。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798261980
+            },
+            {
+              "title": "暗号資産のショート、24時間で2億6000万ドル清算 ビットコインは25日に約2週間ぶりの5万ドル回復",
+              "link": "https://cointelegraph.jp/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "クリスマスで主要株式市場が休場する中、ビットコインは25日、12月10日以来の高値をつけた。一方、週足チャートでは1月にも「デッドクロス」が生じる可能性がある。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798256340
+            },
+            {
+              "title": "XRP、1時間で約1億800万枚の取引 米ドル建て3市場でクリスマスの出来高の4割が集中",
+              "link": "https://cointelegraph.jp/markets/xrp-christmas-108-million-one-hour-kraken-coinbase-bitstamp?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "25日午前0時台、クラーケン、コインベース、ビットスタンプの3社でXRPの売買が一斉に膨らんだ。クラーケンでは1日の出来高の約6割をこの1時間が占めた。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798251660
+            },
+            {
+              "title": "米ビットコイン現物ETF、1日で2億8170万ドル流入 週前半の流出を取り戻し、週間でも純流入に",
+              "link": "https://cointelegraph.jp/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "米ビットコイン現物ETFは24日、12月8日以来の大幅な純流入を記録。フィデリティとブラックロックの2本で純流入額の約98％を占めた。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798247760
+            },
             {
               "title": "コインベース、入金処理の不具合で自社資金が流出 「顧客資産に影響なし」被害額は公表せず",
               "link": "https://cointelegraph.jp/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3933,38 +3957,6 @@
               "image": "",
               "source": "Cointelegraph Japan",
               "published": 1798083360
-            },
-            {
-              "title": "米ビットコイン現物ETF、12月の純流出が19億ドルに クリスマスには95億ドル分のオプションが満期",
-              "link": "https://cointelegraph.jp/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "米国のビットコイン現物ETFは、18日に資金流入に転じたのもつかの間、21日には再び流出超に。チャールズ・シュワブの調査責任者は、利上げへの警戒がピークを迎える前に暗号資産相場が持ち直す可能性にも言及した。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798080060
-            },
-            {
-              "title": "中国、ビットコイン採掘機の製造も禁じる規制案を公表 保管や修理も対象、採掘禁止後も計算能力は世界3位",
-              "link": "https://cointelegraph.jp/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "中国の国家発展改革委員会が暗号資産の採掘禁止を巡り、機器の製造や輸入、保管、改造まで対象に明記する案を公表した。2027年1月21日まで意見を募る。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798077120
-            },
-            {
-              "title": "トランプ氏関係の暗号資産企業、UAE王族系投資家が撤退か 米議会の調査を前に49％の持ち分を寄付と報道",
-              "link": "https://cointelegraph.jp/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "アラブ首長国連邦の王族が支援する投資会社が、ワールド・リバティ・ファイナンシャルの持ち分を米国の慈善信託に寄付したと米紙が報じた。米民主党は来年1月にも投資の経緯を調べる構えだ。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798073220
-            },
-            {
-              "title": "Claude開発元の株トークン、クラーケンで約152億円の売買 エヌビディア・アップル・テスラの合計超え",
-              "link": "https://cointelegraph.jp/markets/anthropic-stock-token-turnover-tops-nvidia-apple-tesla-combined-kraken?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "アンソロピックの株価に連動する「ANTx」の売買代金は、取引開始から12月23日までで米テック大手3社の株式トークンの合計を12.6％上回った。ただし、最初の2日分を除くと結果は逆転する。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798071120
             }
           ]
         }
@@ -3979,8 +3971,24 @@
           "name": "NHK 国際",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
           "status": "ok",
-          "updated": 1798243725,
+          "updated": 1798264943,
           "articles": [
+            {
+              "title": "富士山と米レーニア山 両国立公園が初の姉妹提携へ",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261226de98026",
+              "summary": "日本とアメリカの2つの山、富士山とレーニア山がある国立公園どうしについて、両政府が姉妹公園として提携を結ぶ方向で調整していることがわかりました。\n日本と海外の国立公園が提携を結ぶのは初めてで、自然の…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798253220
+            },
+            {
+              "title": "クリスマスの一時停戦終了 キーウに再び弾道ミサイル攻撃",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261226de98037",
+              "summary": "クリスマスにあわせたロシアとウクライナの一時的な停戦の期間が日本時間の26日朝終了し、1時間後にはウクライナの首都キーウが弾道ミサイルで攻撃されました。\n攻撃が再び激しくなることが懸念されます。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798251019
+            },
             {
               "title": "フィンランド大統領“領空侵入はロシア巡航ミサイルの可能性”",
               "link": "https://news.web.nhk/newsweb/na/nd-20261226de97945",
@@ -4484,22 +4492,6 @@
               "image": "",
               "source": "NHK 国際",
               "published": 1797916984
-            },
-            {
-              "title": "【詳細】ロシア ウクライナに軍事侵攻（12月18日の動き）",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261111de74046",
-              "summary": "ロシアによるウクライナに対する軍事侵攻が続いています。\nウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる18日（日本時間）の動きを…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1797916800
-            },
-            {
-              "title": "オープンAI“「BSD予想」を証明” 数学のAI革命進む",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261222de95627",
-              "summary": "アメリカのAI開発企業オープンAIは、数学の難問「BSD予想」をAIを使って証明したと発表しました。一方、こうした数学界の長年の難問を解決したとする発表が相次ぐなか、アメリカの科学雑誌「サイエンス」は…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1797916020
             }
           ]
         },
@@ -4507,15 +4499,31 @@
           "name": "BBC World",
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
           "status": "ok",
-          "updated": 1798243725,
+          "updated": 1798264943,
           "articles": [
             {
-              "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-              "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-              "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+              "title": "Japan's defence minister admits communication failures in soldier's death",
+              "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+              "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
               "image": "",
               "source": "BBC World",
-              "published": 1798240896
+              "published": 1798261800
+            },
+            {
+              "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+              "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+              "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798261152
+            },
+            {
+              "title": "Rescuers search for survivors after deadly Ecuador landslides",
+              "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+              "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798257018
             },
             {
               "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
@@ -4556,30 +4564,6 @@
               "image": "",
               "source": "BBC World",
               "published": 1798142036
-            },
-            {
-              "title": "Why talk of US military action against Cuba is growing",
-              "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-              "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798140636
-            },
-            {
-              "title": "Demand for cash jumps in Canada after cyber-attack warning",
-              "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-              "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798139787
-            },
-            {
-              "title": "Belgium's king uses Christmas message to call for end to political crisis",
-              "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-              "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798131488
             }
           ]
         }
@@ -5066,8 +5050,80 @@
           "name": "gamebiz",
           "url": "https://gamebiz.jp/feed.rss",
           "status": "ok",
-          "updated": 1798226475,
+          "updated": 1798264944,
           "articles": [
+            {
+              "title": "VIPO、共同展示イベント「JAPAN INDIE GAME 祭」を開催決定…発売済みのインディーゲーム50作品程度を募集",
+              "link": "https://gamebiz.jp/news/437278",
+              "summary": "映像産業振興機構(VIPO)は、ゲームの海外展開に向けた実践的社会人育成支援プログラム「Global Game Growth Gateway」の一環として、Steam上での共同展示イベント「JAPAN INDIE GAME 祭」を実施する。2027年3月12日に開幕する本イベントに向け、出展するゲーム作品の募集を開始した。\n本企画は、日本のクリエイターによる優れたインディーゲーム作品をSt…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798261980
+            },
+            {
+              "title": "Hakuroku、ボードゲーム3作品を収録した『Hakuroku ゲームコレクション』を2026年12月30日にSteamで正式リリース",
+              "link": "https://gamebiz.jp/news/437277",
+              "summary": "Hakurokuは、ボードゲーム3作品を収録した『Hakuroku ゲームコレクション』を2026年12月30日にSteamで正式リリースすると発表した。現在はPC(Windows)向けにアーリーアクセス版を配信中だ。また、アニメイトグループのクラウドファンディングサービス「ソレオス」で目標金額を達成したことを受け、Steam版と並行してNintendo Switch版の開発も決定している。…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798261440
+            },
+            {
+              "title": "ブシロード、『ガルパ』年末年始の情報を発表…ドリフェスガチャ、アーティストタイアップ情報、追加楽曲など",
+              "link": "https://gamebiz.jp/news/437276",
+              "summary": "ブシロード<7803>は、2026年12月24日に配信した「バンドリ!TV LIVE 2026」#346で、スマートフォン向けゲーム「バンドリ! ガールズバンドパーティ!」(ガルパ)の最新情報として、ドリームフェスティバルガチャ情報、PastelPalettes×ナユタン星人によるアーティストタイアップ情報、年末年始の追加楽曲情報など、様々な新情報を発表したことを発表した。\n■ドリー…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798260360
+            },
+            {
+              "title": "CLOViZ、東大発の麻雀上達アプリ『麻雀キューズ』の正式版をリリース",
+              "link": "https://gamebiz.jp/news/437275",
+              "summary": "CLOViZは、2026年12月25日、東大発の麻雀上達アプリ『麻雀キューズ』の正式版をリリースした。対応環境はAndroidおよびブラウザで、iOS版は近日中に公開する予定である。価格は基本無料で、プレミアムプランは月額3,980円、年額23,400円(いずれも税込)となっている。また、今後は麻雀ゲームアプリや競技団体、雀荘などとの連携を積極的に進め、普段遊んでいる麻雀サービスと行き来しな…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798259040
+            },
+            {
+              "title": "Millmol、自社のゲーム制作・運営を担うインディーゲームレーベル「Millmol Games」を設立…第1弾『Catnap Fishing』を発表",
+              "link": "https://gamebiz.jp/news/437274",
+              "summary": "Millmolは、2026年12月26日、設立2周年を迎えるにあたり、自社のゲーム制作・運営を担うインディーゲームレーベル「Millmol Games」を設立したと発表した。あわせて、同レーベルの第1弾タイトルとなるデスクトップ放置型釣りゲーム『Catnap Fishing』を2027年第1四半期(Q1)にリリースする予定であることも明らかにした。\nこれまで同社は、開発・制作・サポートの3…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798257960
+            },
+            {
+              "title": "【ジャンプフェスタ2027】集英社ゲームズブースをレポート！ 『呪術廻戦』『封神演義』の試遊や『ゴールデンカムイ』のフォトスポットなど多彩な企画を展開",
+              "link": "https://gamebiz.jp/news/437271",
+              "summary": "2026年12月19・20日、千葉・幕張メッセで開催された「ジャンプフェスタ2027」に、集英社ゲームズが出展した。同社ブースでは、『呪術廻戦 RUMBLE: SURVIVATON』と『封神演義 逆命承天』の2タイトルを試遊出展。さらに、マンガを原作としたボードゲームシリーズ「マンガボドゲ」の物販や、『ゴールデンカムイ ヒグマのスープ』のフォトスポットなども展開していた。会場では多くの来場者がブ…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798257600
+            },
+            {
+              "title": "【週刊Cygames】『ウマ娘』予定通り12月23日サービス再開、『シャドバWB』新カードパック「トゥインクル・スノーフェスタ」など（26年12月19日～25日）",
+              "link": "https://gamebiz.jp/news/437162",
+              "summary": "gamebizで掲載した、Cygamesの1週間の関連ニュースをまとめた【週刊Cygames】。\n2026年12月19日（土）～25日（金）は、13本の記事を取り上げた。\n【PR_Cygames求人情報をチェック】\nCygamesの求人をチェック！ →\n26年12月19日\n・【週刊Cygames】「グランブルーファンタジー 緊急生放送…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798255860
+            },
+            {
+              "title": "【週刊ブシロード】「ブシロードTCG 2.5か年計画」の策定とSBIHDとの資本業務提携を発表など（26年12月19日～25日）",
+              "link": "https://gamebiz.jp/news/437157",
+              "summary": "gamebizで掲載した、ブシロード<7803>及びグループ会社の1週間の関連ニュースをまとめた【週刊ブシロード】。\n2026年12月19日（土）～25日（金）は、8本の記事を取り上げた。\n【ブシロードへの転職ならエンターエンタ】\nブシロードの求人をチェック！ →\n26年12月19日\n・【週刊ブシロード】『ディスディスディスカッション』2…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798251840
+            },
+            {
+              "title": "【今日は何の日？】JR西日本グループとジェイコンテンツ、新感覚鉄道育成ゲームアプリ『ソダテツ（SODATETSU）』をリリース（2023年12月26日）",
+              "link": "https://gamebiz.jp/news/437197",
+              "summary": "過去に掲載された記事を元に、その日ゲーム業界ではどのような出来事があったのか振り返る「今日は何の日？」のコーナー。\n3年前の2023年12月26日は、JR西日本グループが企画し、ジェイコンテンツが開発・運営する新感覚鉄道育成ゲームアプリ『ソダテツ（SODATETSU）』がApp StoreおよびGoogle Playにてリリースされた。『ソダテツ（SODATETSU）』は、鉄道を、集…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798247700
+            },
             {
               "title": "U-NEXTと円谷プロ、配信とイベントでパートナーシップ連携…ウルトラマン60周年にあわせイベント独占ライブ配信や配信作品を順次拡大",
               "link": "https://gamebiz.jp/news/437273",
@@ -5155,78 +5211,6 @@
               "image": "",
               "source": "gamebiz",
               "published": 1798188540
-            },
-            {
-              "title": "CafeGroup、自社パブリッシング事業に参入…第1弾『ゲーム業界の七不思議』を発売 スターツ出版とのメディアミックスも展開",
-              "link": "https://gamebiz.jp/news/437249",
-              "summary": "CafeGroupは、12月23日、自社パブリッシングタイトルの第1弾となる『ゲーム業界の七不思議』を発売した。価格は2,990円（税込）。本作は、スターツ出版モキュメンタリーホラー小説コンテスト特別賞受賞作を原案としたARG（代替現実ゲーム）だ。連動企画として、同じ世界を舞台とした小説『「ゲーム業界の七不思議」完全攻略ガイド』も12月28日にスターツ出版より発売される。\n■ARG『ゲーム…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798187760
-            },
-            {
-              "title": "PandaShojo、AkoPaiさん主演のノベルゲームのタイトルを『むちむち看板娘のいる酒場 ～あこぱいと始める異世界スローライフ～』に決定",
-              "link": "https://gamebiz.jp/news/437261",
-              "summary": "サイバーステップのノベルゲームブランド「PandaShojo」は、コスプレやグラビアで活躍中のAkoPaiさんが主演・主役を務める新作ノベルゲームのタイトルが『むちむち看板娘のいる酒場 ～あこぱいと始める異世界スローライフ～』に決定したことを発表した。発売時期は2027年春を予定している(ゲーム概要欄には2026年冬予定とも記載)。また、ゲーム内で購入者の名前を呼んでくれる数量限定10名の受…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798187520
-            },
-            {
-              "title": "インフィニットループ、自分で作ったキャラクターがで動き出す『VRM Mate』配信開始！",
-              "link": "https://gamebiz.jp/news/437262",
-              "summary": "インフィニットループは、VRoid Hub の VRM モデルをデスクトップで動かせるデスクトップマスコットアプリ「VRM Mate」を、2026年12月25日に Steam でリリースした。価格は2,200円（税込）で、リリースから14日間は20%オフの1,760円（税込）。当初は11月30日の発売を予定していたが、Steam での配信に必要な手続きのため、発売を延期。今回満を持してリ…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798187400
-            },
-            {
-              "title": "enish、アクティブ・トレジャリー事業を12月末日をもって終了 主力であるゲーム事業に経営資源を集中へ",
-              "link": "https://gamebiz.jp/news/437260",
-              "summary": "enish<3667>は、12月25日、暗号資産の保有・運用を通じて財務収益機会の多様化を図るアクティブ・トレジャリー事業（以下「DAT事業」）を12月末日をもって終了し、主力であるゲーム事業に経営資源を集中することを発表した。\nまた、これに伴い、10月26日に公表した第24回新株予約権の発行および行使により調達する資金の使途を変更する。\n同社は、米国家安全保障局（NSA）による…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798187220
-            },
-            {
-              "title": "BOI、研究開発費が19億8700万円に拡大 大型RPG2本と新規サービス5本を軸に売上高1000億円を目指す",
-              "link": "https://gamebiz.jp/news/437240",
-              "summary": "バンク・オブ・イノベーション(BOI)<4393>の研究開発投資が拡大している。2026年9月期の研究開発費は19億8700万円となり、前期の12億4400万円から59.7%増加した。開発人員の拡充と複数の新作・新規サービスの開発を並行して進めており、同社が掲げる「大きく攻めるフェーズ」に向けた投資が本格化している。\n同社は「世界で一番『思い出』をつくるエンターテイメント企…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798186860
-            },
-            {
-              "title": "壽屋、VTuberグループプロジェクト『次元舞想 D:STAGIA』を2027年1月に始動と発表…「MAiV」のシルエットを公開！",
-              "link": "https://gamebiz.jp/news/437259",
-              "summary": "壽屋(コトブキヤ)<7809>は、同社が共同出資するVEIDがVTuberグループプロジェクト『次元舞想 D:STAGIA(ジゲンブソウ ディースタジア)』を2027年1月に始動すると発表した。あわせて、同プロジェクトから誕生する最初のグループ名称「MAiV(マイヴ)」およびメンバー5人のシルエットを公開し、ティザーサイトをオープンしている。\n『次元舞想 D:STAGIA』は、ステージパフ…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798186200
-            },
-            {
-              "title": "バンダイナムコENT、『学マス』で「初星フェス vol.8」を12月26日11時より開催",
-              "link": "https://gamebiz.jp/news/437252",
-              "summary": "バンダイナムコエンターテインメントは『学園アイドルマスター』で、「初星フェス vol.8」を12月26日 (土) 11時より開催する。\n初星フェス限定 Pアイドル\n【ガラクタロード】藤田ことね\n【ガラクタロード】花海佑芽\nSSR サポートカード\n『いたずらチャンス♪』\nガシャ開催期間：12/26 (土) 11:00 ～ (予定)\n…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798185300
-            },
-            {
-              "title": "【ゲームエンタメ株概況(12/25)】ポーカールーム「ROOTS」を運営するPOKER ROOMの買収を発表のGLOEがS高 PUXを連結子会社化の任天堂は3日続伸",
-              "link": "https://gamebiz.jp/news/437256",
-              "summary": "12月25日の東京株式市場では、日経平均は反落し、前日比370.35円安の6万245.04円で取引を終えた。米トランプ大統領が先端半導体や半導体製造装置の中国などへの輸出規制を強化する包括法案に近く署名する考えを示したことで米国市場で半導体関連が下落し、国内市場にもその流れが波及した。\n中で、GLOE<9565>が大幅反発し、ストップ高まで買われた。GLOEは、前日12月24日にポ…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798185060
-            },
-            {
-              "title": "セルシス、N高生徒が対象の「アニメーター職業体験プログラム」に協力…アニメ制作会社と連携し次世代クリエイター育成を支援",
-              "link": "https://gamebiz.jp/news/437255",
-              "summary": "セルシス<3663>は、ドワンゴ主催で「N高グループ」の生徒を対象とした「アニメーター職業体験プログラム」に協力したことを発表した。本プログラムは、12月7日から12月11日までの5日間にわたり実施された。\n会場となったKADOKAWAグループのアニメ制作会社、Studio One Baseの倉敷スタジオでは、プロのアニメーターによる直接指導が行われた。セルシスは実習用の制作ツールとしてイ…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798184760
             }
           ]
         },
