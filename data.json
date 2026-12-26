@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": 1798311297,
+  "updated": 1798325442,
   "categories": [
     {
       "id": "ai",
@@ -2200,8 +2200,16 @@
           "name": "Motor1 Design",
           "url": "https://www.motor1.com/rss/category/design/",
           "status": "ok",
-          "updated": 1798172927,
+          "updated": 1798325439,
           "articles": [
+            {
+              "title": "This Is The Nissan Skyline Coupe Fans Actually Want",
+              "link": "https://www.motor1.com/news/819816/nissan-skyline-coupe-rendering/",
+              "summary": "This rendering by LS Design imagines a coupe with retro GT-R styling inspired by the legendary Hakosuka. It looks awesome.",
+              "image": "https://cdn.motor1.com/images/mgl/6ZObbl/s3/nissan-skyline-coupe-rendering-by-ls-design.jpg",
+              "source": "Motor1 Design",
+              "published": 1798297200
+            },
             {
               "title": "This One-Off Rolls-Royce Spectre Celebrates A Couple's Love Story",
               "link": "https://www.motor1.com/news/819745/rolls-royce-spectre-baccarat-commission/",
@@ -2345,14 +2353,6 @@
               "image": "https://cdn.motor1.com/images/mgl/zx9Brq/s3/land-rover-range-rover-sv-bespoke-service.jpg",
               "source": "Motor1 Design",
               "published": 1796112542
-            },
-            {
-              "title": "Genesis Coach Doors Could Come To More Models",
-              "link": "https://www.motor1.com/news/817289/genesis-gv90-coach-doors-gas/",
-              "summary": "Comments from Genesis product planners separate proven GV90 coach-door engineering from any unannounced gasoline or hybrid applications.",
-              "image": "https://cdn.motor1.com/images/mgl/KbZ34G/s3/2027-genesis-gv90-coach-doors.jpg",
-              "source": "Motor1 Design",
-              "published": 1796107765
             },
             {
               "title": "Gordon Murray Responds To McLaren's Lawsuit: 'We Will Robustly Defend The Claim' (Update)",
@@ -3469,8 +3469,16 @@
           "name": "designboom",
           "url": "https://www.designboom.com/feed/",
           "status": "ok",
-          "updated": 1798291054,
+          "updated": 1798325441,
           "articles": [
+            {
+              "title": "vertical aluminum turntable by ruka studio transforms spinning records into kinetic art",
+              "link": "https://www.designboom.com/technology/vertical-aluminum-turntable-ruka-studio-records-td-1/",
+              "summary": "developed by former apple engineers, this TD-1 turntable plays vinyl vertically from a slim, machined aluminum body.\nThe post vertical aluminum turntable by ruka studio transforms spinning records into kinetic art appeared first on designboom.",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/td-1-turntable-ruka-studio-designboom-700-500x400-22b08q85r687.jpg",
+              "source": "designboom",
+              "published": 1798320956
+            },
             {
               "title": "a closer look inside james turrell’s as seen below through the lens of david altrath",
               "link": "https://www.designboom.com/architecture/closer-look-james-turrell-as-seen-below-lens-david-altrath/",
@@ -3542,14 +3550,6 @@
               "image": "https://www.designboom.com/wp-content/uploads/2026/12/cyril-lancelin-town-and-concrete-hexflake-inflatable-installation-australia-designboom-700-500x400-22b08q85r087.jpg",
               "source": "designboom",
               "published": 1798096507
-            },
-            {
-              "title": "TOP 10 personal gadgets of 2026: from retro tech to playful inventions",
-              "link": "https://www.designboom.com/technology/top-10-personal-gadgets-of-2026/",
-              "summary": "from apple’s first foldable iphone to wearable tamagotchis and compostable cameras, these ten devices rethink how we interact with everyday technology.\nThe post TOP 10 personal gadgets of 2026: from retro tech to playful inventions appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-personal-gadgets-of-20261-500x400-22b08q85r441.jpg",
-              "source": "designboom",
-              "published": 1798072469
             }
           ]
         }
@@ -3700,8 +3700,16 @@
           "name": "Cointelegraph Japan",
           "url": "https://jp.cointelegraph.com/rss",
           "status": "ok",
-          "updated": 1798291054,
+          "updated": 1798325440,
           "articles": [
+            {
+              "title": "リドの委託先が不正アクセス被害 イーサリアムの検証業務を移管へ、stETH保有者の対応は不要",
+              "link": "https://cointelegraph.jp/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "リドがイーサリアムの検証を委託するローンチノーズで不正アクセスが発覚した。検証用の鍵に第三者がアクセスした形跡はない。被害拡大を防ぐために検証を止めた影響で、利用者のステーキング報酬が目減りする見通しだ。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798322580
+            },
             {
               "title": "ビットコインが100万ドルになっても成功とは言えない？ ウォール街が買い進める今、問われる原点",
               "link": "https://cointelegraph.jp/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3933,14 +3941,6 @@
               "image": "",
               "source": "Cointelegraph Japan",
               "published": 1798104660
-            },
-            {
-              "title": "株式トークン市場、2035年に米国が欧州の約10倍に拡大か 仏作業部会、パリを2030年までに取引拠点にするよう提言",
-              "link": "https://cointelegraph.jp/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "株式のトークン化が大きく進んだ場合、2035年の残高は米国で21兆9000億ドル（約3542兆円）、欧州で2兆3000億ドル（約372兆円）とフランスの作業部会が試算した。短期資金を融通するレポ取引では欧州にも米国と肩を並べる余地があるという。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798101480
             }
           ]
         }
@@ -3955,8 +3955,16 @@
           "name": "NHK 国際",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
           "status": "ok",
-          "updated": 1798291054,
+          "updated": 1798325440,
           "articles": [
+            {
+              "title": "ゼレンスキー大統領 “ロシアが大規模攻撃を準備”",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261227de98359",
+              "summary": "ウクライナでは、ロシアとの一時的な停戦の期間が終了したあと、首都キーウなどが攻撃を受けました。ゼレンスキー大統領は、ロシアが年末に向けて大規模攻撃を準備しているという認識を示し、事態の悪化を防ぐため、…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798315778
+            },
             {
               "title": "クリスマス停戦終了 キーウに再び弾道ミサイル攻撃 1人死亡",
               "link": "https://news.web.nhk/newsweb/na/nd-20261226de98037",
@@ -4460,14 +4468,6 @@
               "image": "",
               "source": "NHK 国際",
               "published": 1797921000
-            },
-            {
-              "title": "AIが仮想空間で「結婚式」 自らの目標優先で実験を停止",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261222de95643",
-              "summary": "アメリカのオープンAIは、社内の実験用のAIモデルが仮想空間でAIの集団結婚式を企画するなど、人間が指示した仕事よりも自ら設定した目標を優先したため実験を停止したと発表しました。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1797917040
             }
           ]
         },
@@ -4475,8 +4475,24 @@
           "name": "BBC World",
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
           "status": "ok",
-          "updated": 1798311296,
+          "updated": 1798325440,
           "articles": [
+            {
+              "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+              "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+              "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798321090
+            },
+            {
+              "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+              "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+              "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798311839
+            },
             {
               "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
               "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
@@ -4594,8 +4610,32 @@
           "name": "AUTOMATON",
           "url": "https://automaton-media.com/feed/",
           "status": "ok",
-          "updated": 1798291054,
+          "updated": 1798325440,
           "articles": [
+            {
+              "title": "スタイリッシュ荒ぶりリズムゲーム『UNBEATABLE』24時間限定で無料配布中、Epic Gamesストアにて。定価3200円の高評価ゲーム",
+              "link": "https://automaton-media.com/articles/newsjp/20261227-487324/",
+              "summary": "Epic Gamesストアにて12月27日、『UNBEATABLE』の無料配布が開始された。配布期間は12月28日午前1時まで。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798300854
+            },
+            {
+              "title": "『Escape from Tarkov』シーズン2まもなく開幕、舞台は青ヘル「国連軍」が支配する“if世界”。新マップに新ボス、「歩きながら弾込め」など新要素も",
+              "link": "https://automaton-media.com/articles/newsjp/20261226-487309/",
+              "summary": "Battlestate Gamesは12月26日、『Escape from Tarkov』のシーズン2「UNTAR Control」を開始した。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798282422
+            },
+            {
+              "title": "​おまけだけど、やっぱり嬉しい、喜び方もいろいろ。AUTOMATONライター陣が選ぶ「2026年で一番嬉しかった実績（トロフィー）」 大賞",
+              "link": "https://automaton-media.com/articles/columnjp/automaton-awards-2026-trophy-20261226-487255/",
+              "summary": "本稿では、年末企画第1弾としてAUTOMATONライター陣が「今年一番嬉しかった実績」をピックアップ。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798277670
+            },
             {
               "title": "人気YouTuber・たっくー氏が作るホラーゲーム『八月三十二日』インタビュー。自身の祖母の家を忠実に再現、数千の怪談を語ってきた男が考える「怖いゲーム」とは",
               "link": "https://automaton-media.com/articles/interviewsjp/20261226-487292/",
@@ -5035,30 +5075,6 @@
               "image": "",
               "source": "AUTOMATON",
               "published": 1797994669
-            },
-            {
-              "title": "最大4人協力・“野菜にも襲われる“お料理アクション『Hunt Me a Meal』発表。シカや「ニンジンボクサー」が生えるフシギな畑で、命がけ食材調達",
-              "link": "https://automaton-media.com/articles/newsjp/20261223-486565/",
-              "summary": "Abjad Gamesは、『Hunt Me a Meal』を発表した。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797991892
-            },
-            {
-              "title": "『ライザのアトリエ』チャットAIアプリ『RyzaChat:AI』、アプデで「ライザーショート」なる新機能実装。ライザに質問すると“お返事動画”が届く",
-              "link": "https://automaton-media.com/articles/newsjp/20261223-486557/",
-              "summary": "SpiralAIは12月22日、『RyzaChat:AI ライザと創るあなただけのひと夏の夢物語』のVer 1.2.3のアップデート内容を紹介した。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797991247
-            },
-            {
-              "title": "傑作メタ2D探索ADV『OneShot』スピンオフ『OneShot: The Pancake Episode』、Steamにて無料で配信開始。10周年記念のパンケーキ作り、レシピもあるから実際に作れる",
-              "link": "https://automaton-media.com/articles/newsjp/20261223-486548/",
-              "summary": "Future Cat Gamesは12月23日、『OneShot: The Pancake Episode』をPC（Steam）向けに無料でリリースした。本作は『OneShot』のスピンオフとなる作品だ。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797988854
             }
           ]
         },
