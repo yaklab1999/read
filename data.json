@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": 1798325442,
+  "updated": 1798339162,
   "categories": [
     {
       "id": "ai",
@@ -11,8 +11,40 @@
           "name": "ITmedia AI＋",
           "url": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
           "status": "ok",
-          "updated": 1798243724,
+          "updated": 1798339159,
           "articles": [
+            {
+              "title": "今から分かる「キオクシア」 旧東芝メモリの半導体大手、なぜ話題？ “爆益”の理由は？ 【取材記事まとめ】",
+              "link": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
+              "summary": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798326000
+            },
+            {
+              "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発",
+              "link": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
+              "summary": "世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798326000
+            },
+            {
+              "title": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」",
+              "link": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+              "summary": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？ 阿部淳副社長にインタビューした。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798326000
+            },
+            {
+              "title": "電通が社内問い合わせをTeamsに一本化 約2.2万人の窓口をAI前提でどう再構築した？",
+              "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+              "summary": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798326000
+            },
             {
               "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
               "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
@@ -140,38 +172,6 @@
               "image": "",
               "source": "ITmedia AI＋",
               "published": 1798082221
-            },
-            {
-              "title": "住友ゴムはなぜ米AI新興を買ったのか タイヤから「車両全体の故障予知」へ",
-              "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004280/",
-              "summary": "グローバルニッチは高い技術力を持つ一方で、知名度が実力に比べて劣り、ITを駆使して海外でのブランディングや販売に生かしていることも多い。今回はタイヤ、スポーツ用品製造などを手掛ける住友ゴム工業を取り上げる。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798081440
-            },
-            {
-              "title": "Museで確定申告準備も 「写真のレシートを全部登録して」でfreee会計に登録・仕訳",
-              "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/",
-              "summary": "「写真のレシートをfreee会計に登録して」など自然な文章で指示を出すだけで、取引の登録など確定申告に向けた準備を進められる。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798077197
-            },
-            {
-              "title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
-              "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
-              "summary": "OpenAIのサム・アルトマンCEOは、最先端AIを監督する米連邦機関の新設をXで提案した。能力上限の設定や「safety case」の提出義務、検査権限を持たせ、将来的には人間に対するAIの「賢さ」にも上限が必要と主張。国際標準の策定も主導させたいとし、自主的な開発減速の現状にも言及した。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798077068
-            },
-            {
-              "title": "Claude Code開発者「今の私の使い方」12選を紹介 「1年前から大きく変わった」",
-              "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
-              "summary": "「Claude Code」の開発を担当するAnthropicのボリス・チェルニー氏が、自身の使い方12個をXで紹介した。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798072842
             }
           ]
         },
@@ -3469,7 +3469,7 @@
           "name": "designboom",
           "url": "https://www.designboom.com/feed/",
           "status": "ok",
-          "updated": 1798325441,
+          "updated": 1798339160,
           "articles": [
             {
               "title": "vertical aluminum turntable by ruka studio transforms spinning records into kinetic art",
@@ -3488,14 +3488,6 @@
               "published": 1798285846
             },
             {
-              "title": "students adapt bangladeshi floodplain house into timber pavilion for delft’s botanical garden",
-              "link": "https://www.designboom.com/architecture/students-bangladeshi-floodplain-dohar-house-timber-pavilion-delft-botanical-garden/",
-              "summary": "developed within tu delft’s out of place? studio, the dohar pavilion reconfigures marina tabassum’s donated bangladeshi floodplain house into a temporary, reversible timber structure for delft’s botanical garden.\nThe post students adapt bangladeshi floodplain house into timber pavilion for delft’s botanical garden appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/tu-delft-out-of-place-dohar-pavilion-bangladeshi-floodplain-house-temporary-timber-pavilion-designboom-700-1-500x400-22b08q85r500.jpg",
-              "source": "designboom",
-              "published": 1798269909
-            },
-            {
               "title": "TOP 10 chairs of 2026",
               "link": "https://www.designboom.com/design/top-10-chairs-2026/",
               "summary": "from a mycelium chair grown underground to retired road-bike frames rebuilt as seating, we look back at the ten chair projects that we couldn’t stop thinking about in 2026.\nThe post TOP 10 chairs of 2026 appeared first on designboom.",
@@ -3512,12 +3504,12 @@
               "published": 1798189654
             },
             {
-              "title": "ulf mejergren architects stacks wrapped christmas presents into tapering winter shelter",
-              "link": "https://www.designboom.com/art/ulf-mejergren-architects-uma-wrapped-christmas-presents-tapering-winter-shelter/",
-              "summary": "using cardboard boxes, wrapping paper, and ribbons as uniform building units, UMA applies principles of material accumulation to carve a small interior space inside a pile of christmas presents.\nThe post ulf mejergren architects stacks wrapped christmas presents into tapering winter shelter appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/christmas-gift.hut-ulf-mejergren-architects-uma-sweden-designboom-700-500x400-22b08q85r638.jpg",
+              "title": "students adapt bangladeshi floodplain house into timber pavilion for delft’s botanical garden",
+              "link": "https://www.designboom.com/architecture/students-bangladeshi-floodplain-dohar-house-timber-pavilion-delft-botanical-garden/",
+              "summary": "developed within tu delft’s out of place? studio, the dohar pavilion reconfigures marina tabassum’s donated bangladeshi floodplain house into a temporary, reversible timber structure for delft’s botanical garden.\nThe post students adapt bangladeshi floodplain house into timber pavilion for delft’s botanical garden appeared first on designboom.",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/tu-delft-out-of-place-dohar-pavilion-bangladeshi-floodplain-house-temporary-timber-pavilion-designboom-700-1-500x400-22b08q85r500.jpg",
               "source": "designboom",
-              "published": 1798183540
+              "published": 1798183509
             },
             {
               "title": "200 illuminated bubbles form inflatable canopy suspended above eindhoven square",
@@ -3550,6 +3542,14 @@
               "image": "https://www.designboom.com/wp-content/uploads/2026/12/cyril-lancelin-town-and-concrete-hexflake-inflatable-installation-australia-designboom-700-500x400-22b08q85r087.jpg",
               "source": "designboom",
               "published": 1798096507
+            },
+            {
+              "title": "TOP 10 personal gadgets of 2026: from retro tech to playful inventions",
+              "link": "https://www.designboom.com/technology/top-10-personal-gadgets-of-2026/",
+              "summary": "from apple’s first foldable iphone to wearable tamagotchis and compostable cameras, these ten devices rethink how we interact with everyday technology.\nThe post TOP 10 personal gadgets of 2026: from retro tech to playful inventions appeared first on designboom.",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-personal-gadgets-of-20261-500x400-22b08q85r441.jpg",
+              "source": "designboom",
+              "published": 1798072469
             }
           ]
         }
@@ -3564,8 +3564,24 @@
           "name": "CoinPost",
           "url": "https://coinpost.jp/?feed=rss2",
           "status": "ok",
-          "updated": 1798291055,
+          "updated": 1798339160,
           "articles": [
+            {
+              "title": "ビットコイン、暗号解読懸念後退で800万円台 年末の5万ドル突破が焦点｜bitbankアナリスト寄稿",
+              "link": "https://coinpost.jp/?p=753858",
+              "summary": "bitbankアナリスト長谷川氏が今週のビットコイン相場を解説。アンソロピックの耐量子暗号研究公表で暗号解読懸念が後退し、BTCは急反発。米中貿易休戦延長も追い風となり800万円台を回復した。年末にかけて5万ドルを明確に上抜けられるか、FOMC議事要旨と市場センチメントの変化に注目が集まる。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798338615
+            },
+            {
+              "title": "週刊仮想通貨ニュース（12/25）｜量子脅威・BTC含み損額・10万ETH移動・ZEC急騰のまとめ",
+              "link": "https://coinpost.jp/?p=753682",
+              "summary": "今週は、仮想通貨ビットコイン保有者の含み損分析、アンソロピックによるビットコインの耐量子対策案分析の公開、ビットコインの耐量子対策内容に関する記事が関心を集めた。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798331110
+            },
             {
               "title": "将来の量子攻撃リスクがあるビットコイン、27％が289アドレスに集中",
               "link": "https://coinpost.jp/?p=753923",
@@ -3677,22 +3693,6 @@
               "image": "",
               "source": "CoinPost",
               "published": 1798186400
-            },
-            {
-              "title": "JPYSC、1月6日にイーサリアム上で流通開始 税制大綱決定受け",
-              "link": "https://coinpost.jp/?p=753797",
-              "summary": "SBIグループの信託型円建てステーブルコイン「JPYSC」が2027年1月6日、イーサリアム上で流通を始める。税制改正大綱の閣議決定を受けた対応で、発行残高は325億円。入出庫の条件やトークン化MMFとの連携計画をまとめた。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798180705
-            },
-            {
-              "title": "証拠金利子の非課税特例、暗号資産デリバティブも対象へ 金融庁説明",
-              "link": "https://coinpost.jp/?p=753790",
-              "summary": "金融庁は2027年度税制改正の資料で、海外金融機関が受け取る証拠金利子の非課税特例に暗号資産デリバティブ取引を加えると説明した。これまで除外してきた理由と、登録済み銘柄に限る対象範囲、適用開始の時期を整理する。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798179544
             }
           ]
         },
@@ -3700,8 +3700,24 @@
           "name": "Cointelegraph Japan",
           "url": "https://jp.cointelegraph.com/rss",
           "status": "ok",
-          "updated": 1798325440,
+          "updated": 1798339159,
           "articles": [
+            {
+              "title": "XRPとビットコイン、円建て売買代金が逆転 ビットバンクで今年はビットコインが約1100億円上回る",
+              "link": "https://cointelegraph.jp/markets/xrp-bitcoin-jpy-turnover-reversal-bitbank-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "国内取引所ビットバンクで、年初から12月25日までのXRPの円建て売買代金は推計約5006億円。前年同期から約66％減り、昨年は大差をつけていたビットコインに約1089億円の差をつけられた。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798333920
+            },
+            {
+              "title": "ビットコインが一瞬で5万1340ドルに クラーケンで5万1000ドル以上の約定352件が約0.1秒に集中",
+              "link": "https://cointelegraph.jp/markets/bitcoin-kraken-51340-price-spike-352-trades-103-milliseconds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "26日朝、ビットコインのドル建て価格が暗号資産取引所クラーケンで一時5万1340ドル（約831万円）まで跳ねた。同じ5分間、コインベースとビットスタンプの高値はともに5万240ドル（約813万円）前後だった。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798328220
+            },
             {
               "title": "リドの委託先が不正アクセス被害 イーサリアムの検証業務を移管へ、stETH保有者の対応は不要",
               "link": "https://cointelegraph.jp/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3925,22 +3941,6 @@
               "image": "",
               "source": "Cointelegraph Japan",
               "published": 1798109640
-            },
-            {
-              "title": "エヌビディア株トークンは年初来27％安、アップルは26％高 10月に逆転、騰落率の差は53ポイントに",
-              "link": "https://cointelegraph.jp/markets/nvidia-apple-stock-tokens-53-point-gap-kraken-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "10月上旬にはエヌビディアがアップルをリードしていた。クラーケンで両社の株式トークンの値動きを追うと、その後の約2カ月半で年初来の騰落率に大差がついた。差を広げたのはどちらの動きだったのか。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798107120
-            },
-            {
-              "title": "暗号資産の現物取引高が65％減、ジェミナイが予測市場に活路 スポーツ特化の外部取引所から初の清算業務を受託",
-              "link": "https://cointelegraph.jp/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "暗号資産取引所ジェミナイが自社の予測市場向けに整えた清算基盤を他社にも開放する。2027年1月からスポーツに特化したジュースXの取引を清算・決済する。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798104660
             }
           ]
         }
@@ -3955,7 +3955,7 @@
           "name": "NHK 国際",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
           "status": "ok",
-          "updated": 1798325440,
+          "updated": 1798339159,
           "articles": [
             {
               "title": "ゼレンスキー大統領 “ロシアが大規模攻撃を準備”",
@@ -3963,7 +3963,7 @@
               "summary": "ウクライナでは、ロシアとの一時的な停戦の期間が終了したあと、首都キーウなどが攻撃を受けました。ゼレンスキー大統領は、ロシアが年末に向けて大規模攻撃を準備しているという認識を示し、事態の悪化を防ぐため、…",
               "image": "",
               "source": "NHK 国際",
-              "published": 1798315778
+              "published": 1798315740
             },
             {
               "title": "クリスマス停戦終了 キーウに再び弾道ミサイル攻撃 1人死亡",
@@ -4475,15 +4475,47 @@
           "name": "BBC World",
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
           "status": "ok",
-          "updated": 1798325440,
+          "updated": 1798339159,
           "articles": [
+            {
+              "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+              "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+              "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798332013
+            },
             {
               "title": "Hezbollah's top military commander targeted in air strike, Israel says",
               "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
               "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
               "image": "",
               "source": "BBC World",
-              "published": 1798321090
+              "published": 1798331921
+            },
+            {
+              "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+              "link": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+              "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798326403
+            },
+            {
+              "title": "Korean food is having a global moment - but is struggling at home",
+              "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+              "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798326352
+            },
+            {
+              "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+              "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+              "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798326193
             },
             {
               "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
@@ -4492,14 +4524,6 @@
               "image": "",
               "source": "BBC World",
               "published": 1798311839
-            },
-            {
-              "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-              "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-              "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798309667
             },
             {
               "title": "Why are tensions high between the US and Cuba right now?",
