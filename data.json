@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": 1798339162,
+  "updated": 1798367131,
   "categories": [
     {
       "id": "ai",
@@ -11,8 +11,16 @@
           "name": "ITmedia AI＋",
           "url": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
           "status": "ok",
-          "updated": 1798339159,
+          "updated": 1798367128,
           "articles": [
+            {
+              "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+              "link": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+              "summary": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798340400
+            },
             {
               "title": "今から分かる「キオクシア」 旧東芝メモリの半導体大手、なぜ話題？ “爆益”の理由は？ 【取材記事まとめ】",
               "link": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
@@ -164,14 +172,6 @@
               "image": "",
               "source": "ITmedia AI＋",
               "published": 1798082502
-            },
-            {
-              "title": "「AIに質問するだけのエンジニアに価値はない」 KDDI傘下、新卒向けAI研修資料を公開",
-              "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369/",
-              "summary": "KDDIグループのKDDIアイレットが、2026年4月に実施した新卒社員向けAI研修の資料を公式ブログで公開している。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798082221
             }
           ]
         },
@@ -1482,8 +1482,24 @@
           "name": "BBC Business",
           "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
           "status": "ok",
-          "updated": 1798311295,
+          "updated": 1798367128,
           "articles": [
+            {
+              "title": "The woman who went from bankruptcy to helping others with money woes",
+              "link": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
+              "summary": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
+              "image": "",
+              "source": "BBC Business",
+              "published": 1798356139
+            },
+            {
+              "title": "The parkour coach helping children find their courage",
+              "link": "https://www.bbc.co.uk/news/articles/cqgllkrpj407o?at_medium=RSS&at_campaign=rss",
+              "summary": "A Hereford holiday scheme gives children the chance to try parkour and breakdancing.",
+              "image": "",
+              "source": "BBC Business",
+              "published": 1798356053
+            },
             {
               "title": "Boxing Day sales footfall down 11% year on year",
               "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
@@ -1557,14 +1573,6 @@
               "published": 1798130454
             },
             {
-              "title": "Council seeks to reassure people over bank details request",
-              "link": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
-              "summary": "Colchester City Council has been contacting about 15,000 households about banking details.",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1798127069
-            },
-            {
               "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
               "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
               "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
@@ -1587,14 +1595,6 @@
               "image": "",
               "source": "BBC Business",
               "published": 1798119268
-            },
-            {
-              "title": "Chris Mason: How a chart about disposable income helps explain politics now",
-              "link": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
-              "summary": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1798106464
             },
             {
               "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
@@ -1897,7 +1897,7 @@
           "name": "レスポンス",
           "url": "https://response.jp/rss/index.rdf",
           "status": "ok",
-          "updated": 1798291054,
+          "updated": 1798367128,
           "articles": [
             {
               "title": "トヨタ米ウェストバージニア、第6世代ハイブリッドトランスアクスル生産開始…レクサス『NX』などに搭載",
@@ -1922,14 +1922,6 @@
               "image": "",
               "source": "レスポンス",
               "published": 1798179302
-            },
-            {
-              "title": "パナソニックHD、SCM事業の株式上場方針を取り下げ…Blue Yonderはデジタル・AIで貢献へ",
-              "link": "https://response.jp/article/2026/12/25/420713.html",
-              "summary": "",
-              "image": "",
-              "source": "レスポンス",
-              "published": 1798177503
             }
           ]
         },
@@ -3469,8 +3461,16 @@
           "name": "designboom",
           "url": "https://www.designboom.com/feed/",
           "status": "ok",
-          "updated": 1798339160,
+          "updated": 1798367129,
           "articles": [
+            {
+              "title": "layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil",
+              "link": "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos/",
+              "summary": "a contemporary reinterpretation of the japanese izakaya, where overlapping ceramic roof tiles, layered fabrics and expressive timber joinery draw inspiration from traditional samurai attire and japanese craftsmanship.\nThe post layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil appeared first on designboom.",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/faust-arquitetos-yokozuna-izakaya-traditional-japanese-izakaya-brazil-designboom-700-500x400-22b08q85r209.jpg",
+              "source": "designboom",
+              "published": 1798355702
+            },
             {
               "title": "vertical aluminum turntable by ruka studio transforms spinning records into kinetic art",
               "link": "https://www.designboom.com/technology/vertical-aluminum-turntable-ruka-studio-records-td-1/",
@@ -3542,14 +3542,6 @@
               "image": "https://www.designboom.com/wp-content/uploads/2026/12/cyril-lancelin-town-and-concrete-hexflake-inflatable-installation-australia-designboom-700-500x400-22b08q85r087.jpg",
               "source": "designboom",
               "published": 1798096507
-            },
-            {
-              "title": "TOP 10 personal gadgets of 2026: from retro tech to playful inventions",
-              "link": "https://www.designboom.com/technology/top-10-personal-gadgets-of-2026/",
-              "summary": "from apple’s first foldable iphone to wearable tamagotchis and compostable cameras, these ten devices rethink how we interact with everyday technology.\nThe post TOP 10 personal gadgets of 2026: from retro tech to playful inventions appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-personal-gadgets-of-20261-500x400-22b08q85r441.jpg",
-              "source": "designboom",
-              "published": 1798072469
             }
           ]
         }
@@ -3700,8 +3692,56 @@
           "name": "Cointelegraph Japan",
           "url": "https://jp.cointelegraph.com/rss",
           "status": "ok",
-          "updated": 1798339159,
+          "updated": 1798367129,
           "articles": [
+            {
+              "title": "「Grok、スーパーまで」でテスラが発進 マスク氏が紹介した運転支援、別の場面では「ナビ設定だけ」",
+              "link": "https://cointelegraph.jp/news/tesla-grok-voice-fsd-15-2-musk-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "テスラの運転支援「FSD」を声で起動した利用者が、別の行き先を告げると車は動かなかったと明かした。マスク氏の投稿は436万回以上表示された。27日朝の調査で対応版を導入していたのは約67万台のうち0.1％未満だった。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798366560
+            },
+            {
+              "title": "ビットコインの取引が1日70万件超に 平均手数料は約45円から約21円に半減、なぜ安くなった？",
+              "link": "https://cointelegraph.jp/news/bitcoin-702000-transactions-average-fee-21-yen-december-26?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "26日にビットコインのブロックチェーンに記録された取引は、前日より約14万7000件増えた。一方、手数料の総額は約1000万円減少。取引1件が占める容量と、容量当たりの手数料がともに下がっていた。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798360320
+            },
+            {
+              "title": "Claude Pro、日本のiPhone版は年払いでも月83円の差 38カ国中5カ国では月払いより割高に",
+              "link": "https://cointelegraph.jp/news/claude-pro-annual-vs-monthly-iphone-prices-38-countries-japan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "Claude Proの月額と年額を38カ国のApp Storeで比べた。日本で年払いにすると1年で1000円安くなる。英国では約2カ月分が浮く一方、メキシコでは年払いが4.4％高かった。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798353480
+            },
+            {
+              "title": "エヌビディア株トークン、売買代金は半導体5銘柄の73％ 12月の騰落率は最下位、首位はAMD",
+              "link": "https://cointelegraph.jp/markets/nvidia-amd-micron-chip-stock-token-volume-december-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "クラーケンで取引される半導体大手5社の株トークンを比べると、12月25日までの売買代金はエヌビディアが2位のAMDの約5倍に達した。ところが価格はエヌビディアが8％下落し、AMDは11％上昇した。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798348140
+            },
+            {
+              "title": "MetaのAI「Muse」、iPhone無料アプリでChatGPT超え G7全カ国でトップ5、日本は2位",
+              "link": "https://cointelegraph.jp/news/meta-muse-chatgpt-iphone-ipad-app-store-g7-japan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "MetaのAI「Muse」がドイツ、フランス、イタリアでiPhoneの無料アプリランキング首位に立った。iPadでもトップ10に入ったのは、主要7カ国のうち日本だけだった。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798343520
+            },
+            {
+              "title": "EUの暗号資産台帳、白書リンクの約1割に不備 認可を受けた業者が一覧から消えた例も",
+              "link": "https://cointelegraph.jp/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "取引先が認可を受けているか、欧州の監督当局が確認を呼びかける公式の台帳。ところが、認可が有効なまま業者名が消えたり、掲載までに約4カ月かかったりした例がある。各国から集まる情報を誰が点検するのか。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798339260
+            },
             {
               "title": "XRPとビットコイン、円建て売買代金が逆転 ビットバンクで今年はビットコインが約1100億円上回る",
               "link": "https://cointelegraph.jp/markets/xrp-bitcoin-jpy-turnover-reversal-bitbank-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3893,54 +3933,6 @@
               "image": "",
               "source": "Cointelegraph Japan",
               "published": 1798162320
-            },
-            {
-              "title": "盗まれた暗号資産、通報から6時間以内に約384万ドルを回収 シンガポール警察とテザーが連携",
-              "link": "https://cointelegraph.jp/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "複数のウォレットを転々とした暗号資産は、米ドル連動型のUSDTに交換され、最後は一つのウォレットに集まった。シンガポール警察が被害額の約96％を回収した。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798159740
-            },
-            {
-              "title": "ビットコインを銀行アプリで500ルーブルから ロシア最大手のズベルバンク、ウォレットの申し込みは4万件超",
-              "link": "https://cointelegraph.jp/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "ロシアのズベルバンクが銀行アプリに暗号資産の売買機能を組み込んだ。ビットコインとイーサをルーブルで取引でき、利用には投資家向けのテストに合格する必要がある。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798155420
-            },
-            {
-              "title": "Butter Networkで約320万ドル流出か 過去に利用した人にもトークンの承認取り消しを要請",
-              "link": "https://cointelegraph.jp/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "複数のブロックチェーンで暗号資産が不正に引き出された。バイナンスウォレットは新たな承認を遮断したが、利用者が以前に与えた権限は残るという。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798152180
-            },
-            {
-              "title": "ビットコイン、25日未明に5万ドル目前 95億ドル分のオプション満期、クリスマスの薄商いに警戒",
-              "link": "https://cointelegraph.jp/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "ビットコインは4万9756ドル（約806万円）まで上昇した。米国とイランの緊張が和らぎ、米中の貿易休戦も延長されたが、米国の現物ETFは初の年間純流出に向かっている。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798149720
-            },
-            {
-              "title": "「ビットコインで今年いくら損した？」家族の質問にどう答えるか 暗号資産のプロ4人に聞いたクリスマスの切り返し",
-              "link": "https://cointelegraph.jp/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "「なぜ高値で売らなかった」「結局、ギャンブルと何が違う」。ビットコインが下げ続けた今年、クリスマスの食卓で浴びせられそうな質問を、暗号資産を仕事にする4人にぶつけた。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798114920
-            },
-            {
-              "title": "ステーブルコイン準備金の争奪戦、ヴァンエックは最低1000ドルから 米新法の施行を前に短期米国債などで運用するファンド",
-              "link": "https://cointelegraph.jp/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "米資産運用会社ヴァンエックがステーブルコイン発行会社向けに、トークン化した米政府系MMFを発表した。組み入れる米国債は満期まで93日以内に絞り、政府機関債は除く。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798109640
             }
           ]
         }
@@ -3955,8 +3947,16 @@
           "name": "NHK 国際",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
           "status": "ok",
-          "updated": 1798339159,
+          "updated": 1798367129,
           "articles": [
+            {
+              "title": "イスラエル軍 ヒズボラの軍事部門トップを殺害と発表",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261227de98617",
+              "summary": "イスラエル軍は隣国レバノンでイスラム教シーア派組織ヒズボラを攻撃し、軍事部門トップを殺害したと発表しました。現地メディアは軍が報復攻撃の可能性があるとして、備えを進めていると伝え情勢の不安定化が懸念さ…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798366413
+            },
             {
               "title": "ゼレンスキー大統領 “ロシアが大規模攻撃を準備”",
               "link": "https://news.web.nhk/newsweb/na/nd-20261227de98359",
@@ -4452,22 +4452,6 @@
               "image": "",
               "source": "NHK 国際",
               "published": 1797932040
-            },
-            {
-              "title": "アメリカ議会 中国などへの半導体輸出 規制強化の法案可決",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261222de95507",
-              "summary": "アメリカ連邦議会は、中国などへの先端半導体や半導体製造装置の輸出規制を強化する法案を可決しました。\n法案には、同盟国に対し半導体製造装置の輸出規制の強化を求める内容も含まれていて、日本のメーカーにも影…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1797929940
-            },
-            {
-              "title": "ネタニヤフ前首相“新政権がイラン攻撃を中止”新首相側は反論",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261222de95651",
-              "summary": "イスラエルのネタニヤフ前首相はイランへの大規模な攻撃を準備するよう命じたものの新たに政権を発足させたアイゼンコット首相らによって中止されたと主張しました。22日にはアイゼンコット首相とアメリカのトラン…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1797921000
             }
           ]
         },
@@ -4475,23 +4459,39 @@
           "name": "BBC World",
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
           "status": "ok",
-          "updated": 1798339159,
+          "updated": 1798367129,
           "articles": [
             {
-              "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+              "title": "Beirut flights to resume after street protests stopped air travel",
+              "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+              "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798363083
+            },
+            {
+              "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
               "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
               "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
               "image": "",
               "source": "BBC World",
-              "published": 1798332013
+              "published": 1798362838
             },
             {
-              "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+              "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+              "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+              "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798360391
+            },
+            {
+              "title": "Hezbollah's top military commander killed in Israeli air strike",
               "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
               "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
               "image": "",
               "source": "BBC World",
-              "published": 1798331921
+              "published": 1798354097
             },
             {
               "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
@@ -4508,14 +4508,6 @@
               "image": "",
               "source": "BBC World",
               "published": 1798326352
-            },
-            {
-              "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
-              "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-              "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798326193
             },
             {
               "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
@@ -4634,8 +4626,56 @@
           "name": "AUTOMATON",
           "url": "https://automaton-media.com/feed/",
           "status": "ok",
-          "updated": 1798325440,
+          "updated": 1798367129,
           "articles": [
+            {
+              "title": "『白銀の城』の真面目系アシスタント「アシュリー」の“隠しボイス”が複数確認され話題に。ゆかりのスポット訪問で明かされる想い",
+              "link": "https://automaton-media.com/articles/newsjp/20261227-487373/",
+              "summary": "『白銀の城』の登場人物「アシュリー」について、特定条件で聞くことのできる“隠しボイス”が次々と報告され、注目を集めている。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798357639
+            },
+            {
+              "title": "『アイドルマスター ミリオンライブ！ シアターデイズ（ミリシタ）』いきなり緊急メンテ実施。現在も継続中、終了時刻は未定",
+              "link": "https://automaton-media.com/articles/newsjp/20261227-487367/",
+              "summary": "バンダイナムコエンターテインメントは12月26日、『アイドルマスター ミリオンライブ！ シアターデイズ』にて緊急メンテナンスを開始。本稿公開時点でも継続中だ。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798354083
+            },
+            {
+              "title": "『勝利の女神：NIKKE』公式PCランチャーが「管理外のドメイン」につながる現象発生、運営はさっそく調査対応へ。現時点では、セキュリティ上の脅威は確認されず",
+              "link": "https://automaton-media.com/articles/newsjp/20261227-487361/",
+              "summary": "『勝利の女神：NIKKE』の公式PCランチャーにおいて、一部機能で使用しているドメインのひとつが、運営の管理下にないと明らかになった。なお現時点では、セキュリティ上の脅威は確認されていないという。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798352616
+            },
+            {
+              "title": "雪の降る夜、少年たちは学校に火を放つ。記憶のかけらが繋がって、ふたりの“危うい関係”が描かれる短編ノベルゲーム『A Personal Winter』をもう遊んだか",
+              "link": "https://automaton-media.com/articles/special-column/20261227-487352/",
+              "summary": "『A Personal Winter』は物語が時系列に沿って展開されていくわけではない。描かれた断片的なエピソードの中では、少年たちの抱える危うさや、親密さなどが描かれている。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798351558
+            },
+            {
+              "title": "『ペルソナ３ リロード』が70％オフで約2300円。『サイレントヒル2』リメイク版は72％オフの約2400円といずれも最安値級。今週の高割引率PCゲーム",
+              "link": "https://automaton-media.com/articles/newsjp/20261227-487343/",
+              "summary": "本稿ではSteamにてここ1週間でセールが開始されたタイトルを紹介しているが、今週は「Steamウィンターセール」の開幕翌週。そのため観測範囲を先週にまで広げている。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798346554
+            },
+            {
+              "title": "東方二次創作“肉弾幕ごっこ”対戦アクション『東方肉弾幕』無料版が公開。小高和剛氏率いるトゥーキョーゲームスが、“クトゥルフ系の新作ゲーム”を手がける模様。今週の見逃せないゲーム記事7選",
+              "link": "https://automaton-media.com/articles/newsjp/20261227-487331/",
+              "summary": "今週のAUTOMATONにて反響の大きかったゲーム紹介系記事を中心に、7本の記事をピックアップ。今週は『東方肉弾幕』のほか、『Untangle The Internet』などが話題となった。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798339311
+            },
             {
               "title": "スタイリッシュ荒ぶりリズムゲーム『UNBEATABLE』24時間限定で無料配布中、Epic Gamesストアにて。定価3200円の高評価ゲーム",
               "link": "https://automaton-media.com/articles/newsjp/20261227-487324/",
@@ -4647,7 +4687,7 @@
             {
               "title": "『Escape from Tarkov』シーズン2まもなく開幕、舞台は青ヘル「国連軍」が支配する“if世界”。新マップに新ボス、「歩きながら弾込め」など新要素も",
               "link": "https://automaton-media.com/articles/newsjp/20261226-487309/",
-              "summary": "Battlestate Gamesは12月26日、『Escape from Tarkov』のシーズン2「UNTAR Control」を開始した。",
+              "summary": "Battlestate Gamesは12月26日、『Escape from Tarkov』のシーズン2「UNTAR Control」に向けたサーバーメンテナンスを開始した。",
               "image": "",
               "source": "AUTOMATON",
               "published": 1798282422
@@ -5051,54 +5091,6 @@
               "image": "",
               "source": "AUTOMATON",
               "published": 1798006345
-            },
-            {
-              "title": "来月サービス終了のMMORPG『New World』、非公式存続プロジェクトが「権利元の要請」受け中止に。それでも今度は“完全新作”として再始動",
-              "link": "https://automaton-media.com/articles/newsjp/20261223-486633/",
-              "summary": "Amazon Gamesが運営するMMORPG『New World: Aeternum』のサービス終了発表を受け、非公式の存続プロジェクトが登場していた。しかし、権利元からの要請を受けてプロジェクトが終了することになった。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798004070
-            },
-            {
-              "title": "『タスクバー＆ドラゴンズ』先行プレイ感想。PCの画面端で『パズドラ』のモンスターたちが奮闘、放っておけるのについ構いたくなる",
-              "link": "https://automaton-media.com/articles/reportjp/taskbar-dragons-20261223-486614/",
-              "summary": "設定次第ではPCのタスクバーに収まるほどの小さな画面で、おなじみのモンスターたちが勝手にダンジョンを攻略してくれる。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798002527
-            },
-            {
-              "title": "『マイクラ』生みの親Notch氏の無料クラフトゲーム『santasfactory』公開。「AI拒絶」から一転、“バイブコーディング”で新作を出す",
-              "link": "https://automaton-media.com/articles/newsjp/20261223-486607/",
-              "summary": "Notch氏は12月23日、『santasfactory』を発表、無料で公開した。本作はバイブコーディングで手がけられたというクラフトゲームだ。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798000826
-            },
-            {
-              "title": "『鳴潮』のキャラの動きはここで生まれる。KURO GAMES自社モーションキャプチャースタジオ潜入記事――熾霞の待機モーション再現から“フローヴァ版「良い旅を」”まで",
-              "link": "https://automaton-media.com/articles/reportjp/wuwa-20261223-486593/",
-              "summary": "KURO GAMESが自社で有するモーションキャプチャースタジオを見学する機会を得た。モーションキャプチャーを用いた撮影風景や、俳優とエンジニアへのインタビューの内容を本稿でお伝えしたい。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798000504
-            },
-            {
-              "title": "今年のSteamは「大ヒットインディーゲーム」が多めとの調査報告。『めっちゃカメレオン』『How to Fish』などわいわいマルチゲームを中心に、ミリオンヒット続々",
-              "link": "https://automaton-media.com/articles/newsjp/20261223-486575/",
-              "summary": "ゲーム市場調査会社GameDiscoverCoの推計では、Steamでの販売本数ランキングで昨年以上にインディーゲームが上位にランクインしている。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797997720
-            },
-            {
-              "title": "基本プレイ無料『タスクバー＆ドラゴンズ』、Steamで早期アクセス配信開始。『パズドラ』のガンホーが放つスピンオフ放置ゲーム",
-              "link": "https://automaton-media.com/articles/newsjp/20261223-486534/",
-              "summary": "ガンホー・オンライン・エンターテイメントは12月23日、放置ディフェンスゲーム『タスクバー＆ドラゴンズ』の早期アクセス配信を開始した。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1797994669
             }
           ]
         },
