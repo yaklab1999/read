@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": 1798392330,
+  "updated": 1798410198,
   "categories": [
     {
       "id": "ai",
@@ -834,8 +834,24 @@
           "name": "NHK 経済",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat5.xml",
           "status": "ok",
-          "updated": 1798291053,
+          "updated": 1798410195,
           "articles": [
+            {
+              "title": "経済安全保障上 重要な技術の国外提供に事前届け出制を検討",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261227de98664",
+              "summary": "経済安全保障上、重要な技術をめぐって、国際的な競争が激化する中、経済産業省は、民間企業などが、重要な技術を国外に提供する際には、国への事前の届け出を求める新たな制度の導入を検討していく方針です。\n来年…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798408415
+            },
+            {
+              "title": "再生プラスチック製造拠点の事業者に5年で1000億円支援 環境省",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261227de98660",
+              "summary": "再生プラスチックをめぐって、国内の自動車メーカーなどからの需要が高まっていることを受けて、環境省は、再生プラスチックの大規模な製造拠点を設置する事業者に対し、来年度から5年間で1000億円余りの支援を…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798402560
+            },
             {
               "title": "旅行会社に予約システム提供の会社 個人情報約235万件漏えいか",
               "link": "https://news.web.nhk/newsweb/na/nd-20261226de98257",
@@ -1459,22 +1475,6 @@
               "image": "",
               "source": "NHK 経済",
               "published": 1797976860
-            },
-            {
-              "title": "「その写真AIが生成？」制作過程など判定するサービス相次ぐ",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261223de96013",
-              "summary": "AIの普及に伴って写真家などがみずからの作品にAIを使用していないことの説明を求められるケースが出ていることから、作品がどのように制作されたかなどを判定するサービスが相次いでいます。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797972022
-            },
-            {
-              "title": "メガバンクが預金獲得へ中小企業向け金融サービスを強化",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261223de96014",
-              "summary": "金利のある世界が本格化し、金融機関の間では個人だけでなく法人からも預金を獲得しようという競争が激しくなっていて、メガバンク3行はAIやデジタルも活用し中小企業との取引を増やすためのサービスを強化してい…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797970500
             }
           ]
         },
@@ -1482,15 +1482,39 @@
           "name": "BBC Business",
           "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
           "status": "ok",
-          "updated": 1798392328,
+          "updated": 1798410195,
           "articles": [
+            {
+              "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+              "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+              "summary": "In a Truth Social post, Donald Trump said the bill - passed unanimously by Congress - will damage the US relationship with China and is \"not necessary\".",
+              "image": "",
+              "source": "BBC Business",
+              "published": 1798409523
+            },
             {
               "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
               "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
               "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
               "image": "",
               "source": "BBC Business",
-              "published": 1798380047
+              "published": 1798398986
+            },
+            {
+              "title": "Historic Paris BHV department store closes after 170 years",
+              "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+              "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+              "image": "",
+              "source": "BBC Business",
+              "published": 1798387779
+            },
+            {
+              "title": "Record rush to court before no-fault evictions ended",
+              "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+              "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+              "image": "",
+              "source": "BBC Business",
+              "published": 1798358618
             },
             {
               "title": "The woman who went from bankruptcy to helping others with money woes",
@@ -1725,36 +1749,12 @@
               "published": 1797897673
             },
             {
-              "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-              "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-              "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1797893217
-            },
-            {
-              "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-              "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-              "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1797885983
-            },
-            {
               "title": "We're optimistic about the new Spanish government",
               "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
               "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
               "image": "",
               "source": "BBC Business",
               "published": 1797812871
-            },
-            {
-              "title": "'Dunesday' helps smash US box office record with $465m weekend",
-              "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-              "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1797797113
             },
             {
               "title": "What's your total Christmas present spend?",
@@ -1897,8 +1897,16 @@
           "name": "レスポンス",
           "url": "https://response.jp/rss/index.rdf",
           "status": "ok",
-          "updated": 1798367128,
+          "updated": 1798410195,
           "articles": [
+            {
+              "title": "2/19申込締切【レスポンス×ロボスタ 特別セミナー】自動車産業はフィジカルAIをどうビジネスに活かすか？ ロボット市場の成長予測と事業化の条件",
+              "link": "https://response.jp/article/2026/12/28/420765.html",
+              "summary": "",
+              "image": "",
+              "source": "レスポンス",
+              "published": 1798405203
+            },
             {
               "title": "トヨタ米ウェストバージニア、第6世代ハイブリッドトランスアクスル生産開始…レクサス『NX』などに搭載",
               "link": "https://response.jp/article/2026/12/25/420726.html",
@@ -1914,14 +1922,6 @@
               "image": "",
               "source": "レスポンス",
               "published": 1798182003
-            },
-            {
-              "title": "アイシンなど4社提案、「量子水準点インフラ」がNEDO事業に採択…光格子時計で地殻変動を常時観測へ",
-              "link": "https://response.jp/article/2026/12/25/420715.html",
-              "summary": "",
-              "image": "",
-              "source": "レスポンス",
-              "published": 1798179302
             }
           ]
         },
@@ -2367,7 +2367,7 @@
           "name": "Car Watch",
           "url": "https://car.watch.impress.co.jp/data/rss/1.0/car/feed.rdf",
           "status": "ok",
-          "updated": 1798392328,
+          "updated": 1798410196,
           "articles": [
             {
               "title": "「西部警察 PART-I」を約40年ぶり地上波全話連続放送 テレビ神奈川で2027年1月17日スタート",
@@ -2568,14 +2568,6 @@
               "image": "",
               "source": "Car Watch",
               "published": 1798072960
-            },
-            {
-              "title": "【まるも亜希子の「寄り道日和」】第24回「子どもアイディアコンテスト」に参加してきました",
-              "link": "https://car.watch.impress.co.jp/docs/column/marumo/2166689.html",
-              "summary": "日本全国から集まった小学生に、たくさんのパワーと感動をもらうのが毎年楽しみなイベント。それが、「未来にあったらいいな」と思うアイディアと、それをカタチにすべく試行錯誤しながら作り上げた作品を発表する、ホンダ主催の「子どもアイディアコンテスト」です。2002年にスタートして今年で第24回を迎え、私は最終審査会の審査員として参加させていただきました。",
-              "image": "",
-              "source": "Car Watch",
-              "published": 1798038000
             }
           ]
         },
@@ -3453,8 +3445,16 @@
           "name": "designboom",
           "url": "https://www.designboom.com/feed/",
           "status": "ok",
-          "updated": 1798392329,
+          "updated": 1798410196,
           "articles": [
+            {
+              "title": "architecture that asks us to bow: designing for ritual and restraint",
+              "link": "https://www.designboom.com/architecture/bow-ritual-restraint-japanese-teahouses-mosques-altars-appetites/",
+              "summary": "through acts of bowing and kneeling, architects invite us to experience space with a heightened sense of reverence.\nThe post architecture that asks us to bow: designing for ritual and restraint appeared first on designboom.",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/architecture-teaches-bow-kneel-ceremony-altar-appetite-tea-house-designboom-700-1-500x400-22b08q85r458.jpg",
+              "source": "designboom",
+              "published": 1798407353
+            },
             {
               "title": "layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil",
               "link": "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos/",
@@ -3526,14 +3526,6 @@
               "image": "https://www.designboom.com/wp-content/uploads/2026/12/lee-jimin-memories-food-family-hospitality-delicate-sculptures-designboom-700-500x400-22b08q85r351.jpg",
               "source": "designboom",
               "published": 1798112150
-            },
-            {
-              "title": "cyril lancelin reimagines christmas tree as immersive inflatable hexflake in perth",
-              "link": "https://www.designboom.com/art/cyril-lancelin-christmas-tree-immersive-inflatable-hexflake-perth/",
-              "summary": "hexflake stacks inflated hexagonal modules into an eight-meter pyramidal tree lined with layered graphics, walkable passages, and programmed lighting.\nThe post cyril lancelin reimagines christmas tree as immersive inflatable hexflake in perth appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/cyril-lancelin-town-and-concrete-hexflake-inflatable-installation-australia-designboom-700-500x400-22b08q85r087.jpg",
-              "source": "designboom",
-              "published": 1798096507
             }
           ]
         }
@@ -3684,8 +3676,16 @@
           "name": "Cointelegraph Japan",
           "url": "https://jp.cointelegraph.com/rss",
           "status": "ok",
-          "updated": 1798392329,
+          "updated": 1798410196,
           "articles": [
+            {
+              "title": "米政府のビットコイン、10月から約1万8000枚減 戦略準備金は売却禁止、なぜウォレット残高は減るのか",
+              "link": "https://cointelegraph.jp/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "米政府にひも付くウォレットの残高は10月初めの約32万5000BTCから12月16日には約30万6760BTCに減った。押収したビットコインのうち、米政府が自由に保有を続けられるのはどれだけか。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798409160
+            },
             {
               "title": "ビットコインが年初来43％安の裏でジーキャッシュは58％高 9月の高値からは半値に",
               "link": "https://cointelegraph.jp/markets/zcash-58-percent-gain-bitcoin-43-percent-decline-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3917,14 +3917,6 @@
               "image": "",
               "source": "Cointelegraph Japan",
               "published": 1798170240
-            },
-            {
-              "title": "米財務省、ステーブルコインの州監督基準を決定 条件を満たす既存の発行会社に最長12カ月の猶予",
-              "link": "https://cointelegraph.jp/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "米国で決済用ステーブルコインを発行する企業が州の監督下にとどまるための基準が決まった。州の制度が審査を受ける間、一部の発行会社は業務を継続できる。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798167060
             }
           ]
         }
@@ -3939,8 +3931,16 @@
           "name": "NHK 国際",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
           "status": "ok",
-          "updated": 1798392328,
+          "updated": 1798410196,
           "articles": [
+            {
+              "title": "ゼレンスキー大統領“国産ミサイルだけでロシア工場攻撃成功”",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261228de98722",
+              "summary": "ウクライナのゼレンスキー大統領は、国産のミサイルだけを使ったロシア領内の工場への攻撃に成功したと発表し、国産兵器の実戦投入をアピールしました。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798404426
+            },
             {
               "title": "フィンランド上空飛行後に撃墜のミサイル ロシアのものと断定",
               "link": "https://news.web.nhk/newsweb/na/nd-20261227de98695",
@@ -4444,14 +4444,6 @@
               "image": "",
               "source": "NHK 国際",
               "published": 1797969780
-            },
-            {
-              "title": "【詳細】ロシア ウクライナに軍事侵攻（12月22日の動き）",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261111de74083",
-              "summary": "ロシアによるウクライナに対する軍事侵攻が続いています。\nウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる22日（日本時間）の動きを…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1797946080
             }
           ]
         },
@@ -4459,8 +4451,24 @@
           "name": "BBC World",
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
           "status": "ok",
-          "updated": 1798392329,
+          "updated": 1798410196,
           "articles": [
+            {
+              "title": "Serbia's student-led movement declares victory in presidential election",
+              "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+              "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798405728
+            },
+            {
+              "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+              "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+              "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798393870
+            },
             {
               "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
               "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
@@ -4468,14 +4476,6 @@
               "image": "",
               "source": "BBC World",
               "published": 1798389624
-            },
-            {
-              "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-              "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-              "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798388904
             },
             {
               "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
@@ -4580,14 +4580,6 @@
               "image": "",
               "source": "BBC World",
               "published": 1798298398
-            },
-            {
-              "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-              "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-              "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798290314
             }
           ]
         }
@@ -4602,8 +4594,32 @@
           "name": "AUTOMATON",
           "url": "https://automaton-media.com/feed/",
           "status": "ok",
-          "updated": 1798367129,
+          "updated": 1798410196,
           "articles": [
+            {
+              "title": "だまし絵パズル『モニュメントバレー3』24時間限定で無料配布中、Epic Gamesストアにて。定価1460円の高評価ゲーム",
+              "link": "https://automaton-media.com/articles/newsjp/20261228-487419/",
+              "summary": "Epic Gamesストアにて12月28日、『UNBEATABLE』の無料配布が開始された。配布期間は12月29日午前1時まで。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798387208
+            },
+            {
+              "title": "ゲームの「万人受けするかわからない、でも自分は好きすぎる要素」オブザイヤー。AUTOMATONライター陣が選ぶ、2026年屈指の“偏愛ポイント”",
+              "link": "https://automaton-media.com/articles/columnjp/20261227-487381/",
+              "summary": "本稿では、年末企画第2弾としてAUTOMATONライター陣が「個人的に好きすぎてどうしても伝えたい要素」をピックアップ。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798366721
+            },
+            {
+              "title": "『白銀の城』のストーリーがめちゃくちゃよかった。一夜限りの『VA-11 Hall-A』10周年記念ライブは暖かかった。今週のゲーミング",
+              "link": "https://automaton-media.com/articles/now-gaming/20261227-487383/",
+              "summary": "Now Gamingは毎週日曜日、各ライターがその週にプレイしたゲームについて、ゆるく書きちらすコーナーです。576回目です。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798363491
+            },
             {
               "title": "『白銀の城』の真面目系アシスタント「アシュリー」の“隠しボイス”が複数確認され話題に。ゆかりのスポット訪問で明かされる想い",
               "link": "https://automaton-media.com/articles/newsjp/20261227-487373/",
@@ -5043,30 +5059,6 @@
               "image": "",
               "source": "AUTOMATON",
               "published": 1798014947
-            },
-            {
-              "title": "『カオスゼロナイトメア』にて「料理」がテーマの新シーズン「不滅の仮説」開幕。料理カードを集めて“フルコース”目指す、戦略広がるグルメなカオス",
-              "link": "https://automaton-media.com/articles/newsjp/20261223-486656/",
-              "summary": "Smilegateは12月23日、『カオスゼロナイトメア』にて「銀河系災害」シーズン6「不滅の仮説」のアップデートをおこなった。新シーズンでは新規戦闘員「エーテア」や新シーズンカオス「撒かれた進化」などが追加されている。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798011097
-            },
-            {
-              "title": "『ホロウナイト シルクソング』第2弾無料拡張DLC「Steelslayer」発表、来年配信へ。ファン発案の“鋼の暗殺者”がホーネットを狩りにくる",
-              "link": "https://automaton-media.com/articles/newsjp/20261223-486648/",
-              "summary": "Team Cherryは12月23日、メトロイドヴァニア・アクションゲーム『Hollow Knight: Silksong』向けの拡張コンテンツ「Steelslayer」を発表した。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798007543
-            },
-            {
-              "title": "ぶっ壊れ麻雀ローグライク『黄泉に落ちても麻雀』、まさかのオンライン対戦実装へ。フレンド相手にイカサマ合戦、Mod対応で“オリジナル麻雀”も楽しめる",
-              "link": "https://automaton-media.com/articles/newsjp/20261223-486641/",
-              "summary": "Boxed Lighting Gamesは12月22日、『黄泉に落ちても麻雀』向けに第4弾大型無料アップデートを配信すると発表した。同アップデートではオンライン対戦などの追加を予定しており、来年の春節頃までに配信される見込みだ。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798006345
             }
           ]
         },
