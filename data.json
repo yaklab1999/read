@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": 1798367131,
+  "updated": 1798392330,
   "categories": [
     {
       "id": "ai",
@@ -1482,8 +1482,16 @@
           "name": "BBC Business",
           "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
           "status": "ok",
-          "updated": 1798367128,
+          "updated": 1798392328,
           "articles": [
+            {
+              "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+              "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+              "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+              "image": "",
+              "source": "BBC Business",
+              "published": 1798380047
+            },
             {
               "title": "The woman who went from bankruptcy to helping others with money woes",
               "link": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
@@ -1731,14 +1739,6 @@
               "image": "",
               "source": "BBC Business",
               "published": 1797885983
-            },
-            {
-              "title": "South East Water shareholders exploring possible sale",
-              "link": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-              "summary": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1797850214
             },
             {
               "title": "We're optimistic about the new Spanish government",
@@ -2367,7 +2367,7 @@
           "name": "Car Watch",
           "url": "https://car.watch.impress.co.jp/data/rss/1.0/car/feed.rdf",
           "status": "ok",
-          "updated": 1798264942,
+          "updated": 1798392328,
           "articles": [
             {
               "title": "「西部警察 PART-I」を約40年ぶり地上波全話連続放送 テレビ神奈川で2027年1月17日スタート",
@@ -2576,14 +2576,6 @@
               "image": "",
               "source": "Car Watch",
               "published": 1798038000
-            },
-            {
-              "title": "ブリヂストン、東京オートサロン2027でランボルギーニ「レヴエルト SV」を国内一般初公開",
-              "link": "https://car.watch.impress.co.jp/docs/news/2167394.html",
-              "summary": "ブリヂストンは12月23日、幕張メッセで開催される「東京オートサロン2027」（2027年1月15日～17日）の出展概要を発表した。西3ホールのブースでは、ランボルギーニの限定生産モデル「レヴエルト SV」を国内で初めて一般公開するほか、フォーミュラEの新世代マシン「GEN4」や、2027年のSUPER GT GT500クラスに供給する新開発タイヤを展示する。",
-              "image": "",
-              "source": "Car Watch",
-              "published": 1798012785
             }
           ]
         },
@@ -3461,7 +3453,7 @@
           "name": "designboom",
           "url": "https://www.designboom.com/feed/",
           "status": "ok",
-          "updated": 1798367129,
+          "updated": 1798392329,
           "articles": [
             {
               "title": "layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil",
@@ -3475,7 +3467,7 @@
               "title": "vertical aluminum turntable by ruka studio transforms spinning records into kinetic art",
               "link": "https://www.designboom.com/technology/vertical-aluminum-turntable-ruka-studio-records-td-1/",
               "summary": "developed by former apple engineers, this TD-1 turntable plays vinyl vertically from a slim, machined aluminum body.\nThe post vertical aluminum turntable by ruka studio transforms spinning records into kinetic art appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/td-1-turntable-ruka-studio-designboom-700-500x400-22b08q85r687.jpg",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/td-1-turntable-ruka-studio-designboom-05-1-500x400-22b08q85r968.jpg",
               "source": "designboom",
               "published": 1798320956
             },
@@ -3483,7 +3475,7 @@
               "title": "a closer look inside james turrell’s as seen below through the lens of david altrath",
               "link": "https://www.designboom.com/architecture/closer-look-james-turrell-as-seen-below-lens-david-altrath/",
               "summary": "descending beneath a grassy landscape in αarhus, the subterranean installation transforms a circular architectural chamber into an ever-changing field of light.\nThe post a closer look inside james turrell’s as seen below through the lens of david altrath appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/closer-look-james-turrell-as-seen-below-lens-david-altrath-designboom-700-500x400-22b08q85r212.jpg",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/closer-look-james-turrell-as-seen-below-lens-david-altrath-designboom-700-500x400-22b08q85r961.jpg",
               "source": "designboom",
               "published": 1798285846
             },
@@ -3523,7 +3515,7 @@
               "title": "TOP 10 public spaces of 2026",
               "link": "https://www.designboom.com/architecture/top-10-public-spaces-2026/",
               "summary": "a walkable opera house rooftop, a clamshell library, and frank gehry’s monumental guggenheim are among our favorite public spaces of 2026.\nThe post TOP 10 public spaces of 2026 appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-public-spaces-designboom-700-500x400-22b08q85r417.jpg",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-public-spaces-designboom-700-500x400-22b08q85r428.jpg",
               "source": "designboom",
               "published": 1798148127
             },
@@ -3692,8 +3684,16 @@
           "name": "Cointelegraph Japan",
           "url": "https://jp.cointelegraph.com/rss",
           "status": "ok",
-          "updated": 1798367129,
+          "updated": 1798392329,
           "articles": [
+            {
+              "title": "ビットコインが年初来43％安の裏でジーキャッシュは58％高 9月の高値からは半値に",
+              "link": "https://cointelegraph.jp/markets/zcash-58-percent-gain-bitcoin-43-percent-decline-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "ジーキャッシュは昨年末から約6割上昇しながら、9月のピークからは約5割下落している。12月にも直近1週間で2割上がったのに、月初からの下げを埋めきれていない。値動きの分かれ目はどこだったのか。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798371780
+            },
             {
               "title": "「Grok、スーパーまで」でテスラが発進 マスク氏が紹介した運転支援、別の場面では「ナビ設定だけ」",
               "link": "https://cointelegraph.jp/news/tesla-grok-voice-fsd-15-2-musk-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3925,14 +3925,6 @@
               "image": "",
               "source": "Cointelegraph Japan",
               "published": 1798167060
-            },
-            {
-              "title": "米コアPCE、11月は前年比3.4％上昇 1月の利上げ観測強まる、ビットコインは24日未明に4万7000ドル近辺",
-              "link": "https://cointelegraph.jp/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "米国の11月の個人消費支出物価指数は市場予想を上回った。翌1月に米連邦準備制度理事会が0.25ポイント利上げする確率は、先物市場で1カ月前の63.2％から85％に上がった。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798162320
             }
           ]
         }
@@ -3947,15 +3939,39 @@
           "name": "NHK 国際",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
           "status": "ok",
-          "updated": 1798367129,
+          "updated": 1798392328,
           "articles": [
+            {
+              "title": "フィンランド上空飛行後に撃墜のミサイル ロシアのものと断定",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261227de98695",
+              "summary": "今月、北欧のフィンランドの上空を飛行したあと、空軍に撃墜された巡航ミサイルについて、調査にあたっているフィンランドの当局は、ロシアのものだったと断定しました。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798391469
+            },
+            {
+              "title": "タチアナ・タラソワさん死去 フィギュアで浅田真央さんら指導",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261227de98696",
+              "summary": "フィギュアスケートで数々の実績を残した浅田真央さんや荒川静香さんを指導するなど名コーチとして知られるロシア人のタチアナ・タラソワさんが死去しました。79歳でした。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798388123
+            },
+            {
+              "title": "フーシ派がサウジアラビア首都を攻撃 迎撃で外国籍女性2人死亡",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261227de98665",
+              "summary": "サウジアラビアの首都が、隣国イエメンの反政府勢力フーシ派にミサイルで攻撃され、軍が迎撃した際、外国籍の女性2人が死亡しました。\nフーシ派は、サウジアラビアがイエメンの発電所などを攻撃したことへの報復だ…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798376975
+            },
             {
               "title": "イスラエル軍 ヒズボラの軍事部門トップを殺害と発表",
               "link": "https://news.web.nhk/newsweb/na/nd-20261227de98617",
               "summary": "イスラエル軍は隣国レバノンでイスラム教シーア派組織ヒズボラを攻撃し、軍事部門トップを殺害したと発表しました。現地メディアは軍が報復攻撃の可能性があるとして、備えを進めていると伝え情勢の不安定化が懸念さ…",
               "image": "",
               "source": "NHK 国際",
-              "published": 1798366413
+              "published": 1798366380
             },
             {
               "title": "ゼレンスキー大統領 “ロシアが大規模攻撃を準備”",
@@ -4436,22 +4452,6 @@
               "image": "",
               "source": "NHK 国際",
               "published": 1797946080
-            },
-            {
-              "title": "ウクライナが国産の弾道ミサイルを開発 “初めて攻撃に成功”",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261222de95983",
-              "summary": "ウクライナのゼレンスキー大統領は、国産の弾道ミサイルを使った攻撃に初めて成功したと発表し、国産の兵器開発の進展を強調しました。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1797945842
-            },
-            {
-              "title": "クリスマス停戦を前に戦闘激化 ザポリージャで住宅被害拡大",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261222de95914",
-              "summary": "ウクライナとロシアはクリスマスや新年にあわせた一時的な停戦で合意したものの、停戦を前に戦闘が激化しています。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1797932040
             }
           ]
         },
@@ -4459,8 +4459,40 @@
           "name": "BBC World",
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
           "status": "ok",
-          "updated": 1798367129,
+          "updated": 1798392329,
           "articles": [
+            {
+              "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+              "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+              "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798389624
+            },
+            {
+              "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+              "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+              "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798388904
+            },
+            {
+              "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+              "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+              "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798378478
+            },
+            {
+              "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+              "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+              "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798372872
+            },
             {
               "title": "Beirut flights to resume after street protests stopped air travel",
               "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
@@ -4486,12 +4518,12 @@
               "published": 1798360391
             },
             {
-              "title": "Hezbollah's top military commander killed in Israeli air strike",
-              "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-              "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+              "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
+              "link": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+              "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
               "image": "",
               "source": "BBC World",
-              "published": 1798354097
+              "published": 1798358337
             },
             {
               "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
@@ -4556,62 +4588,6 @@
               "image": "",
               "source": "BBC World",
               "published": 1798290314
-            },
-            {
-              "title": "Al Jazeera network banned from operating in Pakistan",
-              "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-              "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798268751
-            },
-            {
-              "title": "Japan's defence minister admits failures over soldier's death",
-              "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-              "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798261800
-            },
-            {
-              "title": "Rescuers search for survivors after deadly Ecuador landslides",
-              "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-              "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798257018
-            },
-            {
-              "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-              "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-              "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798214940
-            },
-            {
-              "title": "China warns of global economic chaos over US chip law",
-              "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-              "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798207280
-            },
-            {
-              "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-              "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-              "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798152949
-            },
-            {
-              "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-              "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-              "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798142036
             }
           ]
         }
