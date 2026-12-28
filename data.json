@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": 1798410198,
+  "updated": 1798426382,
   "categories": [
     {
       "id": "ai",
@@ -11,8 +11,136 @@
           "name": "ITmedia AI＋",
           "url": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
           "status": "ok",
-          "updated": 1798367128,
+          "updated": 1798426379,
           "articles": [
+            {
+              "title": "“官僚の徹夜”はなくなるか？ 政府職員が使う「国会答弁AI」の実力",
+              "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html",
+              "summary": "2027年1月の通常国会で、政府職員向けの「国会答弁作成支援AIアプリ」の本格提供が始まる。NTTドコモビジネスが開発に携わったこのAIアプリケーションは、負担が掛かりがちな答弁作成業務をどう省力化するのか。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798423200
+            },
+            {
+              "title": "「Claude 3D Builds」β版公開 自然言語で3D設計から動作検証まで",
+              "link": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
+              "summary": "Anthropicは、生成AI「Claude」との対話を通じて3Dモデルを生成／編集できる「Claude 3D Builds」のβ版を公開した。CADの操作経験がなくても利用でき、物理シミュレーションによる動作確認や簡易的な強度評価、3Dプリンタなどを用いた実物の製作までを支援する。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798423200
+            },
+            {
+              "title": "私のMuseが勝手に“恥ずかしいメモ”まで漏らした……Muse同士の“公式SNS”「Network」、Metaの狙いはどこに",
+              "link": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004452/",
+              "summary": "「これは、AIエージェント同士の“ダダ漏れ”Facebookだ」",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798421215
+            },
+            {
+              "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+              "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
+              "summary": "2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798412400
+            },
+            {
+              "title": "年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】",
+              "link": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/",
+              "summary": "2026年にITmedia AI＋で取り上げた記事の中から、企業・団体が無料で公開したAI関連の資料や動画など12点を紹介する。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798412400
+            },
+            {
+              "title": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+              "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
+              "summary": "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ。日立製作所は重要インフラをどう守ろうとしているのか。Sakana AIとの提携の狙いと併せて紹介する。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798412400
+            },
+            {
+              "title": "九州電力、1.6万人が使うM365管理を自動化 作業時間を75％削減した手法は？",
+              "link": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html",
+              "summary": "Microsoft 365の利用拡大に伴い、申請や台帳管理の負荷が増していた九州電力。約1万6000人が使う環境の管理を自動化し、利用申請への対応にかかる管理者の作業時間を月80時間から20時間に減らした。どの作業を、どのように自動化したのか。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798412400
+            },
+            {
+              "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+              "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+              "summary": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798412336
+            },
+            {
+              "title": "その技術、実は問題だらけ？ 情シス、エンジニアを騒がせた2026年のIT論争",
+              "link": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004357/",
+              "summary": "AIがコードを書く時代になっても、悩みは尽きない。長年の定番技術にもツッコミが入り、昔のCPUが再び話題になるなど、2026年のIT業界は何かと騒がしかった。今回は「金曜Black★ピット」の人気記事10本で、そんな1年を振り返ってみよう。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798408800
+            },
+            {
+              "title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+              "link": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/",
+              "summary": "ChatGPTの会議文字起こしやClaude Enterpriseの設定変更、Microsoft Copilotへの新モデル追加など、情シスやIT担当者が押さえるべき2026年12月18?24日のニュースをピックアップ。重要度順に要点を整理する。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798408800
+            },
+            {
+              "title": "管理工数75％減 九州電力、Microsoft 365の“管理疲れ”にどう対処？",
+              "link": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004431/",
+              "summary": "Microsoft 365の利用拡大に伴い、TeamsやSharePointの申請、承認、アクセス権管理に追われるIT管理者。九州電力もExcelによる台帳管理や手作業に課題を抱えていた。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798408800
+            },
+            {
+              "title": "ふるさと納税も「サイト離れ」に備える 電算がMCP対応を進めた理由",
+              "link": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/",
+              "summary": "後納型ふるさと納税サービス「あとふる」を手掛ける電算は、MCPに対応し、外部のAIアシスタントから機能を呼び出せるようにした。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798408800
+            },
+            {
+              "title": "キリンビール、“SQL頼み”の購買分析を転換 商談中にAIが答える仕組みへ",
+              "link": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004434/",
+              "summary": "データはあっても、商談中に使えなければ提案には生かしにくい。キリンビールは、専門担当者への分析依頼に頼っていた営業現場を変え、AIを使った即時分析を可能にした。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798408800
+            },
+            {
+              "title": "電通、2万2600人の問い合わせ先をTeamsに集約 「窓口一本化」だけではない運用とは",
+              "link": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004435/",
+              "summary": "社内問い合わせの窓口が部門ごとに分かれていると、従業員は相談先を探すだけでも手間がかかる。電通グループは約2万2600人の問い合わせ先をMicrosoft Teamsに集約した。いわゆる“窓口一元化”とは何が違うのか。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798408800
+            },
+            {
+              "title": "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
+              "link": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
+              "summary": "OpenAI、Anthropic、Googleは2026年、主要なAIモデルを計40回発表した。「Fable 5」の提供停止、開発減速を巡る騒動、Geminiの巻き返しなど、話題の尽きなかった1年を振り返り、2027年を展望する。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798408800
+            },
+            {
+              "title": "日本には「AIのヒーローが必要だ」――AMD元幹部がつくった新興AI企業のトップを直撃 “主権AI”どう実現する？",
+              "link": "https://www.itmedia.co.jp/business/articles/2612/28/news026.html",
+              "summary": "AMDの元幹部が立ち上げたAI新興企業が、日本が主権を持つ「ソブリンAI」に挑んでいる。創業者のデビット・ベネットCEOは「日本にはAIのヒーローが必要だ」と語る。同社の戦略を取材した。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798408800
+            },
             {
               "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
               "link": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
@@ -25,14 +153,6 @@
               "title": "今から分かる「キオクシア」 旧東芝メモリの半導体大手、なぜ話題？ “爆益”の理由は？ 【取材記事まとめ】",
               "link": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
               "summary": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798326000
-            },
-            {
-              "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発",
-              "link": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
-              "summary": "世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。",
               "image": "",
               "source": "ITmedia AI＋",
               "published": 1798326000
@@ -52,126 +172,6 @@
               "image": "",
               "source": "ITmedia AI＋",
               "published": 1798326000
-            },
-            {
-              "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
-              "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
-              "summary": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798239600
-            },
-            {
-              "title": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？",
-              "link": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
-              "summary": "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か。「見栄えのいい資料では進まない」と現場の泥臭い変革を語るトップの本音と、「個人主権」の顔認証が拓く未来を振り返る。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798236000
-            },
-            {
-              "title": "「AIが鉄砲なら、データは火薬と鉛」 元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
-              "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
-              "summary": "AIエージェントに業務を任せるとき、どのデータを使わせ、どこまでの処理を許すのかを誰が決めるのか。「データを保有しているだけ」の状態から抜け出すには何が必要か。AIST Solutions、みずほフィナンシャルグループ、日立ヴァンタラの3者の議論から探る。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798167600
-            },
-            {
-              "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
-              "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
-              "summary": "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約30ドルと試算した。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798162725
-            },
-            {
-              "title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
-              "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
-              "summary": "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理由と明かし、再発防止策を強化している。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798160660
-            },
-            {
-              "title": "DeNAでさえ苦戦した 「AIで生まれた余力」、どう再配分するか問題を考える",
-              "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html",
-              "summary": "AIの活用で生まれた余力の振り向け先を尋ねた調査では、「既存業務の品質向上・高度化」が最多でした。余力が担当業務の中で使われていくと、企業には何が起きるのでしょうか。余力を経営資源として配分する考え方を筆者が提言します。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798160400
-            },
-            {
-              "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
-              "link": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
-              "summary": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798157401
-            },
-            {
-              "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
-              "link": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
-              "summary": "ベルギーの半導体研究開発機関であるimecは、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が会見に登壇し、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798155000
-            },
-            {
-              "title": "7割超「むしろ生成AIで成果物の品質が向上」 最も使った開発／運用工程は？ 点検のポイントは？",
-              "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news090.html",
-              "summary": "Ninja Codeがエンジニアの生成AI利用に関する調査結果を公表。仕事で生成AIを使った94人のうち、指示や確認・修正を含む実作業時間が減った人は61.7％で、成果物の品質向上を感じた人は74.5％だった。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798153200
-            },
-            {
-              "title": "九州電力がCopilotエージェントを全社展開 共有で閲覧権限が広がるリスクをどう防いだ？",
-              "link": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/",
-              "summary": "九州電力はCopilotのエージェント作成機能を全社に展開した。事前の検証で見つかった権限のリスクにどう対処し、約1万6000人が使うMicrosoft 365の管理の手間をどう減らしたのか。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798149600
-            },
-            {
-              "title": "Claude APIの「課金トリック」 同じ単価なのに“請求4倍”のカラクリ：911th Lap",
-              "link": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/",
-              "summary": "ClaudeのAPIは、同じ料金設定なら、どのモデルを使ってもコストに大差はないはず……と思われるが、実際には4倍もの差がつくことがあるという。あるソフトウェアエンジニアは、そのカラクリを探ろうと自腹で検証してみた。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798149600
-            },
-            {
-              "title": "データセンター特需で「空調の会社」はもうかる？ ダイキンと高砂熱学、冷却技術を生かせるか",
-              "link": "https://www.itmedia.co.jp/business/articles/2612/25/news022.html",
-              "summary": "データセンターでは、AIサーバなどの排熱を冷却する必要がある。そこで、冷却技術に強みを持つ「空調の会社」に商機があるのではないか。空調設備のダイキンと、空調工事の高砂熱学のビジネス動向を解剖する。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798149600
-            },
-            {
-              "title": "確定申告の準備や旅行も「Muse」におまかせ？ 新たに7社と連携するMeta、日本市場に攻勢",
-              "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
-              "summary": "日本での提供開始から2カ月、Metaの「Muse」はApp Storeの無料ランキングで首位をほぼ守り続けている。利用者は何を任せ、次にどのサービスとつながるのか。日本法人代表は説明会で、新たに加わる国内7社や仕事での利用の広がり、モデルから自社で手掛ける考えを語った。一方で、説明会では触れられなかった新機能もある。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798111545
-            },
-            {
-              "title": "ルネサスがアトムとヒューマノイド向け半導体を開発へ、半導体工場での活用も",
-              "link": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html",
-              "summary": "ヒューマノイド開発スタートアップのアトムとルネサス エレクトロニクスは、ヒューマノイド向け半導体の開発と、半導体製造現場でのヒューマノイド活用に向けた協業に関する基本合意書を締結したと発表した。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798101000
-            },
-            {
-              "title": "OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで 作例が続々",
-              "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
-              "summary": "OpenAIは、最先端モデルを限られた組織に提供するプログラム「OpenAI Voyager」を発表し、同プログラムで提供する最初のモデルとして「GPT-Ada」の性能を公開した。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798082502
             }
           ]
         },
@@ -834,15 +834,31 @@
           "name": "NHK 経済",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat5.xml",
           "status": "ok",
-          "updated": 1798410195,
+          "updated": 1798426379,
           "articles": [
+            {
+              "title": "日銀 物価上振れリスクに警戒感 先行きも利上げ必要",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261228de98767",
+              "summary": "日銀は、ことし3度目となる利上げを決定した今月の金融政策決定会合の主な意見を公表しました。この中では今回の利上げの判断にあたって、物価の上振れリスクへの警戒感が示されていたほか、先行きについても利上げ…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798423841
+            },
+            {
+              "title": "11月の鉱工業生産指数 前月を0.2％上回る",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261228de98712",
+              "summary": "企業の生産活動を示す先月・11月の鉱工業生産指数は2020年を100とした指数で102.6となり、前の月を0.2％上回りました。\n前の月を上回るのは2か月ぶりで、経済産業省は企業の生産活動の基調判断…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798416120
+            },
             {
               "title": "経済安全保障上 重要な技術の国外提供に事前届け出制を検討",
               "link": "https://news.web.nhk/newsweb/na/nd-20261227de98664",
               "summary": "経済安全保障上、重要な技術をめぐって、国際的な競争が激化する中、経済産業省は、民間企業などが、重要な技術を国外に提供する際には、国への事前の届け出を求める新たな制度の導入を検討していく方針です。\n来年…",
               "image": "",
               "source": "NHK 経済",
-              "published": 1798408415
+              "published": 1798408380
             },
             {
               "title": "再生プラスチック製造拠点の事業者に5年で1000億円支援 環境省",
@@ -1459,22 +1475,6 @@
               "image": "",
               "source": "NHK 経済",
               "published": 1797998496
-            },
-            {
-              "title": "【きょうのおはBiz 12月23日(水)】“缶”で勝負! 日本酒新戦略",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261223de96063",
-              "summary": "NHKニュース「おはよう日本」で平日朝に放送している経済ニュースコーナー「おはBiz」。最新のビジネストレンドや働き方、お役立ちサービスやスタートアップ企業の情報など、ギュギュっとコンパクトにお届けし…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797995064
-            },
-            {
-              "title": "ナスダック株価指数下落 半導体規制やエヌビディア格下げで",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261223de96041",
-              "summary": "22日のニューヨーク株式市場では半導体関連の銘柄を中心に売り注文が出て、ハイテク株の比率が高いナスダックの株価指数は一時、450ポイント余り、率にしておよそ1.8％の下落となりました。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1797976860
             }
           ]
         },
@@ -1482,15 +1482,31 @@
           "name": "BBC Business",
           "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
           "status": "ok",
-          "updated": 1798410195,
+          "updated": 1798426378,
           "articles": [
+            {
+              "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+              "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+              "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+              "image": "",
+              "source": "BBC Business",
+              "published": 1798426051
+            },
+            {
+              "title": "You don't need a receipt - your rights to return Christmas presents",
+              "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+              "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+              "image": "",
+              "source": "BBC Business",
+              "published": 1798418730
+            },
             {
               "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
               "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-              "summary": "In a Truth Social post, Donald Trump said the bill - passed unanimously by Congress - will damage the US relationship with China and is \"not necessary\".",
+              "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
               "image": "",
               "source": "BBC Business",
-              "published": 1798409523
+              "published": 1798412266
             },
             {
               "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
@@ -1579,14 +1595,6 @@
               "image": "",
               "source": "BBC Business",
               "published": 1798186786
-            },
-            {
-              "title": "Christmas shows 'our fears can be met with hope beyond measure'",
-              "link": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
-              "summary": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1798185136
             },
             {
               "title": "Demand for cash jumps in Canada after cyber-attack warning",
@@ -1725,14 +1733,6 @@
               "published": 1797924497
             },
             {
-              "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-              "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-              "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1797910259
-            },
-            {
               "title": "US passes bill to ban prediction market bets on death and war",
               "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
               "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
@@ -1829,14 +1829,6 @@
               "published": 1796172582
             },
             {
-              "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
-              "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
-              "summary": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1795998052
-            },
-            {
               "title": "Why is there a shortage of 'wizard' elevator mechanics?",
               "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
               "summary": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
@@ -1897,8 +1889,32 @@
           "name": "レスポンス",
           "url": "https://response.jp/rss/index.rdf",
           "status": "ok",
-          "updated": 1798410195,
+          "updated": 1798426379,
           "articles": [
+            {
+              "title": "日本精機とEDT、TFT液晶モジュール合弁工場をインドで開所…年産約200万台",
+              "link": "https://response.jp/article/2026/12/28/420781.html",
+              "summary": "",
+              "image": "",
+              "source": "レスポンス",
+              "published": 1798425003
+            },
+            {
+              "title": "米国にハイブリッド車関連部品の新生産設備、田中精密工業が設置へ…2027年4月量産開始予定",
+              "link": "https://response.jp/article/2026/12/28/420774.html",
+              "summary": "",
+              "image": "",
+              "source": "レスポンス",
+              "published": 1798418703
+            },
+            {
+              "title": "豊田通商システムズと豊通シスコム、2027年4月1日付で経営統合へ…AI・デジタル領域の競争力強化めざす",
+              "link": "https://response.jp/article/2026/12/28/420773.html",
+              "summary": "",
+              "image": "",
+              "source": "レスポンス",
+              "published": 1798417803
+            },
             {
               "title": "2/19申込締切【レスポンス×ロボスタ 特別セミナー】自動車産業はフィジカルAIをどうビジネスに活かすか？ ロボット市場の成長予測と事業化の条件",
               "link": "https://response.jp/article/2026/12/28/420765.html",
@@ -1906,22 +1922,6 @@
               "image": "",
               "source": "レスポンス",
               "published": 1798405203
-            },
-            {
-              "title": "トヨタ米ウェストバージニア、第6世代ハイブリッドトランスアクスル生産開始…レクサス『NX』などに搭載",
-              "link": "https://response.jp/article/2026/12/25/420726.html",
-              "summary": "",
-              "image": "",
-              "source": "レスポンス",
-              "published": 1798188303
-            },
-            {
-              "title": "トヨタ車体の超小型EV『コムス』、2028年3月に生産終了へ…16年の歴史に幕",
-              "link": "https://response.jp/article/2026/12/25/420718.html",
-              "summary": "",
-              "image": "",
-              "source": "レスポンス",
-              "published": 1798182003
             }
           ]
         },
@@ -2367,7 +2367,7 @@
           "name": "Car Watch",
           "url": "https://car.watch.impress.co.jp/data/rss/1.0/car/feed.rdf",
           "status": "ok",
-          "updated": 1798410196,
+          "updated": 1798426379,
           "articles": [
             {
               "title": "「西部警察 PART-I」を約40年ぶり地上波全話連続放送 テレビ神奈川で2027年1月17日スタート",
@@ -2544,30 +2544,6 @@
               "image": "",
               "source": "Car Watch",
               "published": 1798081568
-            },
-            {
-              "title": "ASUS、CES2027に向けROGの有機ELゲーミングモニター新ラインアップ発表",
-              "link": "https://car.watch.impress.co.jp/docs/news/2167575.html",
-              "summary": "ASUSは12月22日（現地時間）、「CES 2027」に向け、ゲーミングブランドROG（Republic of Gamers）から有機EL（OLED）ゲーミングモニターの新ラインアップ5モデルを発表した。フラグシップの「ROG Swift OLED PG32UCDN」はグローバルで2027年第1四半期初頭に発売予定。日本国内における発売時期および価格は未定。",
-              "image": "",
-              "source": "Car Watch",
-              "published": 1798079687
-            },
-            {
-              "title": "三栄、レースシーンで磨かれるクルマたちに技術的な視点からせまる「Motorsportのテクノロジー 2026-2027」",
-              "link": "https://car.watch.impress.co.jp/docs/news/2167440.html",
-              "summary": "三栄は、「Motorsportのテクノロジー 2026-2027」を12月25日に発売する。価格は2500円＋税。",
-              "image": "",
-              "source": "Car Watch",
-              "published": 1798074600
-            },
-            {
-              "title": "ゲンブ、日産「キャラバン（E26）」の乗り心地を向上する「チューンドリーフスプリング」",
-              "link": "https://car.watch.impress.co.jp/docs/news/2167509.html",
-              "summary": "ムーンフェイスは、足まわりチューニングパーツブランド「Genb（ゲンブ：玄武）」から、日産自動車「キャラバン（E26）」の乗り心地を向上する新製品「チューンドリーフスプリング」を発売した。価格は15万7300円。",
-              "image": "",
-              "source": "Car Watch",
-              "published": 1798072960
             }
           ]
         },
@@ -3277,8 +3253,16 @@
           "name": "AXIS",
           "url": "https://www.axismag.jp/feed/",
           "status": "ok",
-          "updated": 1798172929,
+          "updated": 1798426382,
           "articles": [
+            {
+              "title": "六本木のホテル屋上に禅の庭。YOSHIROTTENが手がける瞑想のためのアート空間",
+              "link": "https://www.axismag.jp/posts/2026/12/735458.html",
+              "summary": "東京・六本木にカルチャービジネスホテル「BASE LAYER HOTEL ROPPONGI（ベースレイヤーホテル六本木）」が12月28日（月）に開業する。屋上にはアーティスト・アートディレクターのYOSHIROTTEN（ […]",
+              "image": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/12/main-8-720x480.jpg",
+              "source": "AXIS",
+              "published": 1798420560
+            },
             {
               "title": "空飛ぶクルマへのもうひとつのアプローチ アリッジ「ランド・エアクラフト・キャリア」",
               "link": "https://www.axismag.jp/posts/2026/12/735330.html",
@@ -3430,14 +3414,6 @@
               "image": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/11/sub6-720x552.jpg",
               "source": "AXIS",
               "published": 1796880000
-            },
-            {
-              "title": "府中市美術館で企画展「郵便と／の美術」開催。切手やポスター、ポストからひもとく郵便と美術の関係",
-              "link": "https://www.axismag.jp/posts/2026/12/732709.html",
-              "summary": "原画：逓信博物館《ポスター「速達郵便」》1937年 郵政博物館蔵 東京・府中市美術館で、企画展「郵便と／の美術」が、12月12日（土）から2027年2月21日（日）まで開催される。美術を通して郵便事業の発達をたどるととも […]",
-              "image": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/11/E769-10222-488x720.jpg",
-              "source": "AXIS",
-              "published": 1796864400
             }
           ]
         },
@@ -3540,8 +3516,56 @@
           "name": "CoinPost",
           "url": "https://coinpost.jp/?feed=rss2",
           "status": "ok",
-          "updated": 1798339160,
+          "updated": 1798426380,
           "articles": [
+            {
+              "title": "エルサルバドル、仮想通貨で得る市民権制度を年内終了へ＝EU報告書",
+              "link": "https://coinpost.jp/?p=753954",
+              "summary": "欧州委員会は23日付の報告書で、エルサルバドルが仮想通貨など100万ドル相当の拠出で市民権を得られる「フリーダムビザ」を12月末までに終了する意向だと明らかにした。旅券の発行は当初10件未満。EUのビザ免除ルールとの関係もまとめた。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798426263
+            },
+            {
+              "title": "グーグル、ジェミニの暗号解読利用を制限 米AI大手3社の対応出そろう",
+              "link": "https://coinpost.jp/?p=753945",
+              "summary": "グーグルが生成AI「ジェミニ」の暗号解読への利用を制限した。アンソロピック、オープンAIに続く措置で、米AI大手3社の対応が出そろった。3社の制限範囲の違いと、ビットコインにも使われる楕円曲線暗号を巡る経緯を整理する。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798422079
+            },
+            {
+              "title": "コインベース幹部、サトシ・ナカモトの正体に迫る手がかりの一つを検証",
+              "link": "https://coinpost.jp/?p=753939",
+              "summary": "米コインベース幹部が仮想通貨ビットコインのホワイトペーパーPDF3点の識別子を検証した。サトシ・ナカモトの特定につながり得るアカウント名は確認されていない。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798419659
+            },
+            {
+              "title": "ビットコイン、27年に8万ドル台後半も 過去サイクル分析＝アナリスト",
+              "link": "https://coinpost.jp/?p=753934",
+              "summary": "仮想通貨アナリストのKilla氏は、ビットコインが2027年に8万ドル台後半まで上昇する可能性を示した。過去の相場サイクルとフィボナッチ比率に基づく分析で、戻りの目安は8万2,000から8万4,000ドル。安値を再び更新する余地にも触れた。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798415717
+            },
+            {
+              "title": "ビットコイン弱気相場、最高値から425日で過去最長に＝アナリスト",
+              "link": "https://coinpost.jp/?p=753931",
+              "summary": "ビットコインの弱気相場が過去最長となった。アナリストのDarkfost氏によると、2025年10月の最高値から12月5日の安値まで425日で、従来の406日を上回る。過去サイクルの日数や下落率との違いをグラスノードの分析も交えて整理する。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798412633
+            },
+            {
+              "title": "コインベース流出、8月から少額出金 事前準備の可能性＝分析",
+              "link": "https://coinpost.jp/?p=753927",
+              "summary": "米コインベースの自社資金流出で、関連が疑われるウォレット群が8月から少額の出金を重ねていたとBitqueryが分析した。流出前にバイビットへ送られた約60万USDCについては、Salusが凍結したと説明している。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798410699
+            },
             {
               "title": "ビットコイン、暗号解読懸念後退で800万円台 年末の5万ドル突破が焦点｜bitbankアナリスト寄稿",
               "link": "https://coinpost.jp/?p=753858",
@@ -3621,54 +3645,6 @@
               "image": "",
               "source": "CoinPost",
               "published": 1798205417
-            },
-            {
-              "title": "コインベース、130億円相当のハッキング疑惑で自社資金の盗難認める",
-              "link": "https://coinpost.jp/?p=753893",
-              "summary": "米仮想通貨取引所大手コインベースが、不具合の悪用による自社資金の盗難を認めた。約8,000万ドルの引き出しでハッキング疑惑が浮上していたが、被害額は「少額」とし、顧客資産に影響はないと説明した。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798204855
-            },
-            {
-              "title": "ヘイズ氏、ビットコイン最大9万ドルへ反発も 仮想通貨の冬は続くと予想",
-              "link": "https://coinpost.jp/?p=753808",
-              "summary": "アーサー・ヘイズ氏は、ビットコインが2027年第1四半期に7万から8万ドル、場合によっては9万ドルまで反発する可能性があると述べた。FRBの短期国債購入を根拠に挙げる一方、AIバブル崩壊時は仮想通貨も急落すると警告した。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798203636
-            },
-            {
-              "title": "機関12社の2026年ビットコイン・仮想通貨予測の結果、的中率47％",
-              "link": "https://coinpost.jp/?p=753656",
-              "summary": "ビットワイズやグレースケールなど4社が2026年に見込んだビットコインの最高値更新は実現せず、価格は年初来で約46％下落した。12社の予想94件の的中率は47％で、方向性だけを示した予想は75％が的中した。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798198252
-            },
-            {
-              "title": "enish、暗号資産トレジャリー事業を終了へ 量子懸念と資金確保で",
-              "link": "https://coinpost.jp/?p=753888",
-              "summary": "enishは25日、暗号資産を保有・運用するアクティブ・トレジャリー事業を12月末で終了すると発表した。暗号技術の安全性をめぐる懸念と手元資金の確保が理由。4億円の取得計画をやめ、ゲーム事業に7億8,700万円を充てる計画。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798191258
-            },
-            {
-              "title": "Zaif、モナコインなど4銘柄を取扱廃止へ",
-              "link": "https://coinpost.jp/?p=753882",
-              "summary": "仮想通貨取引所Zaifは、モナコイン（MONA）など4銘柄の取扱いを2027年2月3日に廃止する。板取引は1月22日に終了し、スケブコイン（SKEB）の出金申請は25日まで。残高の扱いと国内他社の取扱状況をまとめた。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798190481
-            },
-            {
-              "title": "JBA、暗号資産の源泉分離課税の選択制や法人税見直しなどを要望",
-              "link": "https://coinpost.jp/?p=753851",
-              "summary": "日本ブロックチェーン協会（JBA）は25日、2027年度の暗号資産税制改正要望を政府に提出した。確定申告が不要になる源泉分離課税の選択制、ステーキング報酬への20.315％の分離課税、交換時の課税繰延べなど9項目の内容を整理する。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798186400
             }
           ]
         },
@@ -3676,8 +3652,24 @@
           "name": "Cointelegraph Japan",
           "url": "https://jp.cointelegraph.com/rss",
           "status": "ok",
-          "updated": 1798410196,
+          "updated": 1798426380,
           "articles": [
+            {
+              "title": "XRPとイーサリアム、韓国で売買代金が逆転 アップビットで12月に入って2度目",
+              "link": "https://cointelegraph.jp/markets/xrp-ether-won-turnover-reversal-upbit-december-27?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "韓国のアップビットで27日、イーサリアムのウォン建て売買代金がXRPを約45億ウォン上回った。昼まで先行していたXRPが、午後に入って追い抜かれた。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798421520
+            },
+            {
+              "title": "ビットコイン、800万円以上で引けた5分足は176本 5万ドル以上は海外3市場で各2本だけ",
+              "link": "https://cointelegraph.jp/markets/bitcoin-yen-8-million-dollar-50000-five-minute-closes-dec-27?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "27日のビットコイン相場は、円建てとドル建てで節目の見え方が分かれた。5万ドルに相当する水準まで円建ての基準を引き上げると、差は一気に縮まった。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798414860
+            },
             {
               "title": "米政府のビットコイン、10月から約1万8000枚減 戦略準備金は売却禁止、なぜウォレット残高は減るのか",
               "link": "https://cointelegraph.jp/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3901,22 +3893,6 @@
               "image": "",
               "source": "Cointelegraph Japan",
               "published": 1798179780
-            },
-            {
-              "title": "米中の貿易休戦、来年7月まで延長 24日はビットコインとアジア株がそろって上昇、台湾株は2％高",
-              "link": "https://cointelegraph.jp/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "米中が関税引き上げの猶予を半年延ばした。ビットコインは24日午後4時に4万7595ドル（約771万円）をつけ、日経平均株価は0.7％上昇した。一方、先端AI半導体を巡る米中の対立は続く。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798175340
-            },
-            {
-              "title": "Evernode、攻撃受けネットワーク停止へ EVRの購入を控えるよう呼びかけ、新トークンで再始動を計画",
-              "link": "https://cointelegraph.jp/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "分散型ネットワークのEvernodeは、2044口座から暗号資産が流出し、さらに4時間で268万EVRが不正に支払われたと説明した。攻撃前の残高をもとに再出発を図る。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798170240
             }
           ]
         }
@@ -3931,8 +3907,32 @@
           "name": "NHK 国際",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
           "status": "ok",
-          "updated": 1798410196,
+          "updated": 1798426380,
           "articles": [
+            {
+              "title": "セルビア大統領選 「学生リスト」支持の大学教授が勝利宣言",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261228de98746",
+              "summary": "旧ユーゴスラビアのセルビアで27日、大統領選挙が行われ、学生主導の新興勢力が支持する候補が8割以上の票を獲得する見込みとなり、勝利を宣言しました。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798422060
+            },
+            {
+              "title": "米半導体輸出規制強化法案 トランプ大統領の署名なしで成立へ",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261228de98735",
+              "summary": "アメリカのトランプ大統領は、27日、中国などへの先端半導体の輸出規制を強化する法案について中国との関係に深刻な損害を与えるなどとして、署名しない考えを明らかにしました。\n貿易摩擦をめぐる「休戦」の延…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798421810
+            },
+            {
+              "title": "米 キューバへ軍事的圧力強める カリブ海諸国は懸念の声明発表",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261228de98729",
+              "summary": "アメリカがカリブ海の社会主義国キューバに対する軍事的な圧力を強めるなか、カリブ海の周辺国の首脳は、アメリカ軍による軍事行動の可能性に懸念を表明するとともに仲介の用意があるとする声明を発表しました。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798412584
+            },
             {
               "title": "ゼレンスキー大統領“国産ミサイルだけでロシア工場攻撃成功”",
               "link": "https://news.web.nhk/newsweb/na/nd-20261228de98722",
@@ -4428,22 +4428,6 @@
               "image": "",
               "source": "NHK 国際",
               "published": 1797974820
-            },
-            {
-              "title": "キューバ沖でアメリカ軍演習 軍事圧力強める動きに緊張高まる",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261223de96024",
-              "summary": "アメリカ軍はカリブ海の社会主義国キューバの沖合で軍事演習を実施していることを明らかにしました。圧力を強めるアメリカにキューバは反発していて緊張が高まっています。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1797969960
-            },
-            {
-              "title": "ICC締約国とアメリカの対話グループ 日本の参加決定",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261223de96023",
-              "summary": "アメリカのトランプ政権がICC＝国際刑事裁判所を制裁対象とする中、ICCの締約国が新たに設けるアメリカとの対話を行うための「コンタクトグループ」に、日本や南アフリカなど11の国が参加することが決まりま…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1797969780
             }
           ]
         },
@@ -4451,8 +4435,32 @@
           "name": "BBC World",
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
           "status": "ok",
-          "updated": 1798410196,
+          "updated": 1798426380,
           "articles": [
+            {
+              "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+              "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+              "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798420422
+            },
+            {
+              "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+              "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+              "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798412752
+            },
+            {
+              "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+              "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+              "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798412266
+            },
             {
               "title": "Serbia's student-led movement declares victory in presidential election",
               "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
@@ -4558,28 +4566,12 @@
               "published": 1798305046
             },
             {
-              "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-              "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-              "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798303688
-            },
-            {
               "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
               "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
               "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
               "image": "",
               "source": "BBC World",
               "published": 1798301663
-            },
-            {
-              "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-              "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-              "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798298398
             }
           ]
         }
