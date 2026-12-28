@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": 1798458161,
+  "updated": 1798497306,
   "categories": [
     {
       "id": "ai",
@@ -11,8 +11,16 @@
           "name": "ITmedia AI＋",
           "url": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
           "status": "ok",
-          "updated": 1798458158,
+          "updated": 1798497303,
           "articles": [
+            {
+              "title": "ダイキン「問い合わせ仕分け」に限界 年間4000件をオラクルのAIでどうさばく？",
+              "link": "https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/",
+              "summary": "ダイキン工業の化学事業部には、海外から年間約4000件の問い合わせが寄せられる。翻訳や要約、企業調査にかかる作業をAIで効率化し、関連工数を月間約75時間削減した。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798495200
+            },
             {
               "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
               "link": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
@@ -148,14 +156,6 @@
               "image": "",
               "source": "ITmedia AI＋",
               "published": 1798408800
-            },
-            {
-              "title": "今から分かる「キオクシア」 旧東芝メモリの半導体大手、なぜ話題？ “爆益”の理由は？ 【取材記事まとめ】",
-              "link": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
-              "summary": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798326000
             },
             {
               "title": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」",
@@ -834,8 +834,24 @@
           "name": "NHK 経済",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat5.xml",
           "status": "ok",
-          "updated": 1798458158,
+          "updated": 1798497303,
           "articles": [
+            {
+              "title": "米キューバ攻撃 経済への影響“限定的”見方も金融市場は注視",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261228de99121",
+              "summary": "アメリカがキューバの軍事施設を攻撃したことをめぐり、政府関係者の間では進出企業の数や貿易量を踏まえると、日本経済への直接の影響は限定的ではないかという見方が出ています。\nただ、外国為替市場ではいわゆ…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798488820
+            },
+            {
+              "title": "不正アクセス 情報漏えい 公表した企業や団体一覧",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
+              "summary": "企業などへの不正アクセスによる個人情報の漏えいが相次いでいます。情報の漏えいを公表した企業や団体を一覧にまとめました。（2026年12月28日時点）",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798461720
+            },
             {
               "title": "2026年の食料品値上げは2年連続2万品目超に 減税前に値上げも",
               "link": "https://news.web.nhk/newsweb/na/nd-20261228de99079",
@@ -987,14 +1003,6 @@
               "image": "",
               "source": "NHK 経済",
               "published": 1798204786
-            },
-            {
-              "title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
-              "summary": "企業などへの不正アクセスによる個人情報の漏えいが相次いでいます。情報の漏えいを公表した企業や団体を一覧にまとめました。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798197657
             },
             {
               "title": "マイナポータル不正アクセス 約30万人分 情報漏えいか",
@@ -1467,14 +1475,6 @@
               "image": "",
               "source": "NHK 経済",
               "published": 1798018151
-            },
-            {
-              "title": "円相場 小幅な値動き 23日夜の米経済指標公表で様子見",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261223de96430",
-              "summary": "23日の東京外国為替市場、円相場は小幅な値動きとなりました。\n午後5時時点の円相場は、22日と比べて20銭、円安ドル高の1ドル＝161円72銭から73銭でした。\nまた、ユーロに対しては18銭、円安…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798017065
             }
           ]
         },
@@ -1881,7 +1881,7 @@
           "name": "レスポンス",
           "url": "https://response.jp/rss/index.rdf",
           "status": "ok",
-          "updated": 1798458158,
+          "updated": 1798497304,
           "articles": [
             {
               "title": "日産『リーフ』のリユース部品、トラックEVコンバージョン車に搭載へ…ヤマトモビリティとフォーアールエナジーが検討",
@@ -1962,14 +1962,6 @@
               "image": "",
               "source": "レスポンス",
               "published": 1798417803
-            },
-            {
-              "title": "2/19申込締切【レスポンス×ロボスタ 特別セミナー】自動車産業はフィジカルAIをどうビジネスに活かすか？ ロボット市場の成長予測と事業化の条件",
-              "link": "https://response.jp/article/2026/12/28/420765.html",
-              "summary": "",
-              "image": "",
-              "source": "レスポンス",
-              "published": 1798405203
             }
           ]
         },
@@ -3461,8 +3453,16 @@
           "name": "designboom",
           "url": "https://www.designboom.com/feed/",
           "status": "ok",
-          "updated": 1798458159,
+          "updated": 1798497304,
           "articles": [
+            {
+              "title": "TOP 10 chapter stories of 2026",
+              "link": "https://www.designboom.com/design/top-10-chapter-stories-2026/",
+              "summary": "explore 10 designboom stories from 2026, covering architecture, craft, experimental homes, material innovation, and new ways of living.\nThe post TOP 10 chapter stories of 2026 appeared first on designboom.",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-chapter-stories-2026-designboom-700-500x400-22b08q85r570.jpg",
+              "source": "designboom",
+              "published": 1798493738
+            },
             {
               "title": "matt proctor builds electric guitars that look like they grew out of wood",
               "link": "https://www.designboom.com/design/matt-proctor-electric-guitars-wood-sculptural-interview/",
@@ -3534,14 +3534,6 @@
               "image": "https://www.designboom.com/wp-content/uploads/2026/12/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage-designboom-700-500x400-22b08q85r688.jpg",
               "source": "designboom",
               "published": 1798189654
-            },
-            {
-              "title": "students adapt bangladeshi floodplain house into timber pavilion for delft’s botanical garden",
-              "link": "https://www.designboom.com/architecture/students-bangladeshi-floodplain-dohar-house-timber-pavilion-delft-botanical-garden/",
-              "summary": "developed within tu delft’s out of place? studio, the dohar pavilion reconfigures marina tabassum’s donated bangladeshi floodplain house into a temporary, reversible timber structure for delft’s botanical garden.\nThe post students adapt bangladeshi floodplain house into timber pavilion for delft’s botanical garden appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/tu-delft-out-of-place-dohar-pavilion-bangladeshi-floodplain-house-temporary-timber-pavilion-designboom-700-1-500x400-22b08q85r500.jpg",
-              "source": "designboom",
-              "published": 1798183509
             }
           ]
         }
@@ -3692,8 +3684,24 @@
           "name": "Cointelegraph Japan",
           "url": "https://jp.cointelegraph.com/rss",
           "status": "ok",
-          "updated": 1798458159,
+          "updated": 1798497304,
           "articles": [
+            {
+              "title": "野村、暗号資産子会社を英Marexに売却へ 全株譲渡後も取引継続、デジタル資産は「中核事業」",
+              "link": "https://cointelegraph.jp/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "野村ホールディングスがレーザー・デジタルの全株式を英Marexに譲渡する。売却後も取引を続け、ブロックチェーンを使った金融サービスの開発に力を入れる。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798495380
+            },
+            {
+              "title": "ビットコインは2100万枚が上限 ETFや先物が増えると希少価値は薄れるのか",
+              "link": "https://cointelegraph.jp/magazine/does-paper-bitcoin-mean-theres-an-unlimited-supply-of-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "ビットコインの発行上限は2100万枚。ところが、価格に連動する金融商品ならいくらでも作れる。現物を1枚も動かさずに売りを仕掛けられる市場で、ビットコインの希少性はどうなるのか。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798466495
+            },
             {
               "title": "自宅を売り、貯蓄と年金をビットコインに替えた 移住先探しでお金より難しかったこと【寄稿】",
               "link": "https://cointelegraph.jp/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3917,22 +3925,6 @@
               "image": "",
               "source": "Cointelegraph Japan",
               "published": 1798240980
-            },
-            {
-              "title": "ビットコイン、5万ドル回復でも底打ちに疑問 過去の急落後は7回中6回が3カ月以内に安値更新",
-              "link": "https://cointelegraph.jp/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "ビットコインはクリスマスに一時5万667ドル（約820万円）まで上昇した。グラスノードの分析では、急落後にいったん上放れても、再び安値を割り込んだ例が目立つ。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798236240
-            },
-            {
-              "title": "匿名の投稿からAIが338人中226人の身元を特定 10年前の写真も見直すべきか、プライバシーを揺るがす5つの事例",
-              "link": "https://cointelegraph.jp/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "名前を伏せた投稿も、位置情報を消した写真も、公開した当時と今では読み取れる情報が違う。暗号資産の保有者にとっても切実な5つの事例を追った。専門家が警戒するのは、AIが間違えた時の危うさだ。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798201260
             }
           ]
         }
@@ -3947,8 +3939,88 @@
           "name": "NHK 国際",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
           "status": "ok",
-          "updated": 1798458159,
+          "updated": 1798497304,
           "articles": [
+            {
+              "title": "ロシア大統領がスロバキア首相と会談 欧州の結束にくさびか",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261229de99154",
+              "summary": "EU＝ヨーロッパ連合が1月からロシア産の天然ガスの輸入を段階的に禁止するのを前に、ロシアのプーチン大統領は、輸入禁止に懸念を示すスロバキアのフィツォ首相と会談しました。\nウクライナ情勢をめぐるヨーロ…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798489724
+            },
+            {
+              "title": "米キューバ攻撃 経済への影響“限定的”見方も金融市場は注視",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261228de99121",
+              "summary": "アメリカがキューバの軍事施設を攻撃したことをめぐり、政府関係者の間では進出企業の数や貿易量を踏まえると、日本経済への直接の影響は限定的ではないかという見方が出ています。\nただ、外国為替市場ではいわゆ…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798488820
+            },
+            {
+              "title": "【政府対応】米キューバ攻撃で現地の日本人保護に万全期す方針",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261229de99142",
+              "summary": "アメリカがキューバの軍事施設などに攻撃を行ったことを受けて、日本政府は、情報収集を進めるとともに、現地にいる日本人の安全確保に万全を期す方針です。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798488689
+            },
+            {
+              "title": "米がキューバ攻撃“直接の脅威”主張 キューバは国交断絶表明",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261229de99152",
+              "summary": "アメリカのトランプ政権はカリブ海の社会主義国、キューバの軍事施設などを攻撃しました。キューバが攻撃用無人機などを保有していたとして「領土に対する直接的な脅威だった」と主張しています。キューバ側は明白な…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798488540
+            },
+            {
+              "title": "アメリカ キューバの軍事施設など攻撃 米大統領「完全な成功」",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261228de98953",
+              "summary": "アメリカのトランプ大統領は28日、SNSへの投稿で、カリブ海の社会主義国、キューバの軍事施設などに攻撃を行ったと明らかにしました。キューバ政府は「攻撃は国際法に違反している」と非難していて、事態が緊迫…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798485967
+            },
+            {
+              "title": "外務省“渡航延期含め再検討を”米キューバ攻撃受け注意喚起",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261228de99130",
+              "summary": "アメリカがキューバの軍事施設などに攻撃を行ったことを受けて、外務省はキューバ情勢の急激な変化に注意を呼びかける「スポット情報」を発表しました。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798469181
+            },
+            {
+              "title": "キューバ外相 アメリカとの外交関係の断絶を表明",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261228de99129",
+              "summary": "アメリカ軍の攻撃を受けて、キューバのロドリゲス外相は28日、現地で記者会見を開き、アメリカとの外交関係を断絶すると表明しました。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798468020
+            },
+            {
+              "title": "米専門家「キューバ攻撃はトランプ氏が次の功績狙った行動」",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261228de99114",
+              "summary": "アメリカ・トランプ政権のキューバへの対応について、アメリカの政治や外交に詳しい専門家は今回の攻撃の前に行われたNHKの取材に対し、「トランプ氏の次の功績を狙った行動は何かと言えば、私のリストのトップに…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798466854
+            },
+            {
+              "title": "高市首相 イスラエル首相と電話会談“早期沈静化へ議論を”",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261228de99118",
+              "summary": "中東情勢をめぐり、高市総理大臣はイスラエルのアイゼンコット首相と電話で会談し、地域の早期の沈静化などに向けて議論していきたいと伝えました。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798464167
+            },
+            {
+              "title": "アメリカ“軍事施設など攻撃” キューバ“攻撃正当化できず”",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261228de99108",
+              "summary": "世界に衝撃が走りました。\nアメリカのトランプ大統領がキューバの軍事施設などに攻撃を行ったと明らかにしました。\n一方、キューバの大統領は、1人が負傷したと明らかにしたうえで、「攻撃は正当化できない」…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798463520
+            },
             {
               "title": "キューバ攻撃でフェイク拡散 過去動画使った偽情報に注意を",
               "link": "https://news.web.nhk/newsweb/na/nd-20261228de99066",
@@ -3980,14 +4052,6 @@
               "image": "",
               "source": "NHK 国際",
               "published": 1798454706
-            },
-            {
-              "title": "【速報中】アメリカ キューバ軍事施設など攻撃 情勢一気に緊迫",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261228de98953",
-              "summary": "アメリカのトランプ大統領は28日、SNSへの投稿で、カリブ海の社会主義国、キューバの軍事施設などに攻撃を行ったと明らかにしました。キューバ政府は「攻撃は国際法に違反している」と非難していて、事態が緊迫…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798453803
             },
             {
               "title": "中国「AI法」が審議入り 世界のルール作り主導もねらいか",
@@ -4420,70 +4484,6 @@
               "image": "",
               "source": "NHK 国際",
               "published": 1798059406
-            },
-            {
-              "title": "【詳細】ロシア ウクライナに軍事侵攻（12月23日の動き）",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261111de74084",
-              "summary": "ロシアによるウクライナに対する軍事侵攻が続いています。\nウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる23日（日本時間）の動きを…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798037300
-            },
-            {
-              "title": "ウクライナとロシア 停戦前に攻撃の応酬で死者も",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261223de96520",
-              "summary": "クリスマスにあわせたロシアとウクライナの一時的な停戦の開始が日本時間の24日に迫るなか、ウクライナではロシア軍による攻撃が相次ぎ、少なくとも14人が死亡しました。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798034175
-            },
-            {
-              "title": "米大統領 キューバへの軍事行動 \"差し迫っていない\" 報道",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261223de96517",
-              "summary": "カリブ海の社会主義国、キューバへの対応をめぐり、アメリカの政治専門サイト「ポリティコ」は、トランプ大統領が電話取材に対し、軍事行動が必要となる差し迫った状況にはないと述べたと伝えました。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798033921
-            },
-            {
-              "title": "駐留経費日本側負担 5年1兆6000億円台で最終調整 日米両政府",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261223de96526",
-              "summary": "在日アメリカ軍の駐留経費の日本側負担について、日米両政府が2027年度から5年間の総額を過去最大となる1兆6000億円台とすることで最終調整していることがわかりました。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798032161
-            },
-            {
-              "title": "俳優で監督のクリント・イーストウッドさん死去 96歳",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261223de96070",
-              "summary": "映画「ダーティハリー」や太平洋戦争中の戦闘を描いた映画「硫黄島からの手紙」などで知られる、俳優で監督のクリント・イーストウッドさんが亡くなりました。96歳でした。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798030464
-            },
-            {
-              "title": "ミャンマー拠点詐欺グループの中心メンバーか 日本で拘束",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261223de96508",
-              "summary": "ミャンマーを拠点とする大規模な詐欺グループの中心メンバーとみられる37歳の容疑者を日本の捜査当局が都内で拘束し、21日、アメリカの当局に引き渡していたことが分かりました。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798028846
-            },
-            {
-              "title": "台湾 「鉄道」のある風景との別れ",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261126de81829",
-              "summary": "台湾南部の主要都市、台南で120年あまりにわたって人々の往来を支えてきた台南駅。\nことし10月、鉄道の地下区間が正式に開業したことで、台南駅も地下に移りました。\n日本の統治時代に造られた地上の駅舎や…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798021078
-            },
-            {
-              "title": "中国 ガリウムの無許可輸出で日系2社に罰金125億円",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261223de96409",
-              "summary": "中国商務省は、日系企業2社が許可を得ずに半導体の材料などに使われる希少金属のガリウムを大量に輸出していたとして、日本円であわせておよそ125億円の罰金を科すと23日、発表しました。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798018151
             }
           ]
         },
@@ -4491,7 +4491,7 @@
           "name": "BBC World",
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
           "status": "ok",
-          "updated": 1798458159,
+          "updated": 1798497304,
           "articles": [
             {
               "title": "Why has the US struck Cuba and what do we know so far?",
@@ -4499,7 +4499,15 @@
               "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
               "image": "",
               "source": "BBC World",
-              "published": 1798458092
+              "published": 1798489705
+            },
+            {
+              "title": "Why has the US launched an attack on Cuba?",
+              "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+              "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798467547
             },
             {
               "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
@@ -4550,14 +4558,6 @@
               "published": 1798393870
             },
             {
-              "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-              "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
-              "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798389624
-            },
-            {
               "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
               "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
               "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
@@ -4590,14 +4590,6 @@
               "published": 1798360391
             },
             {
-              "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
-              "link": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
-              "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798358337
-            },
-            {
               "title": "Korean food is having a global moment - but is struggling at home",
               "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
               "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
@@ -4618,8 +4610,64 @@
           "name": "AUTOMATON",
           "url": "https://automaton-media.com/feed/",
           "status": "ok",
-          "updated": 1798458159,
+          "updated": 1798497304,
           "articles": [
+            {
+              "title": "高知能エイリアンから逃げるホラー『エイリアン アイソレーション』24時間限定で無料配布中、Epic Gamesストアにて。定価3980円の高評価ゲーム",
+              "link": "https://automaton-media.com/articles/newsjp/20261229-487668/",
+              "summary": "Epic Gamesストアにて12月29日、『Alien: Isolation（エイリアン アイソレーション）』の無料配布が開始された。配布期間は12月30日午前1時まで。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798473602
+            },
+            {
+              "title": "“運命を書き換える”恋愛ADV『ドリコの図書艦』Switch版来年4月29日発売へ。不良な同僚やレトロ警官、ふたつの時空を超えた恋に落ちる、“10年待った”Rejet完全新作",
+              "link": "https://automaton-media.com/articles/newsjp/20261228-487641/",
+              "summary": "Rejetは12月28日、『ドリコの図書艦』を2027年4月29日にリリースすると発表した。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798459668
+            },
+            {
+              "title": "ゲームの「そんなことまで起こるのかよ」大賞。AUTOMATONライター陣が選ぶ、2026年最大のビックリ体験",
+              "link": "https://automaton-media.com/articles/columnjp/20261228-487603/",
+              "summary": "本稿では、年末企画第3弾としてAUTOMATONライター陣が「2026年にゲームで味わった驚きの体験」をピックアップ。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798459063
+            },
+            {
+              "title": "中世自由サンドボックスRPG『歴史の終わり』1月11日正式リリースへ。プレイヤーが何もしなくても歴史は動く、NPC世界「介入or見守り」ゲーム",
+              "link": "https://automaton-media.com/articles/newsjp/20261228-487605/",
+              "summary": "インディーゲームレーベルWorldMapは12月28日、『歴史の終わり』を1月11日に正式リリースすると告知した。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798457300
+            },
+            {
+              "title": "ゲームをレビューする側から「開発する側」に。自作ゲームを出した老舗レビューサイト管理人にずばり訊く、どれだけ売れた？批評される気持ちは？レビューを書くとき優しくなった？",
+              "link": "https://automaton-media.com/articles/interviewsjp/20261228-487552/",
+              "summary": "「レビュアー」から個人ゲーム開発者になったfpsunknown氏にインタビューを実施した。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798452240
+            },
+            {
+              "title": "Steam自由ローグライク『Elin』公式ニュースレター12月号公開。創刊1周年、冒険者諸氏に感謝を込めた“にゃんにゃん”な贈り物も",
+              "link": "https://automaton-media.com/articles/newsjp/elin-dayori-20261228-486750/",
+              "summary": "個人開発者noa氏は12月22日、『Elin』のSteamストアページにて「エリンだより – 2026年12月」を公開した。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798450529
+            },
+            {
+              "title": "経済研究機関が作った国家再建シム『Boom and Bust』Steam版、「96%好評」の好発進。現実で使う経済シミュレーター搭載、書類一つで国が傾くリアルすぎ政治家体験",
+              "link": "https://automaton-media.com/articles/newsjp/20261228-487531/",
+              "summary": "Valtice経済統計研究センターは12月27日、経済戦略シム『Boom and Bust: A Minister's Dilemma』をSteam向けに配信した。経済シミュレーターとしての奥深いリアルさが、さっそく好評を博している。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798449203
+            },
             {
               "title": "『Escape from Tarkov』シーズン2開幕で、過去最高「Steam同接6万人」突破。フリマ開放のため、プレイヤー総出で“燃料800万リットル”調達中",
               "link": "https://automaton-media.com/articles/newsjp/20261228-487517/",
@@ -5011,62 +5059,6 @@
               "image": "",
               "source": "AUTOMATON",
               "published": 1798098948
-            },
-            {
-              "title": "梶裕貴さんプロデュース“推しの声のキャラ”と自由会話AIアプリ「HAPPY RAT」アプデで刷新、会話がより自然に。堀江由衣さんなども演じるモフモフ動物たちが感情豊かに進化",
-              "link": "https://automaton-media.com/articles/newsjp/20261224-486924/",
-              "summary": "SpiralAIは12月23日、会話形AIアプリ「HAPPY RAT」にアップデートを実施した。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798098045
-            },
-            {
-              "title": "今年Steamでリリースされた新作ゲーム3万5000本のうち、“10本に1本”がインクリメンタルの模様。「数を増やすゲーム」の数も増えまくる",
-              "link": "https://automaton-media.com/articles/newsjp/20261224-486881/",
-              "summary": "2026年にSteamでリリースされたゲームは3万5000本超のうち、10本に1本はインクリメンタルゲームだ。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798096593
-            },
-            {
-              "title": "『ウィザードリィVI 禁断の魔筆』Steam移植版、“選べる冒険モード”など新要素お披露目。味わいそのまま、ちゃんと現代仕様に",
-              "link": "https://automaton-media.com/articles/newsjp/20261224-486898/",
-              "summary": "ドリコムは12月24日、2027年の発売を予定している『ウィザードリィVI 禁断の魔筆』のPC（Steam）向け復刻版の続報を公開した。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798094255
-            },
-            {
-              "title": "『GTA6』、パッケージ版が早くもプレミア化の兆し。“コード使用済み”ですら3000円で売られる",
-              "link": "https://automaton-media.com/articles/newsjp/20261224-486889/",
-              "summary": "『グランド・セフト・オートVI（GTA6）』のPS5パッケージ版が、フリマサイトにて早くも通常価格よりも高額で出品されていることが話題となっている。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798090469
-            },
-            {
-              "title": "NVIDIAグラボの“SSD酷使”不具合、今度は「NVIDIA アプリ」で発生中とのユーザー報告。知らぬ間に消耗してるかも",
-              "link": "https://automaton-media.com/articles/newsjp/20261224-486873/",
-              "summary": "「NVIDIA Overlay」を起動するたびに、SSDに大量のデータが書き込まれる不具合が生じている可能性があると、ユーザーから報告されている。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798087311
-            },
-            {
-              "title": "NURO 光が“ラグを抑える”新サービス「ゲーミングルーター」提供開始。家庭内の通信“渋滞”を緩和しつつ、ボイチャや対戦の接続トラブルも低減",
-              "link": "https://automaton-media.com/articles/newsjp/20261224-486867/",
-              "summary": "ソニーネットワークコミュニケーションズは12月22日、同社が提供する光回線サービス「NURO光」のオプションサービスとして「ゲーミングルーター」の提供を開始した。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798086663
-            },
-            {
-              "title": "人気ケモミミパン屋アクション『アルタ』Switch/PS5パッケージ版発売。レースや“温泉”も実装された充実もふもふ生活、リアルで愛でれる特典付き豪華版も",
-              "link": "https://automaton-media.com/articles/newsjp/20261224-486858/",
-              "summary": "グラビティゲームアライズ株式会社は12月24日、FromDawn Gamesが手がける『Aeruta（アルタ）』のNintendo Switch/PS5向けパッケージ版を発売した。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798084937
             }
           ]
         },
@@ -5074,8 +5066,24 @@
           "name": "gamebiz",
           "url": "https://gamebiz.jp/feed.rss",
           "status": "ok",
-          "updated": 1798458160,
+          "updated": 1798497305,
           "articles": [
+            {
+              "title": "Cygames、『グランブルーファンタジー』で期間限定イベント「うおとら絵巻 十二神将会議その四」を12月29日17時より開催",
+              "link": "https://gamebiz.jp/news/437331",
+              "summary": "Cygamesは、2026年12月28日、CyDesignationとの共同制作によるソーシャルゲーム『グランブルーファンタジー』において、期間限定イベント「うおとら絵巻 十二神将会議その四」を12月29日17:00より開催すると発表した。\n本イベントでは、年の瀬に総空神宮へ集まった十二神将たちが、十三仏からの依頼で厄への対処に協力する物語を描く。 新たな仕事を見学するためマプラのいる島へ…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798467780
+            },
+            {
+              "title": "QualiArts、『ホロライブドリームス』新テレビCMを全国放映開始…CM放映を記念してガチャが最大100連分が無料になるキャンペーンも",
+              "link": "https://gamebiz.jp/news/437330",
+              "summary": "QualiArtsは、2026年12月28日、カバーと共同で開発・運営する公式ゲーム『hololive Dreams(ホロライブドリームス)』(以下、『ホロドリ』)の新テレビCMを全国で放映開始したと発表した。また、CM放映を記念し、12月26日11:00より最大100連分が無料となる「CM放映記念!10日間連続!無料10連ガチャ」を開催している。\n今回の新テレビCMは「ホロドリを好きにな…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798459140
+            },
             {
               "title": "BOI、『メメントモリ』アプリ外決済の拡大でApp Store・Google Play依存度が低下…2027年9月期はWebストアの通期寄与へ",
               "link": "https://gamebiz.jp/news/437323",
@@ -5219,22 +5227,6 @@
               "image": "",
               "source": "gamebiz",
               "published": 1798440120
-            },
-            {
-              "title": "ポールHD、2027年1月末日を基準日とする特別優待を拡充 事業構造改革による収益改善が当初の想定以上に進展で",
-              "link": "https://gamebiz.jp/news/437311",
-              "summary": "ポールトゥウィンホールディングス<3657>は、12月28日、2027年1月末日を基準日とする特別優待を拡充することを発表した。\n今回の制度拡充は、12月11日に公表した2027年1月期の第3四半期決算において、最終利益が期初通期業績予想を上回る水準に達したことに加え、第4四半期には特別利益の計上も見込まれるなど、事業構造改革による収益改善が当初の想定以上に進展し、通期業績予想の上…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798438980
-            },
-            {
-              "title": "Blue Bullet、ジョッキーレーシングゲーム『Full Stride』で門別、盛岡、水沢、大井、川崎、笠松の各競馬場を追加する無料アップデート",
-              "link": "https://gamebiz.jp/news/437310",
-              "summary": "Blue Bulletは、2026年12月28日、ジョッキーレーシングゲーム『Full Stride』において、地方競馬の6競馬場を追加する無料アップデートの配信を開始した。\n今回のアップデートで登場するのは、門別(北海道)、盛岡・水沢(岩手)、大井(東京)、川崎(神奈川)、笠松(岐阜)の6場である。番組表には6場あわせて年間5,400以上のレースを収録した。ナイター競走をはじめ、盛岡の芝…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798438920
             }
           ]
         },
