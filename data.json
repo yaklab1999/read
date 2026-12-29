@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": 1798551472,
+  "updated": 1798578928,
   "categories": [
     {
       "id": "ai",
@@ -1482,7 +1482,7 @@
           "name": "BBC Business",
           "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
           "status": "ok",
-          "updated": 1798551469,
+          "updated": 1798578926,
           "articles": [
             {
               "title": "Discount retailer Poundstretcher on brink of administration",
@@ -1490,7 +1490,7 @@
               "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
               "image": "",
               "source": "BBC Business",
-              "published": 1798550462
+              "published": 1798561108
             },
             {
               "title": "Man who sofa surfed for two years calls for housing action",
@@ -2184,8 +2184,16 @@
           "name": "Motor1 Design",
           "url": "https://www.motor1.com/rss/category/design/",
           "status": "ok",
-          "updated": 1798325439,
+          "updated": 1798578926,
           "articles": [
+            {
+              "title": "Kia's Compact SUV Could Already Be Getting A Major Overhaul",
+              "link": "https://www.motor1.com/news/820284/kia-sportage-redesign-timing/",
+              "summary": "Reports point to July 2027 production for the sixth-generation Kia Sportage, with hybrid tech expected but U.S. launch timing still unconfirmed.",
+              "image": "https://cdn.motor1.com/images/mgl/KbgPk0/s3/2027-kia-sportage.jpg",
+              "source": "Motor1 Design",
+              "published": 1798535450
+            },
             {
               "title": "This Is The Nissan Skyline Coupe Fans Actually Want",
               "link": "https://www.motor1.com/news/819816/nissan-skyline-coupe-rendering/",
@@ -2329,14 +2337,6 @@
               "image": "https://cdn.motor1.com/images/mgl/g42jWm/s3/sc01-il-telaio-tubolare-spaceframe.jpg",
               "source": "Motor1 Design",
               "published": 1796120649
-            },
-            {
-              "title": "Jaguar Land Rover Embraces Bespoke, One-Off Models",
-              "link": "https://www.motor1.com/news/817302/jlr-bespoke-custom-car-strategy/",
-              "summary": "Range Rover's SV Bespoke studios, tablet configurators, and Sydney suite show how JLR is scaling paint, trim, and upholstery personalization.",
-              "image": "https://cdn.motor1.com/images/mgl/zx9Brq/s3/land-rover-range-rover-sv-bespoke-service.jpg",
-              "source": "Motor1 Design",
-              "published": 1796112542
             },
             {
               "title": "Gordon Murray Responds To McLaren's Lawsuit: 'We Will Robustly Defend The Claim' (Update)",
@@ -3405,7 +3405,7 @@
           "name": "designboom",
           "url": "https://www.designboom.com/feed/",
           "status": "ok",
-          "updated": 1798551470,
+          "updated": 1798578927,
           "articles": [
             {
               "title": "mikko rikala layers global news headlines with images of nature to explore time",
@@ -3430,6 +3430,14 @@
               "image": "https://www.designboom.com/wp-content/uploads/2026/12/within-designboom-700-500x400-22b08q85r418.jpg",
               "source": "designboom",
               "published": 1798531641
+            },
+            {
+              "title": "david del valle reinterprets canoe as sculptural stainless steel flower vessel at art basel paris",
+              "link": "https://www.designboom.com/design/david-del-valle-canoe-sculptural-stainless-steel-flower-vessel-holder-art-basel-paris/",
+              "summary": "canoe reinterprets the elemental archetype of the traditional riverboat through the semi-industrial stainless steel landscape of medellín.\nThe post david del valle reinterprets canoe as sculptural stainless steel flower vessel at art basel paris appeared first on designboom.",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/david-del-valle-holder-canoe-sculptural-stainless-steel-flower-vessel-designboom-700-500x400-22b08q85r496.jpg",
+              "source": "designboom",
+              "published": 1798528513
             },
             {
               "title": "TOP 10 chapter stories of 2026",
@@ -3478,14 +3486,6 @@
               "image": "https://www.designboom.com/wp-content/uploads/2026/12/faust-arquitetos-yokozuna-izakaya-traditional-japanese-izakaya-brazil-designboom-700-500x400-22b08q85r209.jpg",
               "source": "designboom",
               "published": 1798355702
-            },
-            {
-              "title": "vertical aluminum turntable by ruka studio transforms spinning records into kinetic art",
-              "link": "https://www.designboom.com/technology/vertical-aluminum-turntable-ruka-studio-records-td-1/",
-              "summary": "developed by former apple engineers, this TD-1 turntable plays vinyl vertically from a slim, machined aluminum body.\nThe post vertical aluminum turntable by ruka studio transforms spinning records into kinetic art appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/td-1-turntable-ruka-studio-designboom-05-1-500x400-22b08q85r968.jpg",
-              "source": "designboom",
-              "published": 1798320956
             }
           ]
         }
@@ -3500,8 +3500,16 @@
           "name": "CoinPost",
           "url": "https://coinpost.jp/?feed=rss2",
           "status": "ok",
-          "updated": 1798551470,
+          "updated": 1798578927,
           "articles": [
+            {
+              "title": "ビットコイン量子対策、ウォレット間の署名前データ規格に草案",
+              "link": "https://coinpost.jp/?p=754034",
+              "summary": "ビットコインの量子対策「BIP-360」に対応するウォレット規格の草案が28日に公開された。既存ソフトの検証で判明した読み取り拒否などを避けるため、署名前データの共通形式「PSBT」に専用の2項目を設ける。草案の内容と現在の段階を伝える。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798552819
+            },
             {
               "title": "ビットコインは「失われた10年」か、価格は極めて割安＝ビットワイズ幹部",
               "link": "https://coinpost.jp/?p=754016",
@@ -3519,7 +3527,7 @@
               "published": 1798549209
             },
             {
-              "title": "メタプラネット、ビットコイン還元カードを提供へ ナッジに出資",
+              "title": "メタプラネット、ビットコインが貯まるクレジットカードを提供へ",
               "link": "https://coinpost.jp/?p=754038",
               "summary": "メタプラネットがビットコイン還元型クレジットカード「METAPLANETカード」の提供予定を発表。発行元のナッジには子会社を通じて出資する。事前登録は29日に開始したが、還元率や年会費は未定。還元の仕組みと各社の役割を整理する。",
               "image": "",
@@ -3621,14 +3629,6 @@
               "image": "",
               "source": "CoinPost",
               "published": 1798435611
-            },
-            {
-              "title": "XRPの308億枚バーン提案、リップル社の同意なしで実行可能か コミュニティで賛否",
-              "link": "https://coinpost.jp/?p=753960",
-              "summary": "リップル社がエスクローで管理する約308億XRPをバーンする技術提案「EscrowBurn」が公開された。仕組みや実現の条件、シュワルツ氏の見解、資産所有権をめぐる賛否を解説する。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798434345
             }
           ]
         },
@@ -3636,8 +3636,16 @@
           "name": "Cointelegraph Japan",
           "url": "https://jp.cointelegraph.com/rss",
           "status": "ok",
-          "updated": 1798551470,
+          "updated": 1798578927,
           "articles": [
+            {
+              "title": "ビットコインは週間5.9％高、イーサとXRPも上昇 主要アルトコインの上昇率・下落率上位3銘柄は？",
+              "link": "https://cointelegraph.jp/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "クリスマスにビットコインが一時5万ドル（約813万円）を回復した週、主要アルトコインではジーキャッシュが18.5％上げた。米コインベースの資金流出からイーサリアムの耐量子化まで、先週の動きを振り返る。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798552620
+            },
             {
               "title": "暗号資産の盗難が年100億ドル突破 取引所も専用端末も被害、専門家は資産をどう分ける？",
               "link": "https://cointelegraph.jp/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3869,14 +3877,6 @@
               "image": "",
               "source": "Cointelegraph Japan",
               "published": 1798371780
-            },
-            {
-              "title": "「Grok、スーパーまで」でテスラが発進 マスク氏が紹介した運転支援、別の場面では「ナビ設定だけ」",
-              "link": "https://cointelegraph.jp/news/tesla-grok-voice-fsd-15-2-musk-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "テスラの運転支援「FSD」を声で起動した利用者が、別の行き先を告げると車は動かなかったと明かした。マスク氏の投稿は436万回以上表示された。27日朝の調査で対応版を導入していたのは約67万台のうち0.1％未満だった。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798366560
             }
           ]
         }
@@ -3891,8 +3891,32 @@
           "name": "NHK 国際",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
           "status": "ok",
-          "updated": 1798551470,
+          "updated": 1798578927,
           "articles": [
+            {
+              "title": "日本の新駐ロシア大使 北海道新聞記者の即時解放を求める",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261229de99322",
+              "summary": "新たに着任したロシア駐在の宇山大使は29日、ロシア外務省の高官と会談し、治安機関に拘束されている北海道新聞の記者の即時解放を強く求めました。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798577618
+            },
+            {
+              "title": "ラウル・カストロ氏“米軍に生け捕りにされないよう指示\"",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261230de99339",
+              "summary": "イギリスの新聞テレグラフは29日、キューバ外務省に近い情報筋の話として兄のフィデル・カストロ氏とともにキューバ革命を主導したラウル・カストロ元国家評議会議長が、アメリカ軍がキューバに侵攻した場合、生け…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798576573
+            },
+            {
+              "title": "アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261230de99350",
+              "summary": "アメリカによるキューバへの軍事攻撃をめぐり、国連の安全保障理事会で緊急会合が開かれ、アメリカの代表が攻撃は正当だと主張した一方、各国からは国際法違反だとする非難や懸念の声が相次ぎました。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798576425
+            },
             {
               "title": "アメリカとキューバ 今後の対話は不透明な情勢に",
               "link": "https://news.web.nhk/newsweb/na/nd-20261229de99268",
@@ -4404,22 +4428,6 @@
               "image": "",
               "source": "NHK 国際",
               "published": 1798070228
-            },
-            {
-              "title": "セルビア 「学生リスト」指名の元中央銀行総裁が首相候補に",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261224de96608",
-              "summary": "旧ユーゴスラビアのセルビアでは、議会選挙で勝利した学生主導の新興勢力が指名した中央銀行の元総裁を首相候補に組閣が進められることになり、新政権の発足に向けた動きが本格化しています。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798068008
-            },
-            {
-              "title": "ロシアとウクライナ「クリスマス停戦」合意が発効",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261224de96584",
-              "summary": "クリスマスにあわせたロシアとウクライナによる一時的な停戦に関する合意が発効しました。これを前にウクライナではロシアによる大規模な攻撃で少なくとも19人が死亡したと伝えられていて、合意が守られるかが焦点…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798066500
             }
           ]
         },
@@ -4427,15 +4435,15 @@
           "name": "BBC World",
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
           "status": "ok",
-          "updated": 1798551470,
+          "updated": 1798578927,
           "articles": [
             {
-              "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-              "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-              "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+              "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+              "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+              "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
               "image": "",
               "source": "BBC World",
-              "published": 1798543355
+              "published": 1798576858
             },
             {
               "title": "Why has the US struck Cuba and what do we know so far?",
@@ -4443,7 +4451,23 @@
               "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
               "image": "",
               "source": "BBC World",
-              "published": 1798521533
+              "published": 1798572398
+            },
+            {
+              "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+              "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+              "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798562673
+            },
+            {
+              "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+              "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+              "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798543355
             },
             {
               "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
@@ -4478,22 +4502,6 @@
               "published": 1798502550
             },
             {
-              "title": "Putin admits Russian cruise missile entered Finnish airspace",
-              "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-              "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798488197
-            },
-            {
-              "title": "Why has the US launched an attack on Cuba?",
-              "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
-              "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798467547
-            },
-            {
               "title": "Serbia's student-led movement declares victory in presidential election",
               "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
               "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
@@ -4526,14 +4534,6 @@
               "published": 1798378478
             },
             {
-              "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-              "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-              "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798362838
-            },
-            {
               "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
               "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
               "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
@@ -4562,8 +4562,48 @@
           "name": "AUTOMATON",
           "url": "https://automaton-media.com/feed/",
           "status": "ok",
-          "updated": 1798551470,
+          "updated": 1798578927,
           "articles": [
+            {
+              "title": "最大4人協力・サル使役サバイバルクラフト『The Survivalists』24時間限定で無料配布中、Epic Gamesストアにて。定価2570円のゲーム",
+              "link": "https://automaton-media.com/articles/newsjp/20261229-487790/",
+              "summary": "Epic Gamesストアにて12月30日、『The Survivalists』の無料配布が開始された。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798560072
+            },
+            {
+              "title": "『アークナイツ：エンドフィールド』Ver.2.0は1周年にふさわしい“特盛”。新オペレーター「ワルファリン」「ナンチー」登場、戦艦ロドスで行く白亜原の旅では「3つの新エリア」へ。予告特別番組まとめ",
+              "link": "https://automaton-media.com/articles/newsjp/20261229-487776/",
+              "summary": "HypergryphおよびGRYPHLINEは12月29日、運営中の『アークナイツ：エンドフィールド』に向けたバージョン2.0「蒼白の終焉」の詳細を発表した。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798553887
+            },
+            {
+              "title": "Nintendo Switch『デュアルオーブコレクション』正式発表、来年3月18日発売へ。「日本一ソフトウェア」が黎明期に手がけたRPG2作、令和に甦る",
+              "link": "https://automaton-media.com/articles/newsjp/20261229-487759/",
+              "summary": "メビウスは12月29日、『デュアルオーブコレクション』を2027年3月18日にNintendo Switch向けに発売すると正式に発表した。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798549926
+            },
+            {
+              "title": "新たなSteam放置RPG『TBC: Task Bar Chronicle』発表、来年1月12日配信へ。『タスクバーヒーロー』開発元の初パブリッシング作品",
+              "link": "https://automaton-media.com/articles/newsjp/20261229-487750/",
+              "summary": "Nugem Studioは12月29日、Newcore Gamesが手がける放置型RPG『TBC: Task Bar Chronicle』を発表した。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798546925
+            },
+            {
+              "title": "『VRChat』Steam版で過去最高同接「約9万人」を記録。オンラインライブに年越しイベント、“話題作”と共鳴する仮想世界",
+              "link": "https://automaton-media.com/articles/newsjp/20261229-487733/",
+              "summary": "12月26日、『VRChat』Steam版の同時接続プレイヤー数が過去最高となる約9万人を記録した。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798531701
+            },
             {
               "title": "美少女RTS『政剣マニフェスティア』Steam版、突然のアプデ再開。「サービス終了」「運営元解散」を乗り越えたゲーム",
               "link": "https://automaton-media.com/articles/newsjp/20261229-487723/",
@@ -4971,46 +5011,6 @@
               "image": "",
               "source": "AUTOMATON",
               "published": 1798159270
-            },
-            {
-              "title": "高評価ドット絵RPG『Sea of Stars』24時間限定で無料配布中、Epic Gamesストアにて。定価3380円の完全版がタダ",
-              "link": "https://automaton-media.com/articles/newsjp/20261225-487029/",
-              "summary": "Epic Gamesストアにて12月25日、『Sea of Stars: Sunset Edition』の無料配布が開始された。配布期間は12月26日午前1時まで。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798130871
-            },
-            {
-              "title": "傑作STG『雷電』初期三部作が蘇る『雷電I・II・DX COLLECTION（仮称）』発表。海外版も詰め込んだ「9バージョン」収録、便利機能なども搭載へ",
-              "link": "https://automaton-media.com/articles/newsjp/20261224-487016/",
-              "summary": "モスは12月24日、縦スクロール・シューティングゲーム『雷電I・II・DX COLLECTION（仮称）』を発表した。詳細は不明ながら、少なくともSteam向けには登場するものと思われる。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798120146
-            },
-            {
-              "title": "注目の基本プレイ無料どうぶつライフシム『WonderPaws』来年1月21日よりベータテスト開催へ。もふもふ動物たちと大都市生活、薬を飲めば自分も“ケモノ化”",
-              "link": "https://automaton-media.com/articles/newsjp/20261224-486987/",
-              "summary": "Farlight Gamesは12月24日、都市型ライフシミュレーションゲーム『WonderPaws』のクローズドベータテストを2027年1月21日より実施するとし、参加者の募集を開始した。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798113603
-            },
-            {
-              "title": "『Slay the Spire 2』、通常アセンション10で「絶対に勝てないシード」が報告される。何をしても敗北待ったなし、強制“ほぼ無強化”一本道",
-              "link": "https://automaton-media.com/articles/newsjp/20261224-486977/",
-              "summary": "『Slay the Spire 2』 のアセンション10で「絶対に勝てないシード」が発見されたとして話題になっている。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798110168
-            },
-            {
-              "title": "『白銀の城』新アプデで、「ロード演出」がキャラ画面からも撤廃。マップに続いてサクサク化進む",
-              "link": "https://automaton-media.com/articles/newsjp/20261224-486962/",
-              "summary": "Elementaは12月24日、『白銀の城』のアップデートを実施した。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798108169
             }
           ]
         },
@@ -5018,8 +5018,24 @@
           "name": "gamebiz",
           "url": "https://gamebiz.jp/feed.rss",
           "status": "ok",
-          "updated": 1798551470,
+          "updated": 1798578928,
           "articles": [
+            {
+              "title": "Radian Games、ミニチュア街づくりサンドボックス『Miniopolis』無料体験版とゲームプレイトレーラーを公開",
+              "link": "https://gamebiz.jp/news/437370",
+              "summary": "Radian Gamesは、ミニチュア街づくりサンドボックス『Miniopolis』の無料体験版と新たなゲームプレイトレーラーを公開した。PC(Steam)向けに2月5日のリリースを予定している。\n本作は、リソース管理を必要としない直感的な操作が特徴の街づくりサンドボックスゲームである。『Townscaper』や『Tiny Glade』から着想を得ており、プレイヤーは緻密な都市のジオラマを…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798555980
+            },
+            {
+              "title": "トルコ・Spektrum Games、一人称視点の皿洗いゲーム『Dish & Found』のSteamストアページを公開",
+              "link": "https://gamebiz.jp/news/437369",
+              "summary": "トルコのインディースタジオSpektrum Gamesは、一人称視点の皿洗いゲーム『Dish & Found』のSteamストアページを公開した。対応機種はPC(Steam)で、発売日は近日登場、価格は未定となっている。また、日本語を含む19言語に対応しており、無料体験版も近日公開予定だ。\n本作は、山のように積まれた食器を洗う癒やし系の一人称視点シミュレーション/インクリメンタルゲームだ。…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798554900
+            },
             {
               "title": "まんだらけ、レア物や一点ものなど商品価値を見極める専門人材の育成に注力 売上高や仕入高だけでは測らない人事評価",
               "link": "https://gamebiz.jp/news/437348",
@@ -5163,22 +5179,6 @@
               "image": "",
               "source": "gamebiz",
               "published": 1798522980
-            },
-            {
-              "title": "バンダイナムコENT、『機動戦士ガンダム バトルオペレーション2』のオンラインサービスを2027年の春ごろに終了",
-              "link": "https://gamebiz.jp/news/437349",
-              "summary": "バンダイナムコエンターテインメントは、『機動戦士ガンダム バトルオペレーション2』のオンラインサービスを2027年の春ごろに終了することを発表した。\n本作は、最大6対6チームバトルアクションゲーム。なお、オンラインサービスの提供が終了した後も、入手した機体を閲覧できる機能（MSビュー）や、機体を操作する機能（フリー演習）をプレイできる、現行アプリをベースにした無償アップデートによる…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798521780
-            },
-            {
-              "title": "【サカつく2027プレイ日記】第67節「若大将の苦悩」",
-              "link": "https://gamebiz.jp/news/437093",
-              "summary": "セガのサッカークラブ育成シミュレーションゲーム『プロサッカークラブをつくろう！2027』（サカつく2027）。\n本稿では、gamebiz編集者による『サカつく2027』のプレイ日記をお届けする。\n第67節「若大将の苦悩」\nSP選手の年俸が高騰し、総年俸に対して資金が少なくなっている9シーズン目の秦野F・ナッツ。金欠豚野郎と罵られたくはないので、今季は…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798520400
             }
           ]
         },
