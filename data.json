@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": 1798671703,
+  "updated": 1798674089,
   "categories": [
     {
       "id": "ai",
@@ -11,8 +11,24 @@
           "name": "ITmedia AI＋",
           "url": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
           "status": "ok",
-          "updated": 1798595799,
+          "updated": 1798674086,
           "articles": [
+            {
+              "title": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
+              "link": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
+              "summary": "「ChatGPT」の登場によって一気に普及した生成AI。その発展の裏には、技術的な成果が多数隠れている。なぜ“人間のように”テキストを出力できるのか。その秘密を解説します。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798671600
+            },
+            {
+              "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
+              "link": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
+              "summary": "一口に「生成AI」と言っても、その内側には「モデル」「ハーネス」「アプリ」という3つのレイヤーに分かれています。それぞれどのような役割なのでしょうか。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798671600
+            },
             {
               "title": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
               "link": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
@@ -156,22 +172,6 @@
               "image": "",
               "source": "ITmedia AI＋",
               "published": 1798421215
-            },
-            {
-              "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
-              "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
-              "summary": "2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798412400
-            },
-            {
-              "title": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
-              "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
-              "summary": "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ。日立製作所は重要インフラをどう守ろうとしているのか。Sakana AIとの提携の狙いと併せて紹介する。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798412400
             }
           ]
         },
@@ -834,8 +834,16 @@
           "name": "NHK 経済",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat5.xml",
           "status": "ok",
-          "updated": 1798671701,
+          "updated": 1798674086,
           "articles": [
+            {
+              "title": "FRBが12月会合の議事録公表 ほぼ全員“追加利上げ必要”",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261231de99594",
+              "summary": "アメリカのFRB＝連邦準備制度理事会は12月上旬に開いた会合の議事録を公表し、ほぼすべての参加者が、経済が基本的な見通しに沿って推移した場合はさらなる利上げが適切になるという認識を示していたことが分か…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798671988
+            },
             {
               "title": "三井住友銀行 インドの大手銀行を子会社化へ 1兆円規模",
               "link": "https://news.web.nhk/newsweb/na/nd-20261230de99549",
@@ -2758,16 +2766,8 @@
           "name": "Motor1 Technology",
           "url": "https://www.motor1.com/rss/category/technology/",
           "status": "ok",
-          "updated": 1798671701,
+          "updated": 1798674086,
           "articles": [
-            {
-              "title": "Renault Rules Out Range Extenders For Its Smallest EVs",
-              "link": "https://www.motor1.com/news/820407/renault-range-extender-plans-small/",
-              "summary": "Renault CEO Fabrice Cambolive links range-extender tech to larger European EVs, keeping the Renault 4, Renault 5 and Twingo battery-only for city use.",
-              "image": "",
-              "source": "Motor1 Technology",
-              "published": 1798657200
-            },
             {
               "title": "The Quietest Car Tested In 2026 Wasn't An EV",
               "link": "https://www.motor1.com/news/820319/lexus-es-350h-quietest-2026/",
@@ -2919,6 +2919,14 @@
               "image": "",
               "source": "Motor1 Technology",
               "published": 1796199031
+            },
+            {
+              "title": "Volvo Says Humanoid Robots Will Work Alongside Line Workers",
+              "link": "https://www.motor1.com/news/816994/volvo-humanoid-robots-ghent-factory/",
+              "summary": "AEON robots from Hexagon learn fixture placement in Volvo's Ghent plant before a wider pilot planned for the first half of 2027.",
+              "image": "",
+              "source": "Motor1 Technology",
+              "published": 1795772129
             }
           ]
         }
@@ -3436,8 +3444,16 @@
           "name": "Cointelegraph Japan",
           "url": "https://jp.cointelegraph.com/rss",
           "status": "ok",
-          "updated": 1798671701,
+          "updated": 1798674087,
           "articles": [
+            {
+              "title": "コインベース、クリスマスの被害は約8750万ドル 「少額」としていた自己資金の損失を公表",
+              "link": "https://cointelegraph.jp/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "米コインベースが12月25日の不正入金による損失を公表した。54口座で298回の不正な入金が試みられ、同社が失ったのは9月末の現金・現金同等物の約1％に上る。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798672860
+            },
             {
               "title": "ストラテジー、1株当たりのビットコイン保有量が5％減 4週間で2500枚買い増したのになぜ？",
               "link": "https://cointelegraph.jp/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3669,14 +3685,6 @@
               "image": "",
               "source": "Cointelegraph Japan",
               "published": 1798517460
-            },
-            {
-              "title": "金は年初来17％安、ビットコインは43％超下落 金連動トークン2銘柄の時価総額は27％増",
-              "link": "https://cointelegraph.jp/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "金は2013年以来の年間下落率となる見通しで、ビットコインも2年連続のマイナスに近づく。一方、テザーゴールドとパックスゴールドの時価総額は計約7000億円に膨らんだ。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798514040
             }
           ]
         }
@@ -3691,8 +3699,16 @@
           "name": "NHK 国際",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
           "status": "ok",
-          "updated": 1798671701,
+          "updated": 1798674087,
           "articles": [
+            {
+              "title": "FRBが12月会合の議事録公表 ほぼ全員“追加利上げ必要”",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261231de99594",
+              "summary": "アメリカのFRB＝連邦準備制度理事会は12月上旬に開いた会合の議事録を公表し、ほぼすべての参加者が、経済が基本的な見通しに沿って推移した場合はさらなる利上げが適切になるという認識を示していたことが分か…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798671988
+            },
             {
               "title": "ロシア ウクライナ 年末年始停戦合意発効も予断許さず",
               "link": "https://news.web.nhk/newsweb/na/nd-20261231de99566",
