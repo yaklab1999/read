@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": 1798578928,
+  "updated": 1798595802,
   "categories": [
     {
       "id": "ai",
@@ -11,8 +11,72 @@
           "name": "ITmedia AI＋",
           "url": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
           "status": "ok",
-          "updated": 1798519213,
+          "updated": 1798595799,
           "articles": [
+            {
+              "title": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+              "link": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+              "summary": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798588820
+            },
+            {
+              "title": "【2027年の技術トレンド10選】 半導体、防衛、宇宙……日本の勝機は？ OpenAIに出資した米投資家が解説",
+              "link": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
+              "summary": "2026年は「AI」が大きな話題となった。2027年は、どのようなテクノロジーが注目されるのか。OpenAIやSpaceXに出資してきた米投資家が「10のキーワード」を解説する。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798585200
+            },
+            {
+              "title": "ロボットが“空気”を読む!? 富士通が描く「空間を理解するフィジカルAI」の正体",
+              "link": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html",
+              "summary": "AIをロボットや車両などに組み込み、現実世界で動かすフィジカルAIへの関心が急速に高まっている。富士通の時田隆仁社長は「ロボットが人に応じて振る舞う技術を、あらゆる産業に展開することが重要」と話す。フィジカルAIが直面する本質的な課題と、富士通が描く展望を見ていく。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798585200
+            },
+            {
+              "title": "半導体でかせぐ企業たち ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
+              "link": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
+              "summary": "AIブームを商機と捉える半導体企業たち。一方で、供給不足やデータセンター投資の減速論など警戒感も広がっている。東京エレクトロン、富士通、JSRなど半導体関連企業は、ビジネス戦略をどうねっているのか。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798585200
+            },
+            {
+              "title": "結局、「M365 Copilot」は元が取れるのか？ 2026年によく読まれた「大企業のAI活用」記事10本【年間ランキング】",
+              "link": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news010.html",
+              "summary": "生成AIの費用対効果をどのように説明し、AIエージェントに何を任せるのか――。「ITmedia エンタープライズ」で2026年によく読まれた大企業のAI活用の記事トップ10から、AIを前提として業務プロセスや組織の在り方を見直す企業の動きを振り返ります。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798585200
+            },
+            {
+              "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+              "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+              "summary": "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとしている。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798583371
+            },
+            {
+              "title": "AIに任せた業務を誰が監視する？ 企業セキュリティの新たな問題",
+              "link": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004446/",
+              "summary": "AIエージェントが支払いや設定変更まで実行するようになると、企業はその判断や操作をどう管理すればいいのか。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798581600
+            },
+            {
+              "title": "危うい生成AIの「使い放題」 DMMが115モデルのコストと情報を一元管理",
+              "link": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004447/",
+              "summary": "生成AIの利用が部署やプロジェクト単位で広がる一方、利用料の内訳や業務データの送信先を把握しきれない企業もある。DMMは115モデルに対応する共通ゲートウェイにガードレール機能を追加し、費用管理と情報統制を支援する。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798581600
+            },
             {
               "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
               "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
@@ -102,76 +166,12 @@
               "published": 1798412400
             },
             {
-              "title": "年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】",
-              "link": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/",
-              "summary": "2026年にITmedia AI＋で取り上げた記事の中から、企業・団体が無料で公開したAI関連の資料や動画など12点を紹介する。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798412400
-            },
-            {
               "title": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
               "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
               "summary": "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ。日立製作所は重要インフラをどう守ろうとしているのか。Sakana AIとの提携の狙いと併せて紹介する。",
               "image": "",
               "source": "ITmedia AI＋",
               "published": 1798412400
-            },
-            {
-              "title": "九州電力、1.6万人が使うM365管理を自動化 作業時間を75％削減した手法は？",
-              "link": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html",
-              "summary": "Microsoft 365の利用拡大に伴い、申請や台帳管理の負荷が増していた九州電力。約1万6000人が使う環境の管理を自動化し、利用申請への対応にかかる管理者の作業時間を月80時間から20時間に減らした。どの作業を、どのように自動化したのか。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798412400
-            },
-            {
-              "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
-              "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
-              "summary": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798412336
-            },
-            {
-              "title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
-              "link": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/",
-              "summary": "ChatGPTの会議文字起こしやClaude Enterpriseの設定変更、Microsoft Copilotへの新モデル追加など、情シスやIT担当者が押さえるべき2026年12月18?24日のニュースをピックアップ。重要度順に要点を整理する。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798408800
-            },
-            {
-              "title": "管理工数75％減 九州電力、Microsoft 365の“管理疲れ”にどう対処？",
-              "link": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004431/",
-              "summary": "Microsoft 365の利用拡大に伴い、TeamsやSharePointの申請、承認、アクセス権管理に追われるIT管理者。九州電力もExcelによる台帳管理や手作業に課題を抱えていた。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798408800
-            },
-            {
-              "title": "ふるさと納税も「サイト離れ」に備える 電算がMCP対応を進めた理由",
-              "link": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/",
-              "summary": "後納型ふるさと納税サービス「あとふる」を手掛ける電算は、MCPに対応し、外部のAIアシスタントから機能を呼び出せるようにした。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798408800
-            },
-            {
-              "title": "キリンビール、“SQL頼み”の購買分析を転換 商談中にAIが答える仕組みへ",
-              "link": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004434/",
-              "summary": "データはあっても、商談中に使えなければ提案には生かしにくい。キリンビールは、専門担当者への分析依頼に頼っていた営業現場を変え、AIを使った即時分析を可能にした。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798408800
-            },
-            {
-              "title": "電通、2万2600人の問い合わせ先をTeamsに集約 「窓口一本化」だけではない運用とは",
-              "link": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004435/",
-              "summary": "社内問い合わせの窓口が部門ごとに分かれていると、従業員は相談先を探すだけでも手間がかかる。電通グループは約2万2600人の問い合わせ先をMicrosoft Teamsに集約した。いわゆる“窓口一元化”とは何が違うのか。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798408800
             }
           ]
         },
@@ -1482,8 +1482,16 @@
           "name": "BBC Business",
           "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
           "status": "ok",
-          "updated": 1798578926,
+          "updated": 1798595798,
           "articles": [
+            {
+              "title": "Google says cutting-edge AI code stolen in Christmas hack",
+              "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+              "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+              "image": "",
+              "source": "BBC Business",
+              "published": 1798593661
+            },
             {
               "title": "Discount retailer Poundstretcher on brink of administration",
               "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
@@ -1723,14 +1731,6 @@
               "image": "",
               "source": "BBC Business",
               "published": 1797935569
-            },
-            {
-              "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-              "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
-              "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1797924497
             },
             {
               "title": "'They could end up being your boss': The risks and rewards of workplace romances",
@@ -2184,8 +2184,16 @@
           "name": "Motor1 Design",
           "url": "https://www.motor1.com/rss/category/design/",
           "status": "ok",
-          "updated": 1798578926,
+          "updated": 1798595798,
           "articles": [
+            {
+              "title": "Americans Have Officially Given Up On Colorful Cars",
+              "link": "https://www.motor1.com/news/820349/most-popular-car-colors-2026/",
+              "summary": "A new study shows that black, gray, white, and silver accounted for 80.5 percent of new-car sales in 2026.",
+              "image": "https://cdn.motor1.com/images/mgl/eozByV/s3/gmc-yukon.jpg",
+              "source": "Motor1 Design",
+              "published": 1798559866
+            },
             {
               "title": "Kia's Compact SUV Could Already Be Getting A Major Overhaul",
               "link": "https://www.motor1.com/news/820284/kia-sportage-redesign-timing/",
@@ -2331,14 +2339,6 @@
               "published": 1796203291
             },
             {
-              "title": "This Chinese Sports Car Has A Race-Inspired Chassis Built In Italy",
-              "link": "https://www.motor1.com/news/817321/sc01-spaceframe-chassis-features/",
-              "summary": "SC01 uses a chrome-molybdenum steel tubular frame, produced in limited series by FIPA Europe in the Marche plant",
-              "image": "https://cdn.motor1.com/images/mgl/g42jWm/s3/sc01-il-telaio-tubolare-spaceframe.jpg",
-              "source": "Motor1 Design",
-              "published": 1796120649
-            },
-            {
               "title": "Gordon Murray Responds To McLaren's Lawsuit: 'We Will Robustly Defend The Claim' (Update)",
               "link": "https://www.motor1.com/news/817126/mclaren-sues-gordon-murray-over-stolen-designs/",
               "summary": "McLaren claims the GMA S1 looks a little too much like the iconic F1. But Gordon Murray Automotive responds.",
@@ -2359,8 +2359,16 @@
           "name": "Car Watch",
           "url": "https://car.watch.impress.co.jp/data/rss/1.0/car/feed.rdf",
           "status": "ok",
-          "updated": 1798519213,
+          "updated": 1798595799,
           "articles": [
+            {
+              "title": "「ロードスター」新グレード「PS」初試乗 マツダがコツコツと磨き上げてきたピュアスポーツの進化とは？",
+              "link": "https://car.watch.impress.co.jp/docs/news/impression/2168450.html",
+              "summary": "登場からおよそ11年。マツダのロードスターがまたしても改良を行なった。スポーツカーが時代に取り残されないように走りを磨き続ける姿は度々見ているが、今回のロードスターは法規対応が主な目的だ。けれども、法規対応するのであれば走りも磨いてしまおうというのがロードスター流だ。",
+              "image": "",
+              "source": "Car Watch",
+              "published": 1798581900
+            },
             {
               "title": "新型「エルグランド」で500kmのロングドライブ プロパイロット2.0など高速巡航時の見どころは満載",
               "link": "https://car.watch.impress.co.jp/docs/news/impression/2168414.html",
@@ -2512,22 +2520,6 @@
               "image": "",
               "source": "Car Watch",
               "published": 1798168033
-            },
-            {
-              "title": "IPF、ジムニーシリーズ向け「LEDヘッドランプバルブセット」「LEDデュアルカラーフォグランプバルブ」「LEDバックランプバルブ」",
-              "link": "https://car.watch.impress.co.jp/docs/news/2167801.html",
-              "summary": "IPFは12月17日、ジムニーの純正ハロゲンバルブおよび白熱球をLEDバルブに交換できる新製品3種類を発売した。価格は「LEDヘッドランプバルブセット for ジムニー（品番：EXJ-15）」が1万9250円、「LEDデュアルカラーフォグランプバルブ for ジムニー（品番：EXJ-16）」が2万900円、「LEDバックランプバルブ for ジムニー（品番：EXJ-17）」が7920円。",
-              "image": "",
-              "source": "Car Watch",
-              "published": 1798167772
-            },
-            {
-              "title": "スズキ、新型「バーグマンストリート125」説明会 デザイン、パフォーマンス、ユーティリティ、開発陣5名が進化ポイントを語る",
-              "link": "https://car.watch.impress.co.jp/docs/news/2165744.html",
-              "summary": "スズキは12月25日、125ccクラスの新型スクーター「バーグマンストリート125」（型式：8BJ-ES11B）を発表した。価格は34万8700円。ボディカラーは「パールグレイスホワイト（Q1S）」「マットブラックメタリックNo.2（YKV）」「マットステラブルーメタリック（YUA）」の3色を設定している。",
-              "image": "",
-              "source": "Car Watch",
-              "published": 1798167600
             }
           ]
         },
@@ -2958,16 +2950,8 @@
           "name": "Motor1 Technology",
           "url": "https://www.motor1.com/rss/category/technology/",
           "status": "ok",
-          "updated": 1798551469,
+          "updated": 1798595798,
           "articles": [
-            {
-              "title": "The Quietest Car Tested In 2026 Isn't An EV",
-              "link": "https://www.motor1.com/news/820319/lexus-es-350h-quietest-2026/",
-              "summary": "Edmunds' highway noise test shows the Lexus ES 350h out-quieting Polestar, BMW, Mercedes-Benz, Genesis, and Audi at a steady 70 mph.",
-              "image": "",
-              "source": "Motor1 Technology",
-              "published": 1798549200
-            },
             {
               "title": "Feds May Let Cars Hit Pedestrians During Emergency Braking Tests",
               "link": "https://www.motor1.com/news/819986/nhtsa-pedestrian-aeb-contact-rules/",
@@ -3119,6 +3103,14 @@
               "image": "",
               "source": "Motor1 Technology",
               "published": 1795772129
+            },
+            {
+              "title": "BMW Expands Over-The-Air Updates To 16 Million Vehicles Across 88 Countries",
+              "link": "https://www.motor1.com/news/816947/bmw-ota-update-vehicles-worldwide/",
+              "summary": "December's BMW Software Update 11/2026.3 adds 24 features across driver assistance, navigation, charging, infotainment and comfort, depending on platform and market.",
+              "image": "",
+              "source": "Motor1 Technology",
+              "published": 1795762096
             }
           ]
         }
@@ -3405,13 +3397,21 @@
           "name": "designboom",
           "url": "https://www.designboom.com/feed/",
           "status": "ok",
-          "updated": 1798578927,
+          "updated": 1798595799,
           "articles": [
+            {
+              "title": "TOP 10: 2026’s most innovative homes under 65 sqm",
+              "link": "https://www.designboom.com/architecture/top-10-homes-under-65-sqm-of-2026/",
+              "summary": "from compact urban apartments to secluded cabins, we revisit ten small homes that make every square meter count.\nThe post TOP 10: 2026’s most innovative homes under 65 sqm appeared first on designboom.",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-the-most-inventive-homes-under-50-sqm-of-2026-designboom-1-copy-2-1-500x400-22b08q85r071.jpg",
+              "source": "designboom",
+              "published": 1798579520
+            },
             {
               "title": "mikko rikala layers global news headlines with images of nature to explore time",
               "link": "https://www.designboom.com/art/mikko-rikala-global-news-headlines-images-nature-time/",
               "summary": "the finnish artist combines delayed newspapers with photographs of natural phenomena to reconsider how we perceive the passing of time.\nThe post mikko rikala layers global news headlines with images of nature to explore time appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/mikko-rikala-global-news-headlines-images-nature-time-designboom-700-500x400-22b08q85r257.jpg",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/mikko-rikala-global-news-headlines-images-nature-time-designboom-700-500x400-22b08q85r890.jpg",
               "source": "designboom",
               "published": 1798542342
             },
@@ -3478,14 +3478,6 @@
               "image": "https://www.designboom.com/wp-content/uploads/2026/12/architecture-teaches-bow-kneel-ceremony-altar-appetite-tea-house-designboom-700-1-500x400-22b08q85r458.jpg",
               "source": "designboom",
               "published": 1798407353
-            },
-            {
-              "title": "layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil",
-              "link": "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos/",
-              "summary": "a contemporary reinterpretation of the japanese izakaya, where overlapping ceramic roof tiles, layered fabrics and expressive timber joinery draw inspiration from traditional samurai attire and japanese craftsmanship.\nThe post layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/faust-arquitetos-yokozuna-izakaya-traditional-japanese-izakaya-brazil-designboom-700-500x400-22b08q85r209.jpg",
-              "source": "designboom",
-              "published": 1798355702
             }
           ]
         }
@@ -3500,8 +3492,16 @@
           "name": "CoinPost",
           "url": "https://coinpost.jp/?feed=rss2",
           "status": "ok",
-          "updated": 1798578927,
+          "updated": 1798595800,
           "articles": [
+            {
+              "title": "2027年のビットコイン価格、6〜9万ドルで推移と予想＝コインシェアーズ",
+              "link": "https://coinpost.jp/?p=750466",
+              "summary": "コインシェアーズが2027年の仮想通貨市場展望レポートを発表。ビットコインの価格予想や、資産トークン化が投資家に与えるリターン、クラリティー法案などについて見解を示した。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798588807
+            },
             {
               "title": "ビットコイン量子対策、ウォレット間の署名前データ規格に草案",
               "link": "https://coinpost.jp/?p=754034",
@@ -3621,14 +3621,6 @@
               "image": "",
               "source": "CoinPost",
               "published": 1798437607
-            },
-            {
-              "title": "マイナウォレット、富士通Japanと自治体のオンチェーン給付を検討",
-              "link": "https://coinpost.jp/?p=753966",
-              "summary": "マイナウォレットと富士通Japanが、自治体の給付業務の効率化に向けた協業検討の覚書を締結した。マイナンバーカードで本人確認するウォレットと住民記録システムをつなぎ、オンチェーンで給付金を受け取る仕組みの実現性を探る。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798435611
             }
           ]
         },
@@ -3636,8 +3628,48 @@
           "name": "Cointelegraph Japan",
           "url": "https://jp.cointelegraph.com/rss",
           "status": "ok",
-          "updated": 1798578927,
+          "updated": 1798595799,
           "articles": [
+            {
+              "title": "コインベースへの攻撃は66分、準備は約19カ月か BitOKが追った340回のテスト",
+              "link": "https://cointelegraph.jp/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "クリスマスに米コインベースの自己資金が流出した事件で、ブロックチェーン分析会社BitOKが攻撃者の動きを2025年5月までさかのぼった。被害額を巡っては同社の推計と取引所の説明に隔たりがある。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798594680
+            },
+            {
+              "title": "米ビットコイン現物ETF、3営業日で4億4940万ドル純流入 年初来ではなお74億ドルの流出超",
+              "link": "https://cointelegraph.jp/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "クリスマスを挟んで米ビットコイン現物ETFに買いが戻った。12月28日時点で年内の取引は残り3日。2024年の取引開始以来、初めて年間で純流出となる可能性が高い。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798591560
+            },
+            {
+              "title": "ビットコイン、安値から一時25％反発 「実現時価総額」は1カ月で6.6％減、なぜ逆に動く？",
+              "link": "https://cointelegraph.jp/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "ビットコインが高値で買った人の手を離れ、安値で次の持ち主に渡っている。グラスノードによると、実現時価総額の月間減少率は少なくとも2020年以降で最大だった。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798585980
+            },
+            {
+              "title": "Gemini 4のコード流出、Claudeは端末情報の収集を停止 チャット履歴への影響を2社の発表で検証",
+              "link": "https://cointelegraph.jp/news/gemini-4-code-theft-claude-device-test-chat-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "グーグルが試験環境への侵入を公表した一方、アンソロピックは不正利用を調べる自社のテストを停止した。会社のパソコンで個人用のClaudeを使っていた人も、調査対象に含まれた可能性がある。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798583880
+            },
+            {
+              "title": "メタプラネット、ビットコイン還元カードの事前登録開始 ナッジとVisaブランドで発行へ",
+              "link": "https://cointelegraph.jp/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "日々の買い物でビットコインが貯まる「メタプラネットカード」。事前登録者には申し込みの開始を優先的に案内する。還元率や上限は後日公表する。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798581840
+            },
             {
               "title": "ビットコインは週間5.9％高、イーサとXRPも上昇 主要アルトコインの上昇率・下落率上位3銘柄は？",
               "link": "https://cointelegraph.jp/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3837,46 +3869,6 @@
               "image": "",
               "source": "Cointelegraph Japan",
               "published": 1798433760
-            },
-            {
-              "title": "米ステーブルコイン規制、償還処理は原則2営業日以内 来年1月の新法施行で何が変わるのか",
-              "link": "https://cointelegraph.jp/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "米通貨監督庁は所管する決済用ステーブルコインの発行者に、発行残高と同額以上の準備資産を求める。一方、暗号資産全体の規制を巡る法案は上院で足踏みしたまま、上下両院の主導権が民主党に移る。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798427580
-            },
-            {
-              "title": "XRPとイーサリアム、韓国で売買代金が逆転 アップビットで12月に入って2度目",
-              "link": "https://cointelegraph.jp/markets/xrp-ether-won-turnover-reversal-upbit-december-27?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "韓国のアップビットで27日、イーサリアムのウォン建て売買代金がXRPを約45億ウォン上回った。昼まで先行していたXRPが、午後に入って追い抜かれた。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798421520
-            },
-            {
-              "title": "ビットコイン、800万円以上で引けた5分足は176本 5万ドル以上は海外3市場で各2本だけ",
-              "link": "https://cointelegraph.jp/markets/bitcoin-yen-8-million-dollar-50000-five-minute-closes-dec-27?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "27日のビットコイン相場は、円建てとドル建てで節目の見え方が分かれた。5万ドルに相当する水準まで円建ての基準を引き上げると、差は一気に縮まった。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798414860
-            },
-            {
-              "title": "米政府のビットコイン、10月から約1万8000枚減 戦略準備金は売却禁止、なぜウォレット残高は減るのか",
-              "link": "https://cointelegraph.jp/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "米政府にひも付くウォレットの残高は10月初めの約32万5000BTCから12月16日には約30万6760BTCに減った。押収したビットコインのうち、米政府が自由に保有を続けられるのはどれだけか。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798409160
-            },
-            {
-              "title": "ビットコインが年初来43％安の裏でジーキャッシュは58％高 9月の高値からは半値に",
-              "link": "https://cointelegraph.jp/markets/zcash-58-percent-gain-bitcoin-43-percent-decline-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "ジーキャッシュは昨年末から約6割上昇しながら、9月のピークからは約5割下落している。12月にも直近1週間で2割上がったのに、月初からの下げを埋めきれていない。値動きの分かれ目はどこだったのか。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798371780
             }
           ]
         }
@@ -3891,23 +3883,31 @@
           "name": "NHK 国際",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
           "status": "ok",
-          "updated": 1798578927,
+          "updated": 1798595799,
           "articles": [
             {
-              "title": "日本の新駐ロシア大使 北海道新聞記者の即時解放を求める",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261229de99322",
-              "summary": "新たに着任したロシア駐在の宇山大使は29日、ロシア外務省の高官と会談し、治安機関に拘束されている北海道新聞の記者の即時解放を強く求めました。",
+              "title": "ウクライナ軍「2027年はクリミアのロシア軍を徹底的に弱体化」",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261230de99398",
+              "summary": "ウクライナ軍の主力となっている無人機部隊の司令官が会見を開き、来年の主要な作戦目標として、ロシアが軍事拠点化を進めてきたウクライナ南部のクリミア半島をあげました。",
               "image": "",
               "source": "NHK 国際",
-              "published": 1798577618
+              "published": 1798593215
             },
             {
-              "title": "ラウル・カストロ氏“米軍に生け捕りにされないよう指示\"",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261230de99339",
-              "summary": "イギリスの新聞テレグラフは29日、キューバ外務省に近い情報筋の話として兄のフィデル・カストロ氏とともにキューバ革命を主導したラウル・カストロ元国家評議会議長が、アメリカ軍がキューバに侵攻した場合、生け…",
+              "title": "ガザ地区の死者 7万5000人超 冬の雨期で人道状況が悪化",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261230de99381",
+              "summary": "パレスチナのガザ地区では、停戦合意のあともイスラエル軍の攻撃で死者が増え続け、2023年の戦闘開始以降の死者が7万5000人を超えたと現地当局が発表しました。ガザ地区は冬の雨期に入り、幼い子どもが寒さ…",
               "image": "",
               "source": "NHK 国際",
-              "published": 1798576573
+              "published": 1798591860
+            },
+            {
+              "title": "「ロシアがNATOの結束を乱そうとしている」 ポーランド首相",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261230de99386",
+              "summary": "NATO＝北大西洋条約機構の加盟国でロシアの無人機やミサイルの侵入が相次いでいる問題で、ポーランドの首相は、ロシアが相手国によって対応に差をつけることでNATOの結束を乱そうとしていると非難しました。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798591320
             },
             {
               "title": "アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ",
@@ -3915,7 +3915,23 @@
               "summary": "アメリカによるキューバへの軍事攻撃をめぐり、国連の安全保障理事会で緊急会合が開かれ、アメリカの代表が攻撃は正当だと主張した一方、各国からは国際法違反だとする非難や懸念の声が相次ぎました。",
               "image": "",
               "source": "NHK 国際",
-              "published": 1798576425
+              "published": 1798590241
+            },
+            {
+              "title": "日本の新駐ロシア大使 北海道新聞記者の即時解放を求める",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261229de99322",
+              "summary": "新たに着任したロシア駐在の宇山大使は29日、ロシア外務省の高官と会談し、治安機関に拘束されている北海道新聞の記者の即時解放を強く求めました。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798577580
+            },
+            {
+              "title": "ラウル・カストロ氏“米軍に生け捕りにされないよう指示”",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261230de99339",
+              "summary": "イギリスの新聞テレグラフは29日、キューバ外務省に近い情報筋の話として兄のフィデル・カストロ氏とともにキューバ革命を主導したラウル・カストロ元国家評議会議長が、アメリカ軍がキューバに侵攻した場合、生け…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798576560
             },
             {
               "title": "アメリカとキューバ 今後の対話は不透明な情勢に",
@@ -4412,22 +4428,6 @@
               "image": "",
               "source": "NHK 国際",
               "published": 1798092060
-            },
-            {
-              "title": "ロシア拘束の北海道新聞記者と3回目の領事面会 健康に問題なし",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261224de96588",
-              "summary": "ロシアにある日本大使館は、治安機関に拘束されている北海道新聞の記者との3回目の「領事面会」を行い、健康状態に問題がないことを確認したと明らかにし、引き続きロシア側に即時解放などを働きかけていくとしてい…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798082253
-            },
-            {
-              "title": "ロシアと北朝鮮の軍事協力の記念碑完成 連携どこまで進むか",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261224de96612",
-              "summary": "ロシア西部のクルスク州で、越境攻撃を行ったウクライナ軍との戦闘に参加したロシア軍と北朝鮮軍の兵士たちをたたえる記念碑の除幕式が行われ、ロシアのベロウソフ国防相は、北朝鮮との軍事面での関係強化の意義を強…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798070228
             }
           ]
         },
@@ -4435,7 +4435,7 @@
           "name": "BBC World",
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
           "status": "ok",
-          "updated": 1798578927,
+          "updated": 1798595799,
           "articles": [
             {
               "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
@@ -4443,7 +4443,15 @@
               "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
               "image": "",
               "source": "BBC World",
-              "published": 1798576858
+              "published": 1798593688
+            },
+            {
+              "title": "Google says cutting-edge AI code stolen in Christmas hack",
+              "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+              "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798593661
             },
             {
               "title": "Why has the US struck Cuba and what do we know so far?",
@@ -4532,22 +4540,6 @@
               "image": "",
               "source": "BBC World",
               "published": 1798378478
-            },
-            {
-              "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-              "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-              "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798360391
-            },
-            {
-              "title": "Korean food is having a global moment - but is struggling at home",
-              "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-              "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798326352
             }
           ]
         }
@@ -5018,8 +5010,40 @@
           "name": "gamebiz",
           "url": "https://gamebiz.jp/feed.rss",
           "status": "ok",
-          "updated": 1798578928,
+          "updated": 1798595800,
           "articles": [
+            {
+              "title": "【株式】monoAIが3日続伸…一時300円台乗せも フィジカルAI関連での物色の動きが続く",
+              "link": "https://gamebiz.jp/news/437374",
+              "summary": "monoAI technology<5240>が3日続伸し、一時300円台に乗せるなど高値更新基調が続く展開となった。\n子会社のmonoAI Roboticsが特別養護老人ホーム「六甲の館」で介護分野へのロボット導入実証実験を開始するなど、フィジカルAI事業での動きが具体化していることが引き続き市場の評価材料となっているもようだ。\n■関連記事\nmonoAI technolo…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798593180
+            },
+            {
+              "title": "GRYPH FRONTIER、『アークナイツ:エンドフィールド』大規模リニューアルバージョン「蒼白の終焉」の詳細を公開",
+              "link": "https://gamebiz.jp/news/437371",
+              "summary": "GRYPH FRONTIERは、2026年12月29日、3Dリアルタイム戦略RPG『アークナイツ:エンドフィールド』の予告特別番組を配信し、大規模リニューアルバージョン「蒼白の終焉」の詳細を公開した。新たなメインストーリーの舞台となる「白亜原」や巨大陸上艦「ロドス」などの新マップ、新★6オペレーター「ワルファリン」「ナンチー」の登場に加え、2027年1月22日に迎えるサービス開始1周年を記念…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798592400
+            },
+            {
+              "title": "ゲーム・エンタメ業界の2026年を総括 業績の明暗に加え、M&Aや事業再編、暗号資産事業の見直しなど各社の動きを振り返る",
+              "link": "https://gamebiz.jp/news/437373",
+              "summary": "2026年のゲーム・エンターテインメント業界では、企業ごとの業績に明暗が分かれる一方、事業構造や成長戦略にも変化が見られた。ゲーム事業では、新作タイトルの販売に加え、既存タイトルや過去作の継続的な収益貢献が改めて重要性を増した。また、M&Aによる事業領域の拡張やゲームIPを起点としたエンタメ事業の拡大など、ゲームの枠を超えた成長を目指す動きも広がっている。\n一方、新たな収益源として…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798592400
+            },
+            {
+              "title": "GrandSoft、『忍者と極道 沸闘戦祭』のサービスを2027年3月1日をもって終了",
+              "link": "https://gamebiz.jp/news/437372",
+              "summary": "GrandSoftは、『忍者と極道 沸闘戦祭（ブッコロフェスタ）』のサービスを2027年3月1日18時をもって終了することを発表した。\n本作は、TVアニメ「忍者と極道」を題材とし、両者の戦争が激化する“忍者”と“極道”の運命が交錯する様を描いたRPG。2025年12月27日よりサービスを開始しており、サービス開始から約1年2ヵ月でのサービス終了となる。\n© 近藤信輔・講談社／「忍…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798590540
+            },
             {
               "title": "Radian Games、ミニチュア街づくりサンドボックス『Miniopolis』無料体験版とゲームプレイトレーラーを公開",
               "link": "https://gamebiz.jp/news/437370",
@@ -5147,38 +5171,6 @@
               "image": "",
               "source": "gamebiz",
               "published": 1798526160
-            },
-            {
-              "title": "バンダイナムコFW、「サンライズ」の50周年記念特番「跳べ飛べ翔べ サンライズ！スペシャル」を2027年2月1日20時より配信",
-              "link": "https://gamebiz.jp/news/437355",
-              "summary": "バンダイナムコフィルムワークスは、自社制作スタジオ「SUNRISE Studios（サンライズスタジオ）」が制作するアニメーションを中心とした作品ブランド「サンライズ」の50周年記念特番「跳べ飛べ翔べ サンライズ！スペシャル」を2027年2月1日20時より配信することを発表した。\n本番組では、アニメーションスタジオ「サンライズ」の誕生秘話から最新作の情報まで、50年にわたり受け継が…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798526100
-            },
-            {
-              "title": "Gino、魔法少女ｘローグライトアクションRPG『Bless You Again』を2027年1月26日に発売決定",
-              "link": "https://gamebiz.jp/news/437354",
-              "summary": "Ginoは、開発中の3DアクションRPG『Bless You Again(ブレスユーアゲイン)』を2027年1月26日にPC(Steam)で発売すると発表した。価格は2,200円(税込)で、発売記念として期間限定の10%オフセール(1,980円)を実施する。あわせて新しいトレーラーも公開した。当初2026年内の発売を予定していたが、より完成度を高めて届けるため発売日を変更している。対応言語は…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798525440
-            },
-            {
-              "title": "日本の個人開発者bluegill77、運転士と車掌を体験できる鉄道シミュレーター『Hibiki Line(響本線)』を配信中",
-              "link": "https://gamebiz.jp/news/437352",
-              "summary": "日本の個人開発者bluegill77は、鉄道シミュレーター『Hibiki Line(響本線)』をiOSおよびAppleシリコン搭載Mac向けに2026年12月3日にリリースした。続く2026年12月12日にはAndroid(Google Play)向けの正式版も配信を開始している。価格は基本プレイ無料で、第1話から第3話までを無料でプレイでき、第4話から第6話および車掌モードはアプリ内課金で…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798524780
-            },
-            {
-              "title": "The Rookie Lab、『ザ・エージェント|野球エージェンシータイクーン』の日本語FA交渉体験版をリリース",
-              "link": "https://gamebiz.jp/news/437350",
-              "summary": "The Rookie Labは、開発中のスマートフォン向け経営シミュレーションゲーム『ザ・エージェント|野球エージェンシータイクーン』の公式サイトにて、日本語のFA交渉体験を公開した。アプリのインストールやダウンロードは不要で、ブラウザ上から架空の選手の契約交渉を1件体験できる。\n本作は、野球の代理人事務所を経営するシミュレーションゲーム。ゲーム本編では日本、台湾、韓国、米国のいずれかに事…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798522980
             }
           ]
         },
