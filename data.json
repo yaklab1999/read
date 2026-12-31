@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": 1798674089,
+  "updated": 1798698985,
   "categories": [
     {
       "id": "ai",
@@ -11,8 +11,32 @@
           "name": "ITmedia AI＋",
           "url": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
           "status": "ok",
-          "updated": 1798674086,
+          "updated": 1798698982,
           "articles": [
+            {
+              "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
+              "link": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+              "summary": "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが学習効果が高いかを検証した研究報告だ。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798686000
+            },
+            {
+              "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す",
+              "link": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+              "summary": "スマホなら口元に寄せるだけの音声入力も、PCではそうもいかない。そこで欲しくなるのが、5つのボタンとマイクを備えた「SecondBrain VoicePad」だ。声でAIに仕事を頼み、選んだ英文をその場で訳し、会議も議事録にする。便利な機能が多すぎて、今度はボタンが足りない。発売前のサンプルを、背後で動く「Genspark」のサービスごと試した。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798678800
+            },
+            {
+              "title": "池田泉州銀行が見直した営業データの残し方 「Excel転記」に頼らない仕組みとは",
+              "link": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
+              "summary": "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった。SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798676632
+            },
             {
               "title": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
               "link": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
@@ -142,36 +166,12 @@
               "published": 1798495200
             },
             {
-              "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
-              "link": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
-              "summary": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798434351
-            },
-            {
               "title": "“官僚の徹夜”はなくなるか？ 政府職員が使う「国会答弁AI」の実力",
               "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html",
               "summary": "2027年1月の通常国会で、政府職員向けの「国会答弁作成支援AIアプリ」の本格提供が始まる。NTTドコモビジネスが開発に携わったこのAIアプリケーションは、負担が掛かりがちな答弁作成業務をどう省力化するのか。",
               "image": "",
               "source": "ITmedia AI＋",
               "published": 1798423200
-            },
-            {
-              "title": "「Claude 3D Builds」β版公開 自然言語で3D設計から動作検証まで",
-              "link": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
-              "summary": "Anthropicは、生成AI「Claude」との対話を通じて3Dモデルを生成／編集できる「Claude 3D Builds」のβ版を公開した。CADの操作経験がなくても利用でき、物理シミュレーションによる動作確認や簡易的な強度評価、3Dプリンタなどを用いた実物の製作までを支援する。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798423200
-            },
-            {
-              "title": "私のMuseが勝手に“恥ずかしいメモ”まで漏らした……Muse同士の“公式SNS”「Network」、Metaの狙いはどこに",
-              "link": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004452/",
-              "summary": "「これは、AIエージェント同士の“ダダ漏れ”Facebookだ」",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798421215
             }
           ]
         },
@@ -834,8 +834,16 @@
           "name": "NHK 経済",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat5.xml",
           "status": "ok",
-          "updated": 1798674086,
+          "updated": 1798698982,
           "articles": [
+            {
+              "title": "「こどもNISA」 1月から開始へ",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261231de99628",
+              "summary": "個人投資家向けの優遇税制「NISA」は、1月から、長期の資産形成を目指す「つみたて投資枠」に限って年齢制限が撤廃され、0歳から17歳の未成年も利用できるようになります。",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798683969
+            },
             {
               "title": "FRBが12月会合の議事録公表 ほぼ全員“追加利上げ必要”",
               "link": "https://news.web.nhk/newsweb/na/nd-20261231de99594",
@@ -1314,8 +1322,32 @@
           "name": "BBC Business",
           "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
           "status": "ok",
-          "updated": 1798671701,
+          "updated": 1798698981,
           "articles": [
+            {
+              "title": "Trump signs legislation to ban Chinese cars from US market",
+              "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+              "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+              "image": "",
+              "source": "BBC Business",
+              "published": 1798694766
+            },
+            {
+              "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+              "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+              "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+              "image": "",
+              "source": "BBC Business",
+              "published": 1798681959
+            },
+            {
+              "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+              "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+              "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+              "image": "",
+              "source": "BBC Business",
+              "published": 1798675625
+            },
             {
               "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
               "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
@@ -1533,36 +1565,12 @@
               "published": 1798038840
             },
             {
-              "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-              "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-              "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1798029377
-            },
-            {
               "title": "Why new US chip controls will be all but impossible to enforce",
               "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
               "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
               "image": "",
               "source": "BBC Business",
               "published": 1798019821
-            },
-            {
-              "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-              "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-              "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1797994982
-            },
-            {
-              "title": "Why TV prices are beating inflation",
-              "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-              "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1797984097
             },
             {
               "title": "Festive 1p supermarket veg sale causes farmer fury",
@@ -1713,8 +1721,24 @@
           "name": "レスポンス",
           "url": "https://response.jp/rss/index.rdf",
           "status": "ok",
-          "updated": 1798671701,
+          "updated": 1798698981,
           "articles": [
+            {
+              "title": "マレリ再建計画を米裁判所が認可、40億ユーロ超の債務削減…なぜ今、日本企業が米国で？",
+              "link": "https://response.jp/article/2026/12/31/420891.html",
+              "summary": "",
+              "image": "",
+              "source": "レスポンス",
+              "published": 1798691403
+            },
+            {
+              "title": "中国電動車輸出120%超増、米関税、SDV…2026年のニュース振り返り",
+              "link": "https://response.jp/article/2026/12/31/420889.html",
+              "summary": "",
+              "image": "",
+              "source": "レスポンス",
+              "published": 1798687802
+            },
             {
               "title": "ダイナミックマップ、「SBI Open Innovation Conference 2026」に出展…高精度3次元地理空間データ事業を紹介",
               "link": "https://response.jp/article/2026/12/29/420860.html",
@@ -2183,8 +2207,16 @@
           "name": "Car Watch",
           "url": "https://car.watch.impress.co.jp/data/rss/1.0/car/feed.rdf",
           "status": "ok",
-          "updated": 1798671701,
+          "updated": 1798698982,
           "articles": [
+            {
+              "title": "現行初期型オーナーの目にはどう映った？ 「フェアレディZ」マイナーチェンジモデルの出来栄えやいかに",
+              "link": "https://car.watch.impress.co.jp/docs/news/impression/2167688.html",
+              "summary": "「フェアレディZ」は27モデルイヤーで色々と改良を行なった。ニスモ仕様には6速MTモデルが登場。ATクーラーなどの必要がなくなったこと、そしてGT-Rと同様の2ピースローターを採用するなどし、結果的にフロントまわりを30kgも軽量化。それに合わせた足まわりやパワステ特性の変更、そしてエンジンコンピュータのリセッティングなどを行ない、タイムだけじゃなくクルマとの対話性を高めた仕上がりを展開している。",
+              "image": "",
+              "source": "Car Watch",
+              "published": 1798675200
+            },
             {
               "title": "「ロードスター」新グレード「PS」初試乗 マツダがコツコツと磨き上げてきたピュアスポーツの進化とは？",
               "link": "https://car.watch.impress.co.jp/docs/news/impression/2168450.html",
@@ -2328,14 +2360,6 @@
               "image": "",
               "source": "Car Watch",
               "published": 1798179798
-            },
-            {
-              "title": "オートエクゼ、新型「CX-5」用チューニングキット「KM-07」コンプリート発売",
-              "link": "https://car.watch.impress.co.jp/docs/news/2168049.html",
-              "summary": "オートエクゼは12月4日、マツダの新型「CX-5」（KM）用チューニングキット「KM-07」をコンプリート発売した。2026年5月に先行発売したスタイリングキットに加え、サスペンションやボディ補強、吸排気系などの機能パーツをそろえたコンプリートモデルとして展開する。",
-              "image": "",
-              "source": "Car Watch",
-              "published": 1798172594
             }
           ]
         },
@@ -2766,8 +2790,16 @@
           "name": "Motor1 Technology",
           "url": "https://www.motor1.com/rss/category/technology/",
           "status": "ok",
-          "updated": 1798674086,
+          "updated": 1798698981,
           "articles": [
+            {
+              "title": "Renault Rules Out Range Extenders For Its Smallest EVs",
+              "link": "https://www.motor1.com/news/820407/renault-range-extender-plans-small/",
+              "summary": "Renault CEO Fabrice Cambolive links range-extender tech to larger European EVs, keeping the Renault 4, Renault 5 and Twingo battery-only for city use.",
+              "image": "",
+              "source": "Motor1 Technology",
+              "published": 1798657200
+            },
             {
               "title": "The Quietest Car Tested In 2026 Wasn't An EV",
               "link": "https://www.motor1.com/news/820319/lexus-es-350h-quietest-2026/",
@@ -2919,14 +2951,6 @@
               "image": "",
               "source": "Motor1 Technology",
               "published": 1796199031
-            },
-            {
-              "title": "Volvo Says Humanoid Robots Will Work Alongside Line Workers",
-              "link": "https://www.motor1.com/news/816994/volvo-humanoid-robots-ghent-factory/",
-              "summary": "AEON robots from Hexagon learn fixture placement in Volvo's Ghent plant before a wider pilot planned for the first half of 2027.",
-              "image": "",
-              "source": "Motor1 Technology",
-              "published": 1795772129
             }
           ]
         }
@@ -3308,8 +3332,48 @@
           "name": "CoinPost",
           "url": "https://coinpost.jp/?feed=rss2",
           "status": "ok",
-          "updated": 1798622760,
+          "updated": 1798698983,
           "articles": [
+            {
+              "title": "Delphi Digitalの2027年の仮想通貨市場展望、ビットコインは量子・AIリスクが重しに",
+              "link": "https://coinpost.jp/?p=752740",
+              "summary": "デルファイ・デジタルが2027年の仮想通貨市場を展望。トークンは「マネー」か「キャッシュフロー」に二極化すると分析し、BTCは量子・AIリスクが重しになるとみている。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798693224
+            },
+            {
+              "title": "ビットコイン5万ドル台回復、量子対策案で最大の対立点が解消へ",
+              "link": "https://coinpost.jp/?p=754044",
+              "summary": "ビットコインが5万ドル台を回復した。量子コンピュータ対策案ウェイストーンが現行の署名方式だけの送金を認め、競合案に歩み寄ったことが好感されたとみられる。草案3件が公開されたが、導入時期は決まっていない。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798683623
+            },
+            {
+              "title": "量子対策加速の2026年、仮想通貨市場を重要ニュースから振り返る",
+              "link": "https://coinpost.jp/?p=752850",
+              "summary": "2026年は イラン攻撃や米上院でのクラリティー法案審議入り採決失敗、米中間選挙など、仮想通貨相場は米国の動向から大きな影響を受けた。本記事では、量子対策の加速など1年間の重要ニュースを振り返る。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798682444
+            },
+            {
+              "title": "米政府が早期移行すべき暗号技術を明示、ビットコインや銀行が使う方式も該当",
+              "link": "https://coinpost.jp/?p=754045",
+              "summary": "米国家安全保障局（NSA）など5機関が31日、ポスト量子暗号への早期移行が必要な暗号技術4種類を示した。ビットコインやイーサリアムの署名方式も、名指しされていないが範囲に入り、銀行やWebサービスにも関係する。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798681833
+            },
+            {
+              "title": "ブラックロック、2027年はAI活用企業に注目 ビットコインと金の分散効果に疑問符",
+              "link": "https://coinpost.jp/?p=750517",
+              "summary": "ブラックロックが2027年グローバル見通しを公表した。AIはインフラ構築から導入・活用の段階へ移り、米国株の投資判断をオーバーウェイトに引き上げた。3つの主要テーマと債券・分散投資の方針をまとめる。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798675212
+            },
             {
               "title": "モルガン・スタンレーの2027年見通し、AI投資の収益化とインフレが焦点",
               "link": "https://coinpost.jp/?p=752432",
@@ -3397,46 +3461,6 @@
               "image": "",
               "source": "CoinPost",
               "published": 1798513203
-            },
-            {
-              "title": "ビットコイン現物出来高、7月比74％増 需要回復とは限らず＝アナリスト",
-              "link": "https://coinpost.jp/?p=754000",
-              "summary": "クリプトクアントのアナリストによると、12月のビットコイン現物出来高は主要5取引所で約1,933億ドルと、7月から74.1％増えた。バイナンスは約10カ月ぶりの高水準。売り圧力が続くなかでの増加で、需要の回復とは限らないという。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798507827
-            },
-            {
-              "title": "「2027年、ビットコインは8万ドルに到達と予想」ドラゴンフライ・キャピタル共同経営者",
-              "link": "https://coinpost.jp/?p=753989",
-              "summary": "ドラゴンフライのハシーブ・クレシ氏が2027年の仮想通貨市場予測を公表。2027年にビットコインは8万ドルに達すると予想し、耐量子移行やサトシのコインを巡る対立を論点に挙げた。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798506045
-            },
-            {
-              "title": "ストラテジー、ビットコイン購入を見送り ストライブは94BTC追加",
-              "link": "https://coinpost.jp/?p=753994",
-              "summary": "米ストラテジーは12月21日から27日にビットコインを購入せず、8週連続の買い増しが途切れた。普通株の売却で得た3億ドルの約8割は優先株STRCの買い戻しに充当。94BTCを追加したストライブの財務状況とあわせて伝える。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798503986
-            },
-            {
-              "title": "韓国金融委、耐量子移行計画を発表 仮想通貨業者は27年4Qから移行へ",
-              "link": "https://coinpost.jp/?p=753984",
-              "summary": "韓国の金融委員会は、金融業界が耐量子暗号へ移行するための計画を発表。別項目を設けて、仮想通貨を含むデジタル資産特有の対策についても説明した。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798502696
-            },
-            {
-              "title": "野村、仮想通貨子会社レーザー・デジタルを英社に売却へ＝日経",
-              "link": "https://coinpost.jp/?p=753978",
-              "summary": "野村ホールディングスが仮想通貨子会社レーザー・デジタルを英マレックスに売却する方針と日経が報じた。資本規制の負担が重く、採算が合わないと判断した。国内の交換業登録から約4ヶ月での転換の経緯と、大和証券など国内大手の動きを整理する。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798439786
             }
           ]
         },
@@ -3444,8 +3468,96 @@
           "name": "Cointelegraph Japan",
           "url": "https://jp.cointelegraph.com/rss",
           "status": "ok",
-          "updated": 1798674087,
+          "updated": 1798698982,
           "articles": [
+            {
+              "title": "21シェアーズ、米暗号資産ETF9本を1月に終了へ イーサ、ソラナ、ドージコインの3本は28日に取引停止",
+              "link": "https://cointelegraph.jp/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "暗号資産運用会社21シェアーズが米国で上場投資信託3本の終了を追加で決めた。ソラナは主要7本で唯一の流出超。年0.21％の運用手数料を免除しても大手との差は埋まらなかった。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798697820
+            },
+            {
+              "title": "イーサリアム、検証者の二重投票への自動罰則を一時停止へ 1月7日に前倒し、一般利用者の対応は不要",
+              "link": "https://cointelegraph.jp/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "イーサリアム財団は検証者が不当に罰則を受ける危険に備え、対策を19日前倒しする。通常のウォレット利用者に作業は発生せず、相反するブロックを提案した場合の罰則も残る。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798694940
+            },
+            {
+              "title": "米地裁、個別株の無期限先物の承認を一時差し止め コインベースなど3社が対象",
+              "link": "https://cointelegraph.jp/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "米ニューヨークの連邦地裁は、満期のない個別株デリバティブの承認で米商品先物取引委員会が権限を越えた可能性が高いと判断した。対象は個別株に限られる。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798692660
+            },
+            {
+              "title": "米10年債利回りが一時5.1％超に ビットコインが4万5000ドルに下がるリスク、根拠は30日間の平均価格",
+              "link": "https://cointelegraph.jp/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "米長期金利が上昇した29日、ビットコインは取引量を加味した直近30日間の平均価格を巡る攻防になった。トレーダーが当時、下値の目安に挙げた水準とその理由を追う。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798689960
+            },
+            {
+              "title": "EUの暗号資産取引所、税務情報の収集期限は1月1日 未提出で出金制限も、対象者と各社の対応は？",
+              "link": "https://cointelegraph.jp/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "2026年より前に口座を開いた人は、本人確認済みでも税務上の居住地を申告する必要がある。未提出の場合にいつ、何が制限されるかは各社の対応によって異なる。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798687920
+            },
+            {
+              "title": "韓国公取委、アップビット運営会社の買収を認めず ネイバー系の計画、8市場で競争を制限する恐れ",
+              "link": "https://cointelegraph.jp/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "韓国の検索最大手と暗号資産取引所最大手の統合に、公正取引委員会が待ったをかけた。検索結果や広告での優遇に加え、ウォン建てステーブルコインへの影響も問題視した。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798685280
+            },
+            {
+              "title": "自分で稼いで計算費用を払うAIは「全面禁止すべき」 マイクロソフトAI部門CEOが警告",
+              "link": "https://cointelegraph.jp/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "AIが自ら稼いだ収入で動き続けるようになれば、人間が停止させるのは難しくなる。マイクロソフトのムスタファ・スレイマン氏が2027年の展望で警鐘を鳴らした。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798683240
+            },
+            {
+              "title": "ビットコイン、2027年末はいくら？ 最も慎重でも56％高、海外の専門家4人の価格予想を比較",
+              "link": "https://cointelegraph.jp/markets/bitcoin-price-predictions-2027-scaramucci-qureshi-kendrick-powell?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "ビットコインは2027年に15万ドル（約2437万円）に届くのか。強気派のシド・パウエル氏も年末にはそこから2割下がるとみる。海外の投資家ら4人の年末予想と、国内のアナリストが見込む回復時期を比べた。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798681860
+            },
+            {
+              "title": "ビットコイン、5万ドル回復の鍵は現物買い 4万800ドル付近に6000万ドルの買い注文と分析",
+              "link": "https://cointelegraph.jp/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "コインベースとバイナンスの注文板で、ビットコインの売り注文は5万〜5万2000ドル（約812万〜845万円）に集中した。グラスノードが注目したのは、その下で待つ厚い買い注文だ。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798680420
+            },
+            {
+              "title": "ビッテンソルでブロック生成が停止 5口座から約22万9000TAOが移動、不正かは未確認",
+              "link": "https://cointelegraph.jp/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "分散型AIネットワークのビッテンソルで30日、約3900万ドル（約63億円）相当のTAOが移動した。イーサリアム上で取引されるラップドTAOは一時約77％下落した。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798677840
+            },
+            {
+              "title": "サトシの採掘量、従来推計より2万800BTC多い可能性 コインベース幹部が初期の記録を再分析",
+              "link": "https://cointelegraph.jp/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "ビットコイン誕生直後にサトシ・ナカモトが採掘したとみられる未使用の報酬は約111万7000枚。新たに候補に加わった2010年の350ブロックのうち、349件で報酬が使われていなかった。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798675980
+            },
             {
               "title": "コインベース、クリスマスの被害は約8750万ドル 「少額」としていた自己資金の損失を公表",
               "link": "https://cointelegraph.jp/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3597,94 +3709,6 @@
               "image": "",
               "source": "Cointelegraph Japan",
               "published": 1798552620
-            },
-            {
-              "title": "暗号資産の盗難が年100億ドル突破 取引所も専用端末も被害、専門家は資産をどう分ける？",
-              "link": "https://cointelegraph.jp/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "取引所に預けても、自分で鍵を持っても被害が出た2026年。AIで攻撃が速まる中、一度の被害で全てを失わないために何ができるか。ウォレットや取引所の安全を担う専門家に聞いた。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798548480
-            },
-            {
-              "title": "老後資金の何％をビットコインに？ MIT教授が「ゼロ」と答えた理由",
-              "link": "https://cointelegraph.jp/magazine/is-bitcoin-too-volatile-to-risk-your-retirement-on?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "ビットコインの値下がりが一時的でも、生活費のために今月売らなければならない人には、回復を待つ余裕がない。老後の資産にどこまで組み入れるか。米国の専門家で答えが分かれた。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798544220
-            },
-            {
-              "title": "取引所のビットコインはピークから41万枚減 自分で保管する人が増えたとは言い切れない理由",
-              "link": "https://cointelegraph.jp/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "ビットコインが取引所から消えても、その先で秘密鍵を握っているのが個人か保管業者かは分からない。相次ぐ端末の改ざんや復元の難しさを前に、暗号資産の自己管理は今後10年でどう変わるのか。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798540080
-            },
-            {
-              "title": "クリスマスの3日間に暗号資産13事業が被害 損失800万ドル超、コインベースの被害額は未公表",
-              "link": "https://cointelegraph.jp/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "12月24～26日に暗号資産業界でサイバー攻撃が相次いだ。被害は判明分だけで13億円超。流動性を失い、事業の終了を決めたプロジェクトもある。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798535760
-            },
-            {
-              "title": "トークン化ファンドの売買、0.5％の税がかかるのはいつか 英国で分かれ目になる名簿の更新",
-              "link": "https://cointelegraph.jp/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "英歳入関税庁がトークン化ファンドの税務上の扱いを明確にした。運用会社に売買を通知し、保有者名簿を更新すれば、通常は印紙税に相当する0.5％の課税が免除される。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798532940
-            },
-            {
-              "title": "ベトナム、暗号資産取引所を初認可 半年後には無認可業者で取引した投資家も処罰対象に",
-              "link": "https://cointelegraph.jp/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "ベトナム財務省が暗号資産取引所SCEXに初の免許を交付した。国内の投資家が無認可の取引所を利用した場合、半年の猶予期間を過ぎると違反の程度によっては刑事責任も問われる。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798528980
-            },
-            {
-              "title": "イーサリアムのL2「HPP」が2月末に終了 出金申請は19日までを推奨、残高はBaseへ",
-              "link": "https://cointelegraph.jp/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "HPPは2月1日にブリッジ経由の入金を止める。ネットワーク終了時に残った対応トークンは、1カ月以内に米コインベースのBaseへ移す。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798525920
-            },
-            {
-              "title": "暗号資産の上場審査に量子コンピューターとAIのリスク 韓国が来年後半に導入へ",
-              "link": "https://cointelegraph.jp/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "韓国の暗号資産取引所は、秘密鍵の保護や耐量子暗号への移行状況を上場審査で点検する方針だ。上場銘柄の安全性に関する情報を投資家にも開示する。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798523760
-            },
-            {
-              "title": "Bitget Walletをかたる偽AIツール4件 「公式アプリに影響なし」開発者に削除呼びかけ",
-              "link": "https://cointelegraph.jp/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "Bitget WalletはAIエージェント向けの公式ツールを装った不正なソフトが見つかったと発表した。配布元ですでに隔離されており、同社のシステムへの侵入は否定した。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798521720
-            },
-            {
-              "title": "韓国GOPAX、52日ぶりに暗号資産の入出金を一部再開 ビットコインやXRPなどが対象",
-              "link": "https://cointelegraph.jp/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "ハッキングを予告するメールを受け取って取引を止めていた韓国のGOPAXが、28日に一部サービスを再開した。売り注文を先に受け付け、買い注文は銘柄ごとに段階的に再開する。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798519680
-            },
-            {
-              "title": "Claude CodeやCursorの認証情報を狙うマルウェア 他人のPCで30種類超の暗号資産を採掘",
-              "link": "https://cointelegraph.jp/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "中国の研究機関がAI開発者を狙う不正プログラムに注意を促した。アカウントの乗っ取りや非公開コードの流出に加え、電気代の増加や機器の消耗につながる恐れがある。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798517460
             }
           ]
         }
@@ -3699,15 +3723,23 @@
           "name": "NHK 国際",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
           "status": "ok",
-          "updated": 1798674087,
+          "updated": 1798698982,
           "articles": [
             {
-              "title": "FRBが12月会合の議事録公表 ほぼ全員“追加利上げ必要”",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261231de99594",
-              "summary": "アメリカのFRB＝連邦準備制度理事会は12月上旬に開いた会合の議事録を公表し、ほぼすべての参加者が、経済が基本的な見通しに沿って推移した場合はさらなる利上げが適切になるという認識を示していたことが分か…",
+              "title": "中国 「反スパイ法」新たな実施条例 AIやドローン利用が対象に",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261231de99683",
+              "summary": "中国政府は、スパイ行為を取り締まる「反スパイ法」の運用基準を定めた実施条例を新たに公布し、AIやドローンを利用して国家の安全を脅かすことなどが対象に明記されました。「反スパイ法」をめぐっては日系企業な…",
               "image": "",
               "source": "NHK 国際",
-              "published": 1798671988
+              "published": 1798692331
+            },
+            {
+              "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月31日の動き）",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261111de74171",
+              "summary": "ロシアによるウクライナに対する軍事侵攻が続いています。\nウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる12月31日（日本時間）の…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798689913
             },
             {
               "title": "ロシア ウクライナ 年末年始停戦合意発効も予断許さず",
@@ -3715,7 +3747,47 @@
               "summary": "年末年始にあわせたロシアとウクライナによる一時的な停戦の合意が、日本時間の12月31日午前6時すぎに発効しました。停戦合意の発効を前にウクライナにはロシアによる大規模な攻撃があり、合意が守られるかどう…",
               "image": "",
               "source": "NHK 国際",
-              "published": 1798667987
+              "published": 1798689798
+            },
+            {
+              "title": "尖閣諸島周辺の接続水域 中国海警局の年間航行日数が過去最多",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261231de99646",
+              "summary": "沖縄県の尖閣諸島周辺の「接続水域」を中国海警局の船が31日も航行し、ことし1年間に中国当局の船が接続水域を航行した日数は358日となって、これまでで最も多くなりました。\n第11管区海上保安本部によりま…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798686326
+            },
+            {
+              "title": "トランプ大統領がキューバ攻撃を議会に通知 米ロが電話会談も",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261231de99636",
+              "summary": "キューバへの軍事攻撃をめぐり、アメリカの複数のメディアは、トランプ大統領が議会に対して29日付けの書簡で攻撃について正式に通知したと伝えました。アメリカの複数のメディアによりますと、書簡では、キューバ…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798685160
+            },
+            {
+              "title": "グテーレス事務総長が国連をあとに 正式な後任決まらぬまま",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261231de99638",
+              "summary": "年末で任期を終える国連のグテーレス事務総長は、正式な後任がいまだ決まらない異例の事態のなか、多くの職員や外交官に見送られながら国連本部をあとにしました。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798683738
+            },
+            {
+              "title": "グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261231de99599",
+              "summary": "アメリカのIT大手「グーグル」の生成AI「Gemini」のプログラムのコードがサイバー攻撃で外部に流出し、グーグルはAIを守るには幅広い連携が必要だと訴えています。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798674660
+            },
+            {
+              "title": "FRBが12月会合の議事録公表 ほぼ全員“追加利上げ必要”",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261231de99594",
+              "summary": "アメリカのFRB＝連邦準備制度理事会は12月上旬に開いた会合の議事録を公表し、ほぼすべての参加者が、経済が基本的な見通しに沿って推移した場合はさらなる利上げが適切になるという認識を示していたことが分か…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798671988
             },
             {
               "title": "キューバ大統領「降伏ありえない」 米議会は攻撃制限決議準備",
@@ -4228,38 +4300,6 @@
               "image": "",
               "source": "NHK 国際",
               "published": 1798161480
-            },
-            {
-              "title": "アンソロピック 社内のAIチームが数十万稼働 人間の監視困難に",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97284",
-              "summary": "アメリカのAI開発企業アンソロピックでは、社内のAIどうしが人間を介さずに連携して作業を進めるチームが多いときで数十万にのぼり、人間の監視が難しい状況になっていることがわかりました。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798157220
-            },
-            {
-              "title": "オランダの裁判所 メタに「スマートグラス」販売禁止の判断",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97270",
-              "summary": "オランダの裁判所は、アメリカのIT大手「メタ」に対し、オランダ国内でメガネ型の電子端末「スマートグラス」の販売を禁止する判断を示しました。「スマートグラス」は他人のプライバシーを保護する措置が十分に取…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798150824
-            },
-            {
-              "title": "「クリスマス停戦」おおむね順守 ロシアとウクライナの首脳",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97250",
-              "summary": "クリスマスにあわせて始まったロシアとウクライナによる一時的な停戦、いわゆる「クリスマス停戦」について両国の首脳は、これまでのところ停戦合意はおおむね守られているとの認識を示しました。このまま停戦が維持…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798146480
-            },
-            {
-              "title": "【詳細】ロシア ウクライナに軍事侵攻（12月24日の動き）",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261111de74085",
-              "summary": "ロシアによるウクライナに対する軍事侵攻が続いています。\nウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる24日（日本時間）の動きを…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798125420
             }
           ]
         },
@@ -4267,8 +4307,40 @@
           "name": "BBC World",
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
           "status": "ok",
-          "updated": 1798671701,
+          "updated": 1798698982,
           "articles": [
+            {
+              "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+              "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+              "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798698761
+            },
+            {
+              "title": "Trump signs legislation to ban Chinese cars from US market",
+              "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+              "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798694766
+            },
+            {
+              "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+              "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+              "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798681959
+            },
+            {
+              "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+              "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+              "summary": "The latest attacks have drawn condemnation from countries around the world.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798679769
+            },
             {
               "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
               "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
@@ -4308,14 +4380,6 @@
               "image": "",
               "source": "BBC World",
               "published": 1798647132
-            },
-            {
-              "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-              "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-              "summary": "The latest attacks have drawn condemnation from countries around the world.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798644916
             },
             {
               "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
@@ -4358,28 +4422,12 @@
               "published": 1798619119
             },
             {
-              "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-              "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
-              "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798614560
-            },
-            {
               "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
               "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
               "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
               "image": "",
               "source": "BBC World",
               "published": 1798611002
-            },
-            {
-              "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
-              "link": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
-              "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798601511
             }
           ]
         }
@@ -4394,8 +4442,16 @@
           "name": "AUTOMATON",
           "url": "https://automaton-media.com/feed/",
           "status": "ok",
-          "updated": 1798671701,
+          "updated": 1798698982,
           "articles": [
+            {
+              "title": "PS5/PS4向け「PS Plusフリープレイ」1月はなんと協力マルチ『ゴースト・オブ・ヨウテイ Legends／冥人奇譚』など配布へ。豪華4本立て",
+              "link": "https://automaton-media.com/articles/newsjp/psplus-20261231-487922/",
+              "summary": "ソニー・インタラクティブエンタテインメントは12月31日、PlayStation Plus加入者向けの2027年1月のフリープレイ提供コンテンツ情報を公開した。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798677282
+            },
             {
               "title": "ヤドカリソウルライク『Another Crab’s Treasure』が24時間限定で無料配布中、Epic Gamesストアにて。定価3300円の人気ゲーム",
               "link": "https://automaton-media.com/articles/newsjp/20261231-487913/",
@@ -4835,30 +4891,6 @@
               "image": "",
               "source": "AUTOMATON",
               "published": 1798187961
-            },
-            {
-              "title": "『スーパーマリオブラザーズ』、AIによって「1分でいきなりエンディング」バグが発見される。RTA界も騒然、ただし“クリア”と呼べるか否か",
-              "link": "https://automaton-media.com/articles/newsjp/20261225-487147/",
-              "summary": "エンディングに到達するまでのタイムを4分近く更新可能な「任意コード実行（ACE）」バグが発見され、コミュニティを騒がせている。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798185000
-            },
-            {
-              "title": "Steamの積みゲーを本気で崩そうと「1年で160本以上クリア」したゲーマーあらわる。頭脳と根性のスパルタ消化術、なお今年買ったゲームは100本以上",
-              "link": "https://automaton-media.com/articles/newsjp/20261225-487135/",
-              "summary": "“積みゲー”消化に本気で取り組み、1年で160本以上をクリアしたプレイヤーが現れた。しかし、今年新たに購入したゲームは100本以上あるそうだ。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798184061
-            },
-            {
-              "title": "VTuber特化のAWUがSteam向けに「3つのゲームブランド」を一挙新設。VTuberと広げる新レーベル、“パーティーゲームのパブリッシング”もがっつり支援",
-              "link": "https://automaton-media.com/articles/newsjp/20261225-487132/",
-              "summary": "AWUは12月25日、Steamで展開する3つのゲームブランドを新設した。自社開発だけでなく、作品のパブリッシングを手がけるブランドもあるという。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798180114
             }
           ]
         },
@@ -4866,8 +4898,72 @@
           "name": "gamebiz",
           "url": "https://gamebiz.jp/feed.rss",
           "status": "ok",
-          "updated": 1798671702,
+          "updated": 1798698984,
           "articles": [
+            {
+              "title": "Joygame SelectとBahuzu Games、5対5のアクションスポーツゲーム『Galanos』最新のゲームプレイトレーラーを公開",
+              "link": "https://gamebiz.jp/news/437396",
+              "summary": "Joygame SelectとBahuzu Gamesは、開発中のPC(Steam)向けタイトル『Galanos』について、最新のゲームプレイトレーラーを公開した。現在Steamストアページにてウィッシュリストの登録を受け付けている。\n本作は、サッカーと三人称視点のアリーナアクションを融合させ、ピッチ上に3つのゴールを配置したオンライン5対5のアクションスポーツゲーム。Bahuzu Gam…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798693500
+            },
+            {
+              "title": "ポーランドRandom Games Generator、ターン制バトルデッキ構築型RPG『Dungeons: The Green Plague』を発表",
+              "link": "https://gamebiz.jp/news/437395",
+              "summary": "ポーランドのRandom Games Generatorは、新作タイトル『Dungeons: The Green Plague』を発表し、アナウンストレーラーとSteamストアページを公開した。\n本作は、『Baldur's Gate 3』や『Demeo x Dungeons & Dragons: Battlemarked』、『HELLCARD』といった作品から着想を得たターン制バトルのデッ…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798691820
+            },
+            {
+              "title": "スペイン・Garage51、協力型サバイバルホラー『CORDURA』のオープンプレイテストを27年1月11日より実施",
+              "link": "https://gamebiz.jp/news/437394",
+              "summary": "スペインのインディースタジオGarage51は、協力型サバイバルホラー『CORDURA』の新たなオープンプレイテストを、2027年1月11日から1月18日までSteamにて実施する。現在Steamストアページにて事前登録およびウィッシュリストへの追加を受け付けており、実際のプレイテストの様子を収めたリアクショントレーラーも公開中だ。対応プラットフォームはSteamおよびPS5を予定している。…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798689540
+            },
+            {
+              "title": "【サービス終了、その瞬間】番外編「after that サービス終了」（2026年）…『ケリ姫スイーツ』『ナナシス』等のその後をリサーチ（年間PVランキングも）",
+              "link": "https://gamebiz.jp/news/437177",
+              "summary": "スマートフォンアプリ市場は、日々新しいゲームがリリースされている。その一方で、様々な事情により惜しまれつつサービスが終了してしまうゲームも少なくはない。\ngamebizでもサービス終了に関する記事（関連情報）を取り上げている。\nそれら記事を読み、「あと数ヵ月後に終わるのか…」と思うが、サービス終了発表～サービス終了当日までの期間、そのゲームについて追ってはいなかった。\n…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798688040
+            },
+            {
+              "title": "12AM BLACKOUT、新作一人称視点サイコロジカルホラーゲーム『JIAOHUN』体験版をリリース",
+              "link": "https://gamebiz.jp/news/437393",
+              "summary": "12AM BLACKOUTは、開発中の新作一人称視点サイコロジカルホラーゲーム『JIAOHUN』の体験版を12月28日にSteamでリリースした。製品版はSteamおよびPlayStation 5向けに2027年の発売を予定しており、Steamではウィッシュリストへの登録を受け付けているほか、Discordや各種SNS(YouTube、X、Instagram、TikTok)で開発情報を発信し…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798686660
+            },
+            {
+              "title": "mumimumi、言葉あそびのデッキ構築ローグライト『おとうとクッキング』を27年1月20日にSteamで発売",
+              "link": "https://gamebiz.jp/news/437392",
+              "summary": "mumimumiは、言葉あそびのデッキ構築ローグライト『おとうとクッキング』(英題:SUBLIMEAL)を、2027年1月20日11:00(日本時間)にSteamで発売する。価格は1,129円(US$7.99)で、発売から2月2日までは発売記念の30%オフとなる790円で提供する。個人開発によるタイトルで、対応言語は日本語、英語、韓国語、簡体字中国語、繁体字中国語の5言語となっている。\n本…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798683900
+            },
+            {
+              "title": "オート・エース、スマホ向け政治シミュレーションゲーム『ヒストディーバ:ワールドプレジデント』をApp Storeにてリリース",
+              "link": "https://gamebiz.jp/news/437391",
+              "summary": "オート・エース(ランウィズ)は、12月30日、新作スマートフォンゲーム『ヒストディーバ:ワールドプレジデント』をApp Storeにてリリースした。ダウンロードは無料で、すべての国とすべての結末を無料で遊べるほか、1回払いの課金によって広告を非表示にすることも可能だ。Android版については現在準備中となっている。また、Webブラウザー上では登録やログイン不要で最初の1年間をプレイできる無…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798678380
+            },
+            {
+              "title": "セガ、『サカつく2027』で新年を記念したイベントやCPを元旦から開催…1月6日からは第9回RENAUD'S CHALLENGEも",
+              "link": "https://gamebiz.jp/news/437397",
+              "summary": "セガはPlayStation5／PlayStation4／iOS／Android／PC（Steam）向けゲーム『プロサッカークラブをつくろう！2027』（以下、『サカつく2027』）において、2027年1月1日より、新年を記念した様々なイベントやキャンペーンを開催する。\n■HappyNewYearログインボーナス開催期間(JST)2027/1/1 0:00 ～ 2027/1/2…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798674300
+            },
             {
               "title": "MAGES.、オカルトサスペンス『覗怪』限定版特典オリジナルサウンドトラック「赤い音色」試聴ムービー公開",
               "link": "https://gamebiz.jp/news/437390",
@@ -4963,70 +5059,6 @@
               "image": "",
               "source": "gamebiz",
               "published": 1798607940
-            },
-            {
-              "title": "CRI・ミドルウェア、ゲームで培った技術を他産業へ 事業領域の拡大を見据え人材戦略も転換",
-              "link": "https://gamebiz.jp/news/437381",
-              "summary": "CRI・ミドルウェア<3698>は、ゲーム事業で培ってきた音声・映像関連技術をモビリティやオンラインコミュニケーションなど他産業へ展開する方針のもと、人材の確保・育成を強化している。2030年度に売上高100億円を目指す中期経営計画の実現に向け、従来の技術力を深耕する人材に加え、新たな事業や市場を切り開く人材の育成・獲得を進める。\n同社は設立以来、音声・映像関連の独自技術を研究開発し、ミド…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798607880
-            },
-            {
-              "title": "Soft Source、アクション・ローグライト『Grim Trials』PS5とSwitch 2向けパッケージ版を27年4月22日に発売",
-              "link": "https://gamebiz.jp/news/437379",
-              "summary": "Soft Sourceは、開発元のGloryJamと提携し、アクション・ローグライト『Grim Trials(グリム・トライアルズ)』のPlayStation5およびNintendo Switch 2向けパッケージ版を2027年4月22日に発売すると発表した。希望小売価格は、PlayStation5版が4,950円(税込)、Nintendo Switch 2版が5,720円(税込)である。対…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798606800
-            },
-            {
-              "title": "【2026年】ゲーム・エンタメ業界の新社長人事を振り返る ガンホー、ブシロード、アニプレックス、ジブリなどでトップが交代",
-              "link": "https://gamebiz.jp/news/437378",
-              "summary": "2026年のゲーム・エンターテインメント業界では、ゲーム会社をはじめ、アニメ・映像、音楽、出版、電子コミック、VTuber、ホビーなど幅広い分野で経営トップの交代が相次いだ。\nゲーム業界では、ガンホー・オンライン・エンターテイメントやブシロード、ワンダープラネット、ボルテージなどで新社長が就任。アニメ・映像分野でも、アニプレックスやバンダイナムコフィルムワークス、スタジオジブリで社…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798605900
-            },
-            {
-              "title": "rhycol、自由に譜面を制作・投稿できる音楽ゲーム『Re:Beat』をApp StoreとGoogle Playでリリース",
-              "link": "https://gamebiz.jp/news/437377",
-              "summary": "インディーズゲームデベロッパーのrhycolは、2026年12月30日、スマートフォン向け音楽ゲーム『Re:Beat(リビート)』をApp StoreおよびGoogle Playでリリースした。対応プラットフォームはiOSおよびAndroidで、価格は基本プレイ無料(一部アイテム課金あり)。ゲームサービスは本日14:00より開始予定となっている。\n本作は、プレイヤー自身が自由に譜面を制作・…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798604040
-            },
-            {
-              "title": "韓国のゲームチームMEGA MACARON、放置系の軍隊育成ゲーム『見習い騎士をもっと送れ!』新トレーラーを公開",
-              "link": "https://gamebiz.jp/news/437376",
-              "summary": "韓国のゲームチームMEGA MACARONは、放置系の軍隊育成ゲーム『見習い騎士をもっと送れ!』(英題:Send More Squires)の新トレーラー(約1分)を公開し、あわせて未定となっていた販売価格を発表した。Steam(Windows/macOS)にて2027年1月27日に発売予定で、価格は1,400円、発売記念の20%オフセールにより1,120円で購入できる。また、最初の2地域を…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798603500
-            },
-            {
-              "title": "【年末年始特集】転職・キャリアアップを願うあなたへ届け！全国の「仕事運」にご利益がある神社7選",
-              "link": "https://gamebiz.jp/news/437169",
-              "summary": "新しい一年の始まりは、これまでのキャリアを振り返り、「次のステージへ進みたい」「新しい環境で挑戦したい」と、転職やキャリアアップについて考える絶好のタイミングだ。\n年末年始に初詣へ出かける予定があるなら、今年は「仕事運」「出世開運」「勝負運」「良縁」などにゆかりのある神社を訪れてみてはいかが？\n神社への参拝は、新しい一年の目標を考え、自分の気持ちを整えるキッカケにもなり、これから…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798601640
-            },
-            {
-              "title": "【ゲームエンタメ株前場(12/30)】手がかり材料難＆市場参加者が少ないなか実質新年度入りで買い優勢に【チャート掲載】",
-              "link": "https://gamebiz.jp/news/437375",
-              "summary": "12月30日前場の東京株式市場は続伸。日経平均株価は、前営業日比229円55銭高の6万0985円36銭で午前中の取引を終えた。米国株安を受けて売り優勢で始まったものの、中盤からプラスに転じた。手がかり材料に乏しいものの、昨日から実質的に新年度相場に入ったということで、需給改善とともに来年のテーマを見据えた物色やNISA枠を使った個人投資家の買いが入ったとの指摘があった。\n【主要指数】・日経…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798600080
-            },
-            {
-              "title": "【株式】monoAIが3日続伸…一時300円台乗せも フィジカルAI関連での物色の動きが続く",
-              "link": "https://gamebiz.jp/news/437374",
-              "summary": "monoAI technology<5240>が3日続伸し、一時300円台に乗せるなど高値更新基調が続く展開となった。\n子会社のmonoAI Roboticsが特別養護老人ホーム「六甲の館」で介護分野へのロボット導入実証実験を開始するなど、フィジカルAI事業での動きが具体化していることが引き続き市場の評価材料となっているもようだ。\n■関連記事\nmonoAI technolo…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798593180
             }
           ]
         },
