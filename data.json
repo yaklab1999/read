@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": 1798698985,
+  "updated": 1798730543,
   "categories": [
     {
       "id": "ai",
@@ -834,15 +834,39 @@
           "name": "NHK 経済",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat5.xml",
           "status": "ok",
-          "updated": 1798698982,
+          "updated": 1798730540,
           "articles": [
+            {
+              "title": "経団連会長“中小賃上げへ 大企業から価格転嫁働きかけを”",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261231de99798",
+              "summary": "2027年の春闘について、経団連の筒井会長は報道各社のインタビューで、大企業の側から取引先の中小企業に対してコスト上昇分の価格転嫁に向けて積極的に働きかけることで、中小企業の高い水準の賃上げにつなげて…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798729532
+            },
+            {
+              "title": "日鉄ソリューションズ 採用情報の配信登録者の情報が漏えいか",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261231de99797",
+              "summary": "システム開発を手がける「日鉄ソリューションズ」は、業務委託先のサービスが不正アクセスを受け、採用活動の情報配信サービスに登録していた人の個人情報が漏えいしたおそれがあると発表しました。\n漏えいしたお…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798718690
+            },
+            {
+              "title": "トランプ大統領 中国車などの販売を禁止する法案に署名",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261231de99716",
+              "summary": "アメリカのトランプ大統領は、中国などの自動車についてアメリカ国内での販売や生産を原則、禁止する法案に署名しました。法律の成立によって中国車はアメリカ市場から長期にわたって事実上、締め出されることになり…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798709072
+            },
             {
               "title": "「こどもNISA」 1月から開始へ",
               "link": "https://news.web.nhk/newsweb/na/nd-20261231de99628",
               "summary": "個人投資家向けの優遇税制「NISA」は、1月から、長期の資産形成を目指す「つみたて投資枠」に限って年齢制限が撤廃され、0歳から17歳の未成年も利用できるようになります。",
               "image": "",
               "source": "NHK 経済",
-              "published": 1798683969
+              "published": 1798683960
             },
             {
               "title": "FRBが12月会合の議事録公表 ほぼ全員“追加利上げ必要”",
@@ -962,7 +986,7 @@
               "summary": "アメリカがキューバの軍事施設を攻撃したことをめぐり、政府関係者の間では進出企業の数や貿易量を踏まえると、日本経済への直接の影響は限定的ではないかという見方が出ています。\nただ、外国為替市場ではいわゆ…",
               "image": "",
               "source": "NHK 経済",
-              "published": 1798488820
+              "published": 1798488780
             },
             {
               "title": "不正アクセス 情報漏えい 公表した企業や団体一覧",
@@ -978,7 +1002,7 @@
               "summary": "中東情勢の悪化による原材料価格の上昇などを背景に、2026年は加工食品や調味料の値上げが相次ぎ、食料品全体では値上げの品目数が2025年に続いて2万品目を超える水準となっています。",
               "image": "",
               "source": "NHK 経済",
-              "published": 1798454604
+              "published": 1798454580
             },
             {
               "title": "円相場162円台後半 キューバ攻撃で“有事のドル買い”進む",
@@ -1091,230 +1115,6 @@
               "image": "",
               "source": "NHK 経済",
               "published": 1798215003
-            },
-            {
-              "title": "イケア 外部委託先へ不正アクセス 個人情報288万人分漏えいか",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97901",
-              "summary": "家具や生活雑貨を扱うイケア・ジャパンは商品レビューの管理を委託している会社が不正アクセスを受け、会員の名前やメールアドレスなどおよそ288万人分の個人情報が漏えいした可能性があると発表しました。\n会…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798209720
-            },
-            {
-              "title": "トランプ大統領“半導体の輸出規制強化法案に署名成立させる”",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97312",
-              "summary": "アメリカのトランプ大統領は、中国などへの先端半導体や半導体製造装置の輸出規制を強化する法案に署名し成立させる意向を明らかにしました。中国が強く反発しているほか、法案には、同盟国に対し半導体製造装置の輸…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798208244
-            },
-            {
-              "title": "神戸 食品メーカー「フジッコ」 240万件余の顧客情報流出",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97902",
-              "summary": "神戸市の食品メーカーの「フジッコ」は通販サイトのサーバーが外部から不正アクセスを受けた影響で、保存していたクレジットカード番号の一部など240万件余りの顧客情報が漏えいしたと発表しました。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798207949
-            },
-            {
-              "title": "2027年度予算案 閣議決定 151兆円超 過去最大 物価高に政治は",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
-              "summary": "弁当に国産牛肉。\n25日に発表された東京23区の消費者物価指数は上昇しました。\n物価高が続く状況に政治はどう対応するのか。\n政府は来年度の予算案を閣議決定。\n151兆円を超え、過去最大となりま…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798204786
-            },
-            {
-              "title": "マイナポータル不正アクセス 約30万人分 情報漏えいか",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97443",
-              "summary": "古川デジタル大臣は、オンライン上で行政手続きができる「マイナポータル」のシステムに不正なアクセスがあった影響で、およそ9000人分のマイナンバーを含む、およそ30万人分の個人情報が漏えいした可能性があ…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798197480
-            },
-            {
-              "title": "農水省 管理行き届かない農地の課税を強化へ 農地の集約化促す",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97758",
-              "summary": "耕作放棄に歯止めをかけるため、農林水産省は、管理が行き届いていない農地の所有者に対して指導を行えるようにし、従わない場合は固定資産税を1.8倍に増やす方針を示しました。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798195343
-            },
-            {
-              "title": "「セカンドストリート」展開の会社 顧客のクレカ情報漏えい",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97819",
-              "summary": "衣料品などの買い取り・販売を手がける「セカンドストリート」を展開する「セカンドリテイリング」は、不正アクセスを受けて、ネット通販を利用した顧客のクレジットカード番号の全桁や、セキュリティーコードを含む…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798194116
-            },
-            {
-              "title": "データセンター周辺住民が事業者提訴 全国初か 東京 昭島",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97653",
-              "summary": "東京・昭島市で進められているデータセンターなどの開発計画で、周辺環境が悪化するおそれがあるなどとして、近隣住民が25日、事業者に工事の差し止めを求める訴えを起こしました。原告側によりますと、データセン…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798193520
-            },
-            {
-              "title": "来年度予算案 閣議決定 総額151兆6587億円 過去最大【詳しく】",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
-              "summary": "政府は、25日の閣議で来年度、2027年度の予算案を決定しました。一般会計の総額を過去最大の151兆6587億円とする一方、税収を過去最高の99兆円余りと見込み、新たな国債発行額は39兆5120億円に…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798193432
-            },
-            {
-              "title": "総務相 岩手の系列異なる民放2社統合“社会的役割を一層期待”",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97442",
-              "summary": "岩手県にある日本テレビ系列のテレビ岩手とフジテレビ系列の岩手めんこいテレビが、来年4月に持ち株会社を設立し経営統合することを決めたことなどについて、藤井総務大臣は25日の閣議のあとの会見で、「ローカル…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798193180
-            },
-            {
-              "title": "コメ値下がりの1年 年明けから1600円余下落",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97523",
-              "summary": "全国のスーパーで12月20日までの1週間に販売されたコメの平均価格は、5キロあたり2727円でした。ことしのコメの販売価格は、過剰な在庫を背景に、去年の高値から一転して値下がりが続き、年明けからは16…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798191900
-            },
-            {
-              "title": "大手企業の冬ボーナス 平均104万9991円 2年連続で過去最高更新",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97705",
-              "summary": "大手企業のこの冬のボーナスは、従業員1人あたりの平均で104万9991円と、2025年の冬より4万5000円余り増加し、いまの方法で調査を始めた1981年以降、2年連続で過去最高を更新しました。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798190343
-            },
-            {
-              "title": "円相場 小幅な値動き “クリスマス休暇”の海外投資家多く",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97765",
-              "summary": "25日の東京外国為替市場、円相場は小幅な値動きとなりました。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798189999
-            },
-            {
-              "title": "1月使用分の電気料金 大手10社すべてで値下がり",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97648",
-              "summary": "1月に使用する分の電気料金は、政府による補助の影響で、大手10社すべてで前の月より値下がりします。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798186918
-            },
-            {
-              "title": "税制改正大綱を閣議決定 税収格差是正やEV税制など",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
-              "summary": "政府は、25日の閣議で来年度の税制改正大綱を決定しました。東京とそれ以外の地域との税収格差の是正に向けて、法人事業税のうち地方に再配分する割合を引き上げることなどが盛り込まれています。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798184877
-            },
-            {
-              "title": "防衛費 来年度予算案 過去最大の12.7兆円 今年度より3.9兆円増",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
-              "summary": "防衛省は来年度予算案に過去最大となる12兆7000億円の防衛費を計上しました。今年度の当初予算より3兆9000億円増え「新しい戦い方」に対応するための施策などを盛り込んでいます。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798184000
-            },
-            {
-              "title": "株価 クリスマス休暇の外国人投資家多く 小幅な値動き",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97415",
-              "summary": "25日の東京株式市場、クリスマスで休暇を取っている外国人投資家が多いことなどから取り引きは低調で、株価も小幅な値動きとなりました。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798183800
-            },
-            {
-              "title": "政府 内閣広報室関連経費に61億円計上 今年度予算の8倍超に",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97564",
-              "summary": "政府は来年度予算案に内閣広報室の関連経費として、61億円を計上しました。今年度の当初予算の8倍を超える金額となります。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798182054
-            },
-            {
-              "title": "来年度の整備新幹線の事業費は3900億円余に 国負担分は803億円",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97538",
-              "summary": "政府は、来年度の整備新幹線の事業費について、国、沿線自治体、それにJR各社の負担をあわせた総額で3900億円あまりになると発表しました。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798181880
-            },
-            {
-              "title": "国土交通省 メールシステムに不正アクセス 個人情報漏えいか",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97520",
-              "summary": "国土交通省は、今月16日にメールシステムが不正アクセスを受け、個人情報が漏えいしたおそれがあると発表しました。\n職員のメールの一部が第三者に閲覧された可能性があるということですが、漏えいした情報の内…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798178842
-            },
-            {
-              "title": "国交省 住宅ローン金利上昇で対策 10年固定型を提供へ",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97500",
-              "summary": "国土交通省は、金利の上昇に伴う住宅ローンの負担を軽減するため、来年春以降、10年間、金利が固定されるローンを従来より金利を抑え提供することを柱とした対策パッケージをまとめました。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798177220
-            },
-            {
-              "title": "きょうのおはBiz 12/25(金) 日産 トヨタとホンダから提携打診",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97311",
-              "summary": "NHKニュース「おはよう日本」で平日朝に放送している経済ニュースコーナー「おはBiz」。最新のビジネストレンドや働き方、お役立ちサービスやスタートアップ企業の情報など、ギュギュっとコンパクトにお届けし…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798171440
-            },
-            {
-              "title": "東京23区 12月の消費者物価指数 前年同月比3.1％上昇",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97285",
-              "summary": "東京23区の今月の消費者物価指数の速報値は、天候による変動が大きい生鮮食品を除いた総合で去年の同じ月と比べて3.1％上昇しました。\n上昇率が3％を上回るのは去年6月以来です。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798166172
-            },
-            {
-              "title": "11月の有効求人倍率 全国平均1.20倍 前月を0.01ポイント上回る",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261224de97166",
-              "summary": "ことし11月の有効求人倍率は全国平均で1.20倍で、前の月を0.01ポイント上回りました。厚生労働省は「半導体の需要の高まりなどで求人は増えているものの、仕事を探す人の数は横ばいで、人手不足の状況が続…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798155527
-            },
-            {
-              "title": "日産 トヨタとホンダから提携打診 ルノーの姿勢も焦点",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97245",
-              "summary": "経営再建中の日産自動車に対してトヨタ自動車とホンダがそれぞれ、関係強化に向けた提携を打診していることが明らかになりました。日産の判断は、日本の自動車業界の競争力にも大きく影響を与える可能性がありますが…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798147176
-            },
-            {
-              "title": "生命保険業界で賃上げ方針相次ぐ 6％超の引き上げも",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261224de97220",
-              "summary": "金利のある世界を迎え保険商品への関心が高まる中、生命保険業界では賃上げや初任給の引き上げによって専門性の高い人材を確保しようという動きが加速しています。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798143540
-            },
-            {
-              "title": "来年度予算案きょう閣議決定へ 一般会計は151.7兆円程度",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
-              "summary": "政府は25日、来年度（2027年度）の予算案を決定します。一般会計の総額を過去最大の151兆7000億円程度とする一方、新たな国債発行額は39兆5000億円程度に抑えるとしています。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798142280
-            },
-            {
-              "title": "麻生コンクリート工業“複数従業員が不正行為認識”と回答",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261224de97232",
-              "summary": "福岡県の麻生コンクリート工業が不正な生コンクリートを製造・出荷していた問題で、麻生コンクリート工業は、NHKの取材に対し、複数の従業員が不正な行為だと認識していたと明らかにしました。一方で、組織的な関…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798125600
             }
           ]
         },
@@ -1322,18 +1122,50 @@
           "name": "BBC Business",
           "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
           "status": "ok",
-          "updated": 1798698981,
+          "updated": 1798730540,
           "articles": [
+            {
+              "title": "Why has the US banned Chinese cars?",
+              "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+              "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+              "image": "",
+              "source": "BBC Business",
+              "published": 1798730196
+            },
+            {
+              "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+              "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+              "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+              "image": "",
+              "source": "BBC Business",
+              "published": 1798718815
+            },
+            {
+              "title": "Household energy bills forecast to fall in spring - but by just 1%",
+              "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+              "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+              "image": "",
+              "source": "BBC Business",
+              "published": 1798708919
+            },
+            {
+              "title": "Bet365 boss gets £276m payout but profits fall",
+              "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+              "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+              "image": "",
+              "source": "BBC Business",
+              "published": 1798704664
+            },
             {
               "title": "Trump signs legislation to ban Chinese cars from US market",
               "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
               "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
               "image": "",
               "source": "BBC Business",
-              "published": 1798694766
+              "published": 1798701623
             },
             {
-              "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+              "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
               "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
               "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
               "image": "",
@@ -1469,14 +1301,6 @@
               "published": 1798358618
             },
             {
-              "title": "The woman who went from bankruptcy to helping others with money woes",
-              "link": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
-              "summary": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1798356139
-            },
-            {
               "title": "Boxing Day sales footfall down 11% year on year",
               "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
               "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
@@ -1499,14 +1323,6 @@
               "image": "",
               "source": "BBC Business",
               "published": 1798278653
-            },
-            {
-              "title": "China warns of global economic chaos over US chip law",
-              "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-              "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1798207280
             },
             {
               "title": "Demand for cash jumps in Canada after cyber-attack warning",
@@ -1541,14 +1357,6 @@
               "published": 1798122311
             },
             {
-              "title": "Giant airship company goes into administration",
-              "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-              "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1798119268
-            },
-            {
               "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
               "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
               "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
@@ -1563,22 +1371,6 @@
               "image": "",
               "source": "BBC Business",
               "published": 1798038840
-            },
-            {
-              "title": "Why new US chip controls will be all but impossible to enforce",
-              "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-              "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1798019821
-            },
-            {
-              "title": "Festive 1p supermarket veg sale causes farmer fury",
-              "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-              "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1797951731
             },
             {
               "title": "We're optimistic about the new Spanish government",
@@ -1721,7 +1513,7 @@
           "name": "レスポンス",
           "url": "https://response.jp/rss/index.rdf",
           "status": "ok",
-          "updated": 1798698981,
+          "updated": 1798730541,
           "articles": [
             {
               "title": "マレリ再建計画を米裁判所が認可、40億ユーロ超の債務削減…なぜ今、日本企業が米国で？",
@@ -1754,14 +1546,6 @@
               "image": "",
               "source": "レスポンス",
               "published": 1798527603
-            },
-            {
-              "title": "住友化学、東レ系の韓国TBSKを子会社化へ…リチウムイオン二次電池用バッテリーセパレータ事業を強化",
-              "link": "https://response.jp/article/2026/12/29/420846.html",
-              "summary": "",
-              "image": "",
-              "source": "レスポンス",
-              "published": 1798523103
             }
           ]
         },
@@ -2207,8 +1991,16 @@
           "name": "Car Watch",
           "url": "https://car.watch.impress.co.jp/data/rss/1.0/car/feed.rdf",
           "status": "ok",
-          "updated": 1798698982,
+          "updated": 1798730541,
           "articles": [
+            {
+              "title": "スバル、「インプレッサ」日本仕様車の生産を2027年夏ごろに終了",
+              "link": "https://car.watch.impress.co.jp/docs/news/2167800.html",
+              "summary": "スバルは1月1日、「インプレッサ」の日本仕様車の生産を2027年夏ごろに終了すると発表した。",
+              "image": "",
+              "source": "Car Watch",
+              "published": 1798729200
+            },
             {
               "title": "現行初期型オーナーの目にはどう映った？ 「フェアレディZ」マイナーチェンジモデルの出来栄えやいかに",
               "link": "https://car.watch.impress.co.jp/docs/news/impression/2167688.html",
@@ -2352,14 +2144,6 @@
               "image": "",
               "source": "Car Watch",
               "published": 1798180715
-            },
-            {
-              "title": "無限、「シビック TYPE R」「Super-ONE」のコンセプトモデルを東京オートサロン2027に出展 無限パーツを装着した「MUGEN Super-ONE」も展示",
-              "link": "https://car.watch.impress.co.jp/docs/news/2168133.html",
-              "summary": "無限（M-TEC）は12月24日、幕張メッセ（千葉県千葉市）で2027年1月15日～17日に開催される「東京オートサロン 2027」の出展概要を発表した。2027年はコンセプトに「MUGEN POWER 2027」を掲げ、さまざまなカスタマイズの可能性を提案する四輪車を出展する。",
-              "image": "",
-              "source": "Car Watch",
-              "published": 1798179798
             }
           ]
         },
@@ -2965,8 +2749,16 @@
           "name": "JDN",
           "url": "https://www.japandesign.ne.jp/feed/",
           "status": "ok",
-          "updated": 1798458159,
+          "updated": 1798730541,
           "articles": [
+            {
+              "title": "JDN編集部の「そういえば、」 | 編集部の「そういえば、」―12 Visions 1 Year",
+              "link": "https://www.japandesign.ne.jp/column/souieba202612/",
+              "summary": "そういえば、先日、グラフィックデザイナーの小玉文さんからお誘いを受け、印刷加工の未来を考えるイベント「12 Visions 1 Year」に参加してきました！ 「12 Visions 1 Year」は、12社の印刷加工会 […]\n投稿 編集部の「そういえば、」―12 Visions 1 Year は デザイン情報サイト[JDN] に最初に表示されました。",
+              "image": "https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/12/souieba2612-840x560.jpg",
+              "source": "JDN",
+              "published": 1798711215
+            },
             {
               "title": "注目のデザイナー | 津川恵理",
               "link": "https://www.japandesign.ne.jp/designer/325_eri_tsugawa",
@@ -3069,8 +2861,16 @@
           "name": "AXIS",
           "url": "https://www.axismag.jp/feed/",
           "status": "ok",
-          "updated": 1798671703,
+          "updated": 1798730543,
           "articles": [
+            {
+              "title": "2026年AXIS Webで反響を呼んだ記事10選",
+              "link": "https://www.axismag.jp/posts/2026/12/736034.html",
+              "summary": "子どもの足元に落ちる日傘の影から、大阪・関西万博の大屋根リングまで。2026年にAXIS Webで反響を呼んだ記事から、10本を選びました。 01 影と遊ぶ、子どもの日傘 動物のような影を追いかけるうちに、子どもは自然と […]",
+              "image": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/05/831f2c16dcb597b6c31f566e3604c007-720x480.jpg",
+              "source": "AXIS",
+              "published": 1798723324
+            },
             {
               "title": "Design Shanghai 2026──デザインの生態系を育てる、中国の現在地",
               "link": "https://www.axismag.jp/posts/2026/12/735628.html",
@@ -3222,14 +3022,6 @@
               "image": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/12/main-720x405.png",
               "source": "AXIS",
               "published": 1797309410
-            },
-            {
-              "title": "庵治石の端材に新たな価値を与える AJI PROJECT、2度目のREADY MADE+を開催",
-              "link": "https://www.axismag.jp/posts/2026/12/732534.html",
-              "summary": "photo by Kenji Kagawa 香川県高松市を拠点に、庵治石からプロダクトを開発するAJI PROJECTが、福井県のataW（アタウ）で「READY MADE+」を12月20日まで開催している。石の加工工程 […]",
-              "image": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/11/0ff74184d47129b7d11d8e6ac2a60496-720x480.jpeg",
-              "source": "AXIS",
-              "published": 1797237747
             }
           ]
         },
@@ -3237,8 +3029,40 @@
           "name": "designboom",
           "url": "https://www.designboom.com/feed/",
           "status": "ok",
-          "updated": 1798671702,
+          "updated": 1798730541,
           "articles": [
+            {
+              "title": "the intimacy of spoons and how they can change the taste of food",
+              "link": "https://www.designboom.com/design/intimacy-spoons-how-changes-taste-food-cutlery/",
+              "summary": "experiments with the weight and material of cutlery reveal how the design of a spoon can influence flavor and our perception of a meal.\nThe post the intimacy of spoons and how they can change the taste of food appeared first on designboom.",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/intimacy-cutlery-spoons-change-taste-food-designboom-700-500x400-22b08q85r113.jpg",
+              "source": "designboom",
+              "published": 1798717821
+            },
+            {
+              "title": "a kitchen doubles as a library in this playful renovation of a 1950s apartment",
+              "link": "https://www.designboom.com/architecture/double-sided-kitchen-doubles-library-renovation-house-apartment-guillermo-trapiello/",
+              "summary": "designer guillermo trapiello turns an old apartment into a testing ground for furniture prototypes, domestic experiments and an ever-changing collection of objects.\nThe post a kitchen doubles as a library in this playful renovation of a 1950s apartment appeared first on designboom.",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/double-sided-kitchen-doubles-library-renovation-house-apartment-guillermo-trapiello-designboom-1-500x400-22b08q85r648.jpg",
+              "source": "designboom",
+              "published": 1798712602
+            },
+            {
+              "title": "yuji okitsu translates bao bao issey miyake’s geometric bags into optical lens installation in hong kong",
+              "link": "https://www.designboom.com/design/yuji-okitsu-bao-bao-issey-miyake-geometric-bags-optical-lens-installation-hong-kong/",
+              "summary": "drawing on the geometric transformation of bao bao issey miyake’s bags, yuji okitsu constructs faceted lens screens that reflect ambient light, mall scenery, and harbor views.\nThe post yuji okitsu translates bao bao issey miyake’s geometric bags into optical lens installation in hong kong appeared first on designboom.",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/yuji-okitsu-bao-bao-issey-miyake-geometric-bag-optical-lens-installation-hong-kong-designboom-700-500x400-22b08q85r134.jpg",
+              "source": "designboom",
+              "published": 1798703107
+            },
+            {
+              "title": "TOP 10: 2026’s most innovative homes under 65 sqm",
+              "link": "https://www.designboom.com/architecture/top-10-homes-under-65-sqm-of-2026/",
+              "summary": "from compact urban apartments to secluded cabins, we revisit ten small homes that make every square meter count.\nThe post TOP 10: 2026’s most innovative homes under 65 sqm appeared first on designboom.",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-the-most-inventive-homes-under-50-sqm-of-2026-designboom-1-copy-2-1-500x400-22b08q85r318.jpg",
+              "source": "designboom",
+              "published": 1798665920
+            },
             {
               "title": "tomas schats comments through poetic humor and sculptural in a play on reality",
               "link": "https://www.designboom.com/readers/tomas-schats-comments-through-poetic-humor-and-sculptural-in-a-play-on-reality/",
@@ -3286,38 +3110,6 @@
               "image": "https://www.designboom.com/wp-content/uploads/2026/12/brick-glass-block-screen-seoul-mill-765-design-headquarters-studio-heech-designboom-700-500x400-22b08q85r144.jpg",
               "source": "designboom",
               "published": 1798615558
-            },
-            {
-              "title": "TOP 10: 2026’s most innovative homes under 65 sqm",
-              "link": "https://www.designboom.com/architecture/top-10-homes-under-65-sqm-of-2026/",
-              "summary": "from compact urban apartments to secluded cabins, we revisit ten small homes that make every square meter count.\nThe post TOP 10: 2026’s most innovative homes under 65 sqm appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-the-most-inventive-homes-under-50-sqm-of-2026-designboom-1-copy-2-1-500x400-22b08q85r071.jpg",
-              "source": "designboom",
-              "published": 1798579520
-            },
-            {
-              "title": "mikko rikala layers global news headlines with images of nature to explore time",
-              "link": "https://www.designboom.com/art/mikko-rikala-global-news-headlines-images-nature-time/",
-              "summary": "the finnish artist combines delayed newspapers with photographs of natural phenomena to reconsider how we perceive the passing of time.\nThe post mikko rikala layers global news headlines with images of nature to explore time appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/mikko-rikala-global-news-headlines-images-nature-time-designboom-700-500x400-22b08q85r890.jpg",
-              "source": "designboom",
-              "published": 1798542342
-            },
-            {
-              "title": "zeo zhang’s fugue turns visitors’ typed feelings into falling, crystallizing light",
-              "link": "https://www.designboom.com/readers/zeo-zhang-fugue-on-the-weight-of-words-art-installation/",
-              "summary": "in los angeles, zeo zhang uses projection mapping and LED strands to give human language physical weight, gravity, and decay.\nThe post zeo zhang’s fugue turns visitors’ typed feelings into falling, crystallizing light appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/dbsub/471571/2026-12-16/zeo-zhangs-fugue-turns-visitors-typed-feelings-into-falling-crystallizing-light-700-6b223975cd69c-500x400-22b08q85r196.jpg",
-              "source": "designboom",
-              "published": 1798534655
-            },
-            {
-              "title": "WITHIN gives centuries-old indian craft new life through sculptural collectible furniture",
-              "link": "https://www.designboom.com/design/within-gives-centuries-old-indian-craft-new-life-through-sculptural-collectible-furniture/",
-              "summary": "working closely with master artisans, indian design studio WITHIN turns traditional materials and techniques into tactile furniture, lighting, sculpture, and custom woodwork made for present-day living.\nThe post WITHIN gives centuries-old indian craft new life through sculptural collectible furniture appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/within-designboom-700-500x400-22b08q85r418.jpg",
-              "source": "designboom",
-              "published": 1798531641
             }
           ]
         }
@@ -3332,7 +3124,7 @@
           "name": "CoinPost",
           "url": "https://coinpost.jp/?feed=rss2",
           "status": "ok",
-          "updated": 1798698983,
+          "updated": 1798730541,
           "articles": [
             {
               "title": "Delphi Digitalの2027年の仮想通貨市場展望、ビットコインは量子・AIリスクが重しに",
@@ -3359,9 +3151,9 @@
               "published": 1798682444
             },
             {
-              "title": "米政府が早期移行すべき暗号技術を明示、ビットコインや銀行が使う方式も該当",
+              "title": "米政府、銀行も使う暗号技術の期限を8年早め2027年末に ビットコインの方式も早期移行対象",
               "link": "https://coinpost.jp/?p=754045",
-              "summary": "米国家安全保障局（NSA）など5機関が31日、ポスト量子暗号への早期移行が必要な暗号技術4種類を示した。ビットコインやイーサリアムの署名方式も、名指しされていないが範囲に入り、銀行やWebサービスにも関係する。",
+              "summary": "米国家安全保障局（NSA）など5機関が31日、早期移行すべき暗号技術4種類を示した。ビットコインやイーサリアムの署名方式も、名指しされていないが範囲に入る。銀行も使うP-256は、使用期限が8年早まり2027年末となった。",
               "image": "",
               "source": "CoinPost",
               "published": 1798681833
@@ -3468,8 +3260,112 @@
           "name": "Cointelegraph Japan",
           "url": "https://jp.cointelegraph.com/rss",
           "status": "ok",
-          "updated": 1798698982,
+          "updated": 1798730541,
           "articles": [
+            {
+              "title": "ビットコイン、年明け3日間は11年連続上昇 1月をプラスで終えたのは5回だけ",
+              "link": "https://cointelegraph.jp/markets/bitcoin-first-three-days-january-11-year-streak-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "ビットコインのドル建て価格を3日間ずつ、初日をずらして365通り調べた。直近11回すべてで値上がりしたのは1月1〜3日だけだった。ところが、3日の終値を起点にすると、月末までに11回中8回は値下がりしていた。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798729662
+            },
+            {
+              "title": "ビットコインはゾンビだらけの世界でも使えるか 電力と通信が途絶えたとき、取引記録はどうなる？",
+              "link": "https://cointelegraph.jp/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "台帳のコピーが一つ残ればビットコインは生き延びる。では、目の前の相手に代金を払えるか。ゾンビ映画の世界を借りて、衛星や無線で送金する技術とその限界を専門家に聞いた。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798725360
+            },
+            {
+              "title": "アルゼンチン、投資による市民権取得で暗号資産払いを認めず 国庫への拠出か米ドル建て国債の購入に限定",
+              "link": "https://cointelegraph.jp/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "アルゼンチンは投資で市民権を申請する外国人に、50万ドル（約8123万円）の拠出か100万ドル（約1億6247万円）以上の国債購入を求める。いずれも国内銀行を通じた外貨送金が必要だ。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798722180
+            },
+            {
+              "title": "ビットコインは米国の退職年金に広がるか 金融3社が見る2027年、株トークンや予測市場にも変化",
+              "link": "https://cointelegraph.jp/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "米国で退職年金の運用先を選ぶ際の法的リスクが軽くなり、銀行は営業時間外に国債を担保として動かし始めた。金融3社の見通しから、暗号資産と既存の金融が接近する三つの場面を探る。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798719120
+            },
+            {
+              "title": "実家に忘れたビットコインが数百万ドルに 大学時代に1万ドルで買い、25歳で気づいた女性",
+              "link": "https://cointelegraph.jp/magazine/3-people-who-unexpectedly-became-crypto-millionaires-and-one-who-didnt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "卒業の日に受け取った茶封筒を、夫との会話でふと思い出した。ビットコインで思いがけず大金を手にした女性と、大学でもらったコインを10倍で売って喜んだ男性。その後の人生はどう変わったのか。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798716180
+            },
+            {
+              "title": "ビットコイン、70％上がっても2026年の高値に届かない 2027年末の価格を独自試算",
+              "link": "https://cointelegraph.jp/markets/bitcoin-2027-price-outlook-200-day-average-halving-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "ビットコインが10万ドル（約1625万円）を取り戻すには、足元の2倍以上に上がる必要がある。過去3回の半減期を控えた年の値動きを、現在の200日移動平均に当てはめると、届くのは1回だけだった。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798714380
+            },
+            {
+              "title": "BitMartで暗号資産の不正移転、被害総額は未公表 創業者と暫定清算人が管理責任を巡り対立",
+              "link": "https://cointelegraph.jp/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "8月から出金を待つ利用者がいる暗号資産取引所BitMartで、12月に資産の不正移転が相次いだ。ウォレットの鍵の引き渡しと移行の遅れを巡り、双方の主張が食い違っている。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798712760
+            },
+            {
+              "title": "コインベースのビットコイン無期限先物、清算機関の変更も 米裁判で争う「先物」と「スワップ」の違い",
+              "link": "https://cointelegraph.jp/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "米当局は暗号資産の無期限先物をスワップとしてすぐに上場し直せるとみる。一方、コインベースが利用する清算機関にはスワップを扱う認可がない。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798710420
+            },
+            {
+              "title": "ポリゴンのステーブルコイン送金、年間1兆ドル突破 件数の約9割は100ドル未満",
+              "link": "https://cointelegraph.jp/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "ポリゴンで今年、ステーブルコインの送金額が1兆ドル（約162兆円）を超えた。中南米などで決済への採用が進む一方、予測市場ポリマーケットだけでも13億5000万件の取引があった。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798707240
+            },
+            {
+              "title": "ブラジルの暗号資産取引所がサービス停止 15チェーンで約670万ドル流出か、調査会社が推計",
+              "link": "https://cointelegraph.jp/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "ブラジル・ビットコインのウォレットで異常が見つかった。分析会社によると、最初に警報が出た後にも約250万ドル（約4億円）が外部に移った。取引所は損失額を公表していない。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798705260
+            },
+            {
+              "title": "ジーキャッシュ、匿名取引の証明も耐量子化へ 共同創業者が数週間以内の実現を目指す",
+              "link": "https://cointelegraph.jp/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "ジーキャッシュは12月17日に公開型アドレスで耐量子署名を導入した。次に目指すのは、送金の相手や金額を伏せたまま取引の正しさを証明する仕組みの更新だ。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798702680
+            },
+            {
+              "title": "XRP、20日分の上げ幅の76％が4日で消える ビットコインとイーサは約8割を維持",
+              "link": "https://cointelegraph.jp/markets/xrp-erases-three-quarters-december-rebound-bitcoin-ether-yen?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "円建てのXRPは12月5日から25日までに12％上昇し、そこから4日で8％下げた。ビットコインとイーサもそろって下げたが、安値から積み上げた値上がり分の大半を保っている。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798701180
+            },
+            {
+              "title": "ソラナの融資サービスSaveが終了へ 新規借り入れを停止、1月12日に残る取引を解消",
+              "link": "https://cointelegraph.jp/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "5年以上続いた分散型金融サービスSaveが約1万ドル（約162万円）の被害を受け、翌日に終了を発表した。公式サイトから資産を引き出せるのは3月1日までとなる。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798699560
+            },
             {
               "title": "21シェアーズ、米暗号資産ETF9本を1月に終了へ イーサ、ソラナ、ドージコインの3本は28日に取引停止",
               "link": "https://cointelegraph.jp/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3605,110 +3501,6 @@
               "image": "",
               "source": "Cointelegraph Japan",
               "published": 1798626420
-            },
-            {
-              "title": "ビットコインの恐怖指数、今年は37日も1桁に 1週間後に値上がりしたのは何日？",
-              "link": "https://cointelegraph.jp/markets/bitcoin-fear-greed-index-single-digits-seven-day-returns-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "暗号資産の恐怖・強欲指数が1桁だった日は、過去8年分の公表値を合わせても19日。今年は12月29日までにその倍近くに達した。連日の急落をひとまとめにすると、反発の見え方が変わる。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798623240
-            },
-            {
-              "title": "ロシア、暗号資産の売却益に2028年から源泉徴収 取引所などがルーブル残高から天引き",
-              "link": "https://cointelegraph.jp/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "ロシアでは2027年から暗号資産の取引益に最高22％の累進税率が適用される。翌年から取引所や証券会社などが所得税を差し引く。USDTの取引を巡る付加価値税の扱いも変わる。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798620060
-            },
-            {
-              "title": "イーサリアムのステーキング、リドが耐量子化へ 新しい鍵の登録案、1月11日に投票開始へ",
-              "link": "https://cointelegraph.jp/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "イーサリアムの大型更新「イザール」に備え、リドが運営事業者に新たな暗号鍵の登録を認める案を示した。実際に鍵を使うには、もう一度投票が必要になる。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798616160
-            },
-            {
-              "title": "Aave、4億7700万ドルの融資残高を減らす案 ステーキング報酬を担保評価に上乗せせず",
-              "link": "https://cointelegraph.jp/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "新規の融資を止めても、借り手に利益が出る限り既存の借り入れは残る。Aaveのリスク助言会社は、担保評価に使う交換比率を固定し、返済を促す案を提出した。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798609920
-            },
-            {
-              "title": "韓国の暗号資産取引所にマーケットメーカー解禁案 公取委が支持、売値と買値の差を縮める狙い",
-              "link": "https://cointelegraph.jp/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "取引が少ない銘柄では、小口の注文でも価格が急変しやすい。韓国の公正取引委員会は認可業者が継続的に売値と買値を示す制度を後押しするが、法案審議は政争で止まっている。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798604580
-            },
-            {
-              "title": "カザフスタン、国内で採掘したビットコインを国家準備に 規制料金で電力を使う業者が一部を拠出",
-              "link": "https://cointelegraph.jp/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "カザフスタンで採掘業者が電力の供給を受ける見返りに、採掘したビットコインの一部を国に納める制度が動き出した。政府は暗号資産の準備枠に2年で計7億ドル（約1139億円）を割り当てている。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798600260
-            },
-            {
-              "title": "ビットコイン、ドル建て終値が4年前を下回った日はゼロ 5年前との比較では今年だけで24日、なぜ逆転？",
-              "link": "https://cointelegraph.jp/markets/bitcoin-four-five-year-price-comparison-december-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "ビットコインのドル建て終値6008日分を調べた。5年前の同日を下回ったのは過去に33日。このうち22日が今年の12月に集中した。28日は前日比で下落したのに、5年前との比較ではプラスに転じた。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798597260
-            },
-            {
-              "title": "コインベースへの攻撃は66分、準備は約19カ月か BitOKが追った340回のテスト",
-              "link": "https://cointelegraph.jp/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "クリスマスに米コインベースの自己資金が流出した事件で、ブロックチェーン分析会社BitOKが攻撃者の動きを2025年5月までさかのぼった。被害額を巡っては同社の推計と取引所の説明に隔たりがある。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798594680
-            },
-            {
-              "title": "米ビットコイン現物ETF、3営業日で4億4940万ドル純流入 年初来ではなお74億ドルの流出超",
-              "link": "https://cointelegraph.jp/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "クリスマスを挟んで米ビットコイン現物ETFに買いが戻った。12月28日時点で年内の取引は残り3日。2024年の取引開始以来、初めて年間で純流出となる可能性が高い。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798591560
-            },
-            {
-              "title": "ビットコイン、安値から一時25％反発 「実現時価総額」は1カ月で6.6％減、なぜ逆に動く？",
-              "link": "https://cointelegraph.jp/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "ビットコインが高値で買った人の手を離れ、安値で次の持ち主に渡っている。グラスノードによると、実現時価総額の月間減少率は少なくとも2020年以降で最大だった。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798585980
-            },
-            {
-              "title": "Gemini 4のコード流出、Claudeは端末情報の収集を停止 チャット履歴への影響を2社の発表で検証",
-              "link": "https://cointelegraph.jp/news/gemini-4-code-theft-claude-device-test-chat-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "グーグルが試験環境への侵入を公表した一方、アンソロピックは不正利用を調べる自社のテストを停止した。会社のパソコンで個人用のClaudeを使っていた人も、調査対象に含まれた可能性がある。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798583880
-            },
-            {
-              "title": "メタプラネット、ビットコイン還元カードの事前登録開始 ナッジとVisaブランドで発行へ",
-              "link": "https://cointelegraph.jp/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "日々の買い物でビットコインが貯まる「メタプラネットカード」。事前登録者には申し込みの開始を優先的に案内する。還元率や上限は後日公表する。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798581840
-            },
-            {
-              "title": "ビットコインは週間5.9％高、イーサとXRPも上昇 主要アルトコインの上昇率・下落率上位3銘柄は？",
-              "link": "https://cointelegraph.jp/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "クリスマスにビットコインが一時5万ドル（約813万円）を回復した週、主要アルトコインではジーキャッシュが18.5％上げた。米コインベースの資金流出からイーサリアムの耐量子化まで、先週の動きを振り返る。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798552620
             }
           ]
         }
@@ -3723,8 +3515,48 @@
           "name": "NHK 国際",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
           "status": "ok",
-          "updated": 1798698982,
+          "updated": 1798730541,
           "articles": [
+            {
+              "title": "トルコ ロシア製の地対空ミサイルを国外へ移送",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261231de99805",
+              "summary": "アメリカから最新鋭のステルス戦闘機の調達を目指すトルコは、アメリカとの関係が悪化する原因となったロシア製の地対空ミサイルシステムを国外へ移送したと発表しました。トルコとしてはアメリカとの長年の外交課題…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798729749
+            },
+            {
+              "title": "カシミール地方のインド直轄地で雪崩 28人死亡60人不明",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261231de99786",
+              "summary": "インド政府が直轄地とするジャム・カシミールで雪崩が発生し、これまでに28人が死亡したほか、60人の行方が分からなくなっていて、軍や警察が救助活動にあたっています。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798725264
+            },
+            {
+              "title": "“トランプ大統領がイランへの大規模攻撃再開検討”米メディア",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261231de99756",
+              "summary": "アメリカの複数のメディアは、トランプ大統領が、イランに対する大規模な軍事攻撃の再開を本格的に検討していると報じました。一方で、攻撃の規模などをめぐって意見が分かれ、トランプ大統領は最終的な決定を行って…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798711314
+            },
+            {
+              "title": "トランプ大統領 中国車などの販売を禁止する法案に署名",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261231de99716",
+              "summary": "アメリカのトランプ大統領は、中国などの自動車についてアメリカ国内での販売や生産を原則、禁止する法案に署名しました。法律の成立によって中国車はアメリカ市場から長期にわたって事実上、締め出されることになり…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798709072
+            },
+            {
+              "title": "トランプ大統領がキューバ攻撃を議会に通知 米ロが電話会談も",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261231de99636",
+              "summary": "キューバへの軍事攻撃をめぐり、アメリカの複数のメディアは、トランプ大統領が議会に対して29日付けの書簡で攻撃について正式に通知したと伝えました。アメリカの複数のメディアによりますと、書簡では、キューバ…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798702080
+            },
             {
               "title": "中国 「反スパイ法」新たな実施条例 AIやドローン利用が対象に",
               "link": "https://news.web.nhk/newsweb/na/nd-20261231de99683",
@@ -3755,15 +3587,7 @@
               "summary": "沖縄県の尖閣諸島周辺の「接続水域」を中国海警局の船が31日も航行し、ことし1年間に中国当局の船が接続水域を航行した日数は358日となって、これまでで最も多くなりました。\n第11管区海上保安本部によりま…",
               "image": "",
               "source": "NHK 国際",
-              "published": 1798686326
-            },
-            {
-              "title": "トランプ大統領がキューバ攻撃を議会に通知 米ロが電話会談も",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261231de99636",
-              "summary": "キューバへの軍事攻撃をめぐり、アメリカの複数のメディアは、トランプ大統領が議会に対して29日付けの書簡で攻撃について正式に通知したと伝えました。アメリカの複数のメディアによりますと、書簡では、キューバ…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798685160
+              "published": 1798686300
             },
             {
               "title": "グテーレス事務総長が国連をあとに 正式な後任決まらぬまま",
@@ -3955,7 +3779,7 @@
               "summary": "アメリカがキューバの軍事施設を攻撃したことをめぐり、政府関係者の間では進出企業の数や貿易量を踏まえると、日本経済への直接の影響は限定的ではないかという見方が出ています。\nただ、外国為替市場ではいわゆ…",
               "image": "",
               "source": "NHK 国際",
-              "published": 1798488820
+              "published": 1798488780
             },
             {
               "title": "【政府対応】米キューバ攻撃で現地の日本人保護に万全期す方針",
@@ -4228,78 +4052,6 @@
               "image": "",
               "source": "NHK 国際",
               "published": 1798214220
-            },
-            {
-              "title": "トランプ大統領“半導体の輸出規制強化法案に署名成立させる”",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97312",
-              "summary": "アメリカのトランプ大統領は、中国などへの先端半導体や半導体製造装置の輸出規制を強化する法案に署名し成立させる意向を明らかにしました。中国が強く反発しているほか、法案には、同盟国に対し半導体製造装置の輸…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798208244
-            },
-            {
-              "title": "北京 冬でも楽しみたい 中国伝統の「夏の音」",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261218de93957",
-              "summary": "中国 北京では、夏場に鳴くキリギリスの一種「グオグオ」を冬まで大切に育てて、鳴く音を楽しむ文化があります。\n近年は、都市化とともに少しずつ姿を消しつつある伝統ですが、いまも守り続ける人たちも。\n古…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798195400
-            },
-            {
-              "title": "【動画】トルコの郷土料理「ベイラン」 冬に大人気 その味は？",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261214de91184",
-              "summary": "冬になると氷点下の冷え込みになることもあるトルコ南部のガジアンテプ\n羊の肉とお米、とうがらしなどのスパイスを入れて強い火力で煮込むのが、郷土料理の「ベイラン」です\n地元の人たちに大人気の「ベイラン…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798190034
-            },
-            {
-              "title": "茂木外相 1月初旬に東南アジア3か国訪問を発表",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97573",
-              "summary": "茂木外務大臣は年明けからインドネシアやカンボジアなど東南アジア3か国を歴訪すると発表しました。12月に決定した新たな安全保障関連の3文書の内容などを説明し、具体的な協力を進めていく契機にしたいとしてい…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798183680
-            },
-            {
-              "title": "【詳細】ロシア ウクライナに軍事侵攻（12月25日の動き）",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261111de74086",
-              "summary": "ロシアによるウクライナに対する軍事侵攻が続いています。\nウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる25日（日本時間）の動きを…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798176360
-            },
-            {
-              "title": "イラク首相が来月訪日 9年ぶりの首脳会談へ",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97438",
-              "summary": "イラクのザイディ首相が来月日本を訪れ、高市総理大臣と首脳会談を行うことになりました。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798170347
-            },
-            {
-              "title": "“キリスト生誕地”でクリスマスのミサ ガザ地区の平和願う",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97313",
-              "summary": "イエス・キリストの生誕の地とされるパレスチナのベツレヘムでクリスマスのミサが行われ、集まった人からはイスラエル軍の攻撃が続くガザ地区の平和を願う声が聞かれました。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798165724
-            },
-            {
-              "title": "米国防総省が新サイバー戦略 対中抑止や民間企業活用を重視",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97266",
-              "summary": "アメリカ国防総省は、新しいサイバー戦略を公表し、民間企業の能力を活用しながらアメリカ本土の防衛と中国の抑止に力を入れていくとしていて、IT企業などとの連携をさらに強めていく方針です。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798162951
-            },
-            {
-              "title": "ロシアが日本企業幹部16人を入国禁止に 日本の制裁に対抗",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97272",
-              "summary": "ロシアは、ウクライナ支援などに取り組む日本企業の幹部16人に対し、ロシアへの入国を無期限で禁止しました。ウクライナ情勢をめぐり日本政府がロシアに科した制裁への対抗措置だとしています。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798161480
             }
           ]
         },
@@ -4307,15 +4059,31 @@
           "name": "BBC World",
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
           "status": "ok",
-          "updated": 1798698982,
+          "updated": 1798730541,
           "articles": [
+            {
+              "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+              "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+              "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798728956
+            },
+            {
+              "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+              "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+              "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798720397
+            },
             {
               "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
               "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
               "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
               "image": "",
               "source": "BBC World",
-              "published": 1798698761
+              "published": 1798714357
             },
             {
               "title": "Trump signs legislation to ban Chinese cars from US market",
@@ -4323,10 +4091,18 @@
               "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
               "image": "",
               "source": "BBC World",
-              "published": 1798694766
+              "published": 1798701623
             },
             {
-              "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+              "title": "Former Liberia vice-president ordered back to prison over drug charges",
+              "link": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+              "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798699732
+            },
+            {
+              "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
               "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
               "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
               "image": "",
@@ -4340,14 +4116,6 @@
               "image": "",
               "source": "BBC World",
               "published": 1798679769
-            },
-            {
-              "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-              "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-              "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798664607
             },
             {
               "title": "Watch: On the ground in Cuba after US strikes",
@@ -4898,8 +4666,56 @@
           "name": "gamebiz",
           "url": "https://gamebiz.jp/feed.rss",
           "status": "ok",
-          "updated": 1798698984,
+          "updated": 1798730542,
           "articles": [
+            {
+              "title": "アニプレックス、『Fate/EXTRA Record』のオープニング映像を「TYPE-MOON Project 大晦日TVスペシャル2026」内にて公開",
+              "link": "https://gamebiz.jp/news/437361",
+              "summary": "アニプレックスは、本日（12月31日）、ノーツが企画を手掛ける家庭用ゲーム『Fate/EXTRA Record』（PS5／PS4／Switch 2／Switch／Steam）のオープニング映像を「TYPE-MOON Project 大晦日TVスペシャル2026」内にて公開したことを発表した。\n合わせてオープニング主題歌の情報も公開した。\n■『Fate/EXTRA Record…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798724100
+            },
+            {
+              "title": "エンタメ企業の株価、ホビー関連躍進 ハピネットが上昇率トップ、時価総額ではソニー・任天堂が突出【2026年振り返り】",
+              "link": "https://gamebiz.jp/news/437385",
+              "summary": "2026年の東京株式市場におけるゲーム・アニメなどエンターテインメント関連企業の株価を振り返ると、ホビー・玩具関連企業の躍進が目立った。年間株価騰落率では、ハピネット<7552>が131.0%上昇してトップとなったほか、タカラトミー<7867>が86.6%、フリュー<6238>が78.3%、バンダイナムコHD<7832>が72.9%と上位に並んだ。\n一方、スマートフォンゲームを中心とする企…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798708200
+            },
+            {
+              "title": "アニメデータインサイトラボが「2027年アニメ業界トレンド予測」を発表 2026年予測の答え合わせと、データ・ビジネスの両面から見た8つの展望",
+              "link": "https://gamebiz.jp/news/437399",
+              "summary": "ブシロード<7803>のグループ分析組織にあたるアニメデータインサイトラボは、「2027年アニメ業界トレンド予測」を発表いたします。2025年末に発表した2026年のトレンド予測の答え合わせを行ったうえで、エンタメデータアナリストの湯通堂圭祐がデータ分析の視点から、エンタメビジネスプロデューサーの大貫佑介がマーケティング・現場の視点から、2027年のアニメ業界を予測しました。\n■はじ…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798708080
+            },
+            {
+              "title": "Cygames、『グラブル』で「マカラ」(ニューイヤー)、「ベルメルヴォルク」(リミテッド)らが登場のレジェンドフェス開催 「2027 迎春スキンセット」も",
+              "link": "https://gamebiz.jp/news/437398",
+              "summary": "Cygamesは、『グランブルーファンタジー』においてレジェンドフェスを12月31日12:00より開始した。レジェンドガチャに新たな装備が登場する。さらに「2027 迎春スキンセット」を販売することを発表した。\n■レジェンドフェス開催!\n【提供期間】2026年12月31日12:00～2027年1月3日18:59\n●内容・レジェンドガチャで SS レア装備の出現する確率が、通常3%…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798703760
+            },
+            {
+              "title": "CRI・ミドルウェア、ゲームで培った技術を他産業へ 事業領域の拡大を見据え人材戦略も転換",
+              "link": "https://gamebiz.jp/news/437381",
+              "summary": "CRI・ミドルウェア<3698>は、ゲーム事業で培ってきた音声・映像関連技術をモビリティやオンラインコミュニケーションなど他産業へ展開する方針のもと、人材の確保・育成を強化している。2030年度に売上高100億円を目指す中期経営計画の実現に向け、従来の技術力を深耕する人材に加え、新たな事業や市場を切り開く人材の育成・獲得を進める。\n同社は設立以来、音声・映像関連の独自技術を研究開発し、ミド…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798699800
+            },
+            {
+              "title": "まんだらけ、26年11月の月次売上高は15％増の16億2400万円 「大まん祭」好評、ゴジラを特集した「まんだらけZENBU」好調",
+              "link": "https://gamebiz.jp/news/437386",
+              "summary": "まんだらけ<2652>の2026年11月の月次売上高は、全店合計で前年同月比15.3%増の16億2400万円となり、11月として過去最高を更新した。既存店売上高も同11.0%増の15億6200万円と2桁成長を確保しており、堅調な販売が続いている。\n同社によると、11月21日から23日まで東京・秋葉原UDXで開催した「大まん祭」が好評を博し、売上高の増加に大きく貢献した。また、各店…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798699140
+            },
             {
               "title": "Joygame SelectとBahuzu Games、5対5のアクションスポーツゲーム『Galanos』最新のゲームプレイトレーラーを公開",
               "link": "https://gamebiz.jp/news/437396",
@@ -5005,60 +4821,12 @@
               "published": 1798623480
             },
             {
-              "title": "まんだらけ、26年11月の月次売上高は15％増の16億2400万円 「大まん祭」好評、ゴジラを特集した「まんだらけZENBU」好調",
-              "link": "https://gamebiz.jp/news/437386",
-              "summary": "まんだらけ<2652>の2026年11月の月次売上高は、全店合計で前年同月比15.3%増の16億2400万円となり、11月として過去最高を更新した。既存店売上高も同11.0%増の15億6200万円と2桁成長を確保しており、堅調な販売が続いている。\n同社によると、11月21日から23日まで東京・秋葉原UDXで開催した「大まん祭」が好評を博し、売上高の増加に大きく貢献した。また、各店舗でも個別…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798622760
-            },
-            {
-              "title": "【2026年振り返り】エンタメ企業の株価、ホビー関連躍進 ハピネットが上昇率トップ、時価総額ではソニー・任天堂が突出",
-              "link": "https://gamebiz.jp/news/437385",
-              "summary": "2026年の東京株式市場におけるゲーム・アニメなどエンターテインメント関連企業の株価を振り返ると、ホビー・玩具関連企業の躍進が目立った。年間株価騰落率では、ハピネット<7552>が131.0%上昇してトップとなったほか、タカラトミー<7867>が86.6%、フリュー<6238>が78.3%、バンダイナムコHD<7832>が72.9%と上位に並んだ。\n一方、スマートフォンゲームを中心とする企…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798617900
-            },
-            {
               "title": "TOHO Games、『ハイキュー!! ALL Challengers』の事前登録者数が60万人を突破",
               "link": "https://gamebiz.jp/news/437365",
               "summary": "東宝<9602>のゲーム事業レーベル「TOHO Games（トウホウゲームス）」は、本日（12月30日）、同社が企画・制作・配信、G2 Studiosが開発・運営を行うアニメ「ハイキュー!!」の新作スマートフォン向けゲーム『ハイキュー!! ALL Challengers（オールチャレンジャーズ）』の事前登録者数が60万人を突破したことを発表した。\n■事前登録者数60万人突破！\n…",
               "image": "",
               "source": "gamebiz",
               "published": 1798617600
-            },
-            {
-              "title": "【ゲームエンタメ株概況(12/30)】コナミグループなど家庭用ゲーム大手株が買われる AIセキュリティ関連のHEROZも高い タカラトミーは続伸",
-              "link": "https://gamebiz.jp/news/437384",
-              "summary": "2026年の大納会となる12月30日の東京株式市場では、日経平均は続伸し、前日比304.65円高の6万1060.46円で取引を終えた。方向感に乏しい市場環境の中で非AI関連株の一角に物色の矛先が向かう展開となった。\n中で、コナミグループ<9766>が年初来高値を更新するなど、家庭用ゲーム大手株が非AI関連株物色の流れに乗って買われた。\n米国で不正侵入によりグーグルの生成AI「Ge…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798615500
-            },
-            {
-              "title": "Revolution IndustryとLight Up Games、スカイパンクの世界観で艦隊を指揮するサンドボックスゲーム『Airship 2: Kingdoms Ablaze』を発表",
-              "link": "https://gamebiz.jp/news/437383",
-              "summary": "Revolution IndustryとLight Up Gamesは、2026年12月15日(現地時間)、スカイパンクの世界観で艦隊を指揮するサンドボックスゲーム『Airship 2: Kingdoms Ablaze』を発表した。本作は2023年にリリースされた『Airship: Kingdoms Adrift』の続編にあたり、現在Steamストアページにてウィッシュリストの登録およびプレ…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798612260
-            },
-            {
-              "title": "インディーゲーム開発者EbiEbi氏、ルーレットによって行動を決定するRPG『ONEXZ First and Last』を2027年1月21日にリリース",
-              "link": "https://gamebiz.jp/news/437382",
-              "summary": "インディーゲーム開発者のEbiEbi氏は、新作『ONEXZ First and Last』を2027年1月21日にPC(Steam)向けに発売する。価格は515円で、今後はDLsiteやitch.ioでの販売も予定している。\n本作は、回転するルーレットによって行動を決定するRPG。プレイヤーは塔を登る冒険者となり、立ちはだかる敵と戦いながら、倒した敵から得た力を組み込んで自分だけのルーレッ…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798610880
-            },
-            {
-              "title": "WEMADE、『ファンタスティックベースボール：日米プロ』のサービスを2026年12月30日をもって終了",
-              "link": "https://gamebiz.jp/news/437380",
-              "summary": "WEMADEは、『ファンタスティックベースボール：日米プロ』のサービスを2026年12月30日13時をもって終了した。\n本作は、NPBとMLB、MLB Playersの公式ライセンスを全て取得したモバイル野球ゲーム。2025年5月29日よりサービスを開始しており、サービス開始から約1年7ヵ月でのサービス終了となる。\n一般社団法人日本野球機構承認™/© 2025 MLBOffici…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798607940
             }
           ]
         },
