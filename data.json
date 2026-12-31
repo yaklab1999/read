@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": 1798730543,
+  "updated": 1798754031,
   "categories": [
     {
       "id": "ai",
@@ -3515,8 +3515,24 @@
           "name": "NHK 国際",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
           "status": "ok",
-          "updated": 1798730541,
+          "updated": 1798754029,
           "articles": [
+            {
+              "title": "ロシア・ウクライナ 年末年始の停戦続く 双方が違反行為を主張",
+              "link": "https://news.web.nhk/newsweb/na/nd-20270101de99829",
+              "summary": "ロシアとウクライナは年末年始にあわせた48時間の停戦期間に入り、これまでにミサイルなどを使った大規模な攻撃は伝えられていません。ただ、双方が相手の違反行為を主張していて、停戦が維持されるかが焦点です。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798749279
+            },
+            {
+              "title": "中国 習近平国家主席が新年祝辞 党大会に向けて団結呼びかけ",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261231de99815",
+              "summary": "中国の習近平国家主席は新年のメッセージで、2027年後半に開かれる5年に1度の共産党大会について「中国式現代化の壮大な青写真を描く」と述べ、団結を呼びかけました。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798745880
+            },
             {
               "title": "トルコ ロシア製の地対空ミサイルを国外へ移送",
               "link": "https://news.web.nhk/newsweb/na/nd-20261231de99805",
@@ -3531,7 +3547,7 @@
               "summary": "インド政府が直轄地とするジャム・カシミールで雪崩が発生し、これまでに28人が死亡したほか、60人の行方が分からなくなっていて、軍や警察が救助活動にあたっています。",
               "image": "",
               "source": "NHK 国際",
-              "published": 1798725264
+              "published": 1798725240
             },
             {
               "title": "“トランプ大統領がイランへの大規模攻撃再開検討”米メディア",
@@ -4059,15 +4075,15 @@
           "name": "BBC World",
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
           "status": "ok",
-          "updated": 1798730541,
+          "updated": 1798754029,
           "articles": [
             {
-              "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+              "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
               "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-              "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+              "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
               "image": "",
               "source": "BBC World",
-              "published": 1798728956
+              "published": 1798748131
             },
             {
               "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
@@ -4210,8 +4226,64 @@
           "name": "AUTOMATON",
           "url": "https://automaton-media.com/feed/",
           "status": "ok",
-          "updated": 1798698982,
+          "updated": 1798754029,
           "articles": [
+            {
+              "title": "『Fate/Grand Order（FGO）』、『魔法使いの夜』コラボイベント復刻決定、1月6日から。「まほよ」のキャラクターたちのその後が、再び読める",
+              "link": "https://automaton-media.com/articles/newsjp/20270101-488048/",
+              "summary": "FGO PROJECTは1月1日、『Fate/Grand Order（FGO）』の最新情報を公開した。『魔法使いの夜』とのコラボイベント「魔法使いの夜アフターナイト／隈乃温泉殺人事件 ～駒鳥は見た！ 魔法使いは二度死ぬ～」の復刻開催が決定。1月6日18時から開幕予定となっている。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798734137
+            },
+            {
+              "title": "マルチ強盗FPS『PAYDAY 3』期間限定で無料配布中、Epic Gamesストアにて。定価3500円のゲーム",
+              "link": "https://automaton-media.com/articles/newsjp/20270101-488042/",
+              "summary": "Epic Gamesストアにて1月1日、『PAYDAY 3』の無料配布が開始された。配布期間は1月8日午前1時まで。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798732881
+            },
+            {
+              "title": "『Fate/Grand Order（FGO）』蒼崎橙子が、星5キャスターとしてついに登場。宝具「伽藍の洞」を携え、2027年のお正月サーヴァントに",
+              "link": "https://automaton-media.com/articles/newsjp/20270101-488035/",
+              "summary": "FGO PROJECTは12月31日、『Fate/Grand Order（FGO）』の最新情報を公開。2027年のお正月のサーヴァントとして、蒼崎橙子が星5キャスターとして登場する。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798731118
+            },
+            {
+              "title": "『ウマ娘』モーリスがいきなり育成ウマ娘として実装。マイルで活躍した優駿が、突然ウマ娘化してゲーム内に",
+              "link": "https://automaton-media.com/articles/newsjp/20270101-487887/",
+              "summary": "Cygamesは2026年12月31日、『ウマ娘 プリティーダービー』の最新情報を公開した。育成ウマ娘としてモーリスがサプライズ実装された。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798729235
+            },
+            {
+              "title": "AUTOMATONライター陣が選ぶ「ゲーム・オブ・ザ・イヤー 2026」",
+              "link": "https://automaton-media.com/articles/columnjp/20261231-487997/",
+              "summary": "大晦日を飾る本稿では、1年の総括として各ライターの個人的なゲーム・オブ・ザ・イヤーを紹介する。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798709404
+            },
+            {
+              "title": "Nintendo Switch 2/Switch向けセールに年末も約360本追加。『地球防衛軍5』や『鬼武者2』など最安値級続々、『オーバークック 王国のフルコース』75％オフに",
+              "link": "https://automaton-media.com/articles/newsjp/switch-sale-20261231-488014/",
+              "summary": "ニンテンドーeショップにて12月31日、Nintendo Switch 2/Nintendo Switch向けタイトルの新たなセールが開始された。対象タイトルは約360本。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798707315
+            },
+            {
+              "title": "マルチ対応・海に浮かぶ街づくりゲーム『Risen Isles』発表、来年2月配信へ。クリックだけで小さな島に街を作る、フレンドと一緒に散策可能",
+              "link": "https://automaton-media.com/articles/newsjp/risen-isles-20261231-487986/",
+              "summary": "デベロッパーのNext Visualsは12月22日、街づくりシミュレーションゲーム『Risen Isles』を発表した。対応プラットフォームはPC（Steam）で、2027年2月配信予定。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798699372
+            },
             {
               "title": "PS5/PS4向け「PS Plusフリープレイ」1月はなんと協力マルチ『ゴースト・オブ・ヨウテイ Legends／冥人奇譚』など配布へ。豪華4本立て",
               "link": "https://automaton-media.com/articles/newsjp/psplus-20261231-487922/",
@@ -4603,62 +4675,6 @@
               "image": "",
               "source": "AUTOMATON",
               "published": 1798262896
-            },
-            {
-              "title": "開発終了のステルスアクション『Thick As Thieves』、ソースコードをGitHubで公開。“オープンソース化”で作品の未来をコミュニティに託す",
-              "link": "https://automaton-media.com/articles/newsjp/20261226-487271/",
-              "summary": "MegabitとOtherSide Entertainmentは12月23日、『Thick As Thieves』をオープンソース化すると発表した。本作は開発元の人員削減でサポート終了がアナウンスされていたが、ゲームの未来をコミュニティに託すために、オープンソース化したという。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798254242
-            },
-            {
-              "title": "タイムループ殺し屋FPS『DEATHLOOP』24時間限定で無料配布中、Epic Gamesストアにて。定価8778円の大作がタダ",
-              "link": "https://automaton-media.com/articles/newsjp/20261225-487244/",
-              "summary": "Epic Gamesストアにて12月26日、『DEATHLOOP』の無料配布が開始された。配布期間は12月27日午前1時まで。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798214407
-            },
-            {
-              "title": "PS5『地球防衛軍6.2』最新生放送まとめ。新生物「危険植物」の“ぞわぞわムーブ”初披露、既存ミッションも敵倍増リニューアル",
-              "link": "https://automaton-media.com/articles/newsjp/20261225-487229/",
-              "summary": "『地球防衛軍6.2 INVADERS FROM ANOTHER WORLD』の既存ミッションの変化、新たな敵「危険植物」に関する新情報を発表した。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798206534
-            },
-            {
-              "title": "文化庁など主催、Steamの国産インディーゲームイベント「JAPAN INDIE GAME 祭」来年3月に開催へ。参加費無料",
-              "link": "https://automaton-media.com/articles/newsjp/20261225-487183/",
-              "summary": "日本のインディーゲーム作品を国内外のユーザーへ広く発信するSteam共同展示イベント「JAPAN INDIE GAME 祭」が実施される。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798192336
-            },
-            {
-              "title": "緊急メンテ中のCygames『アイドルマスター シンデレラガールズ スターライトステージ（デレステ）』12月28日ついにサービス再開へ。AWS移行含む復旧作業が進行中",
-              "link": "https://automaton-media.com/articles/newsjp/20261225-487182/",
-              "summary": "Cygamesは12月25日、『アイドルマスター シンデレラガールズ スターライトステージ（デレステ）』について、12月28日のサービス再開を目指して復旧作業を進めていると告知した。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798192062
-            },
-            {
-              "title": "『パズドラ』の放置ゲーム『タスクバー＆ドラゴンズ』来年3月に「Steamコミュニティマーケット」対応へ。売れるし買える、みんなやりたかったやつ",
-              "link": "https://automaton-media.com/articles/newsjp/20261225-487172/",
-              "summary": "2027年3月上旬には、Steamコミュニティマーケットへの対応が予定されているという。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798188483
-            },
-            {
-              "title": "『白銀の城』のドジっ子メイド「フウ」の“ちゃんと強い”戦法が話題に。顔面全弾ブチ込み反復縦跳び",
-              "link": "https://automaton-media.com/articles/newsjp/20261225-487145/",
-              "summary": "『白銀の城』のプレイアブルキャラのひとり「フウ」について、再び一風変わった戦法が編み出された。実用的なテクニックに加え見た目のインパクトも相まって、SNS上で話題となっている。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798187961
             }
           ]
         },
