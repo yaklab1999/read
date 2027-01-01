@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": 1798771663,
+  "updated": 1798802170,
   "categories": [
     {
       "id": "ai",
@@ -834,8 +834,16 @@
           "name": "NHK 経済",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat5.xml",
           "status": "ok",
-          "updated": 1798771659,
+          "updated": 1798802168,
           "articles": [
+            {
+              "title": "日本郵便 はがきの料金を85円から120円に値上げへ 10月にも",
+              "link": "https://news.web.nhk/newsweb/na/nd-20270101de99989",
+              "summary": "郵便事業の赤字が続く日本郵便は、はがきの料金をことし10月にも現在の85円から120円に値上げする方針を固めました。人件費や輸送費が上昇する中、会社は値上げによって収支を改善させ郵便サービスの維持を図…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798776616
+            },
             {
               "title": "ダウ平均株価 年間上昇率は3％に AIへの期待と懸念が交錯",
               "link": "https://news.web.nhk/newsweb/na/nd-20270101de99850",
@@ -1130,39 +1138,55 @@
           "name": "BBC Business",
           "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
           "status": "ok",
-          "updated": 1798771659,
+          "updated": 1798802168,
           "articles": [
             {
-              "title": "Will I get the £100 energy payment and when will I receive it?",
-              "link": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
-              "summary": "Here is what you need to know about the payment that millions will receive from January.",
+              "title": "Energy bills rise for millions as price cap jumps by 26%",
+              "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+              "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
               "image": "",
               "source": "BBC Business",
-              "published": 1798767379
+              "published": 1798800230
             },
             {
-              "title": "Four things to consider as energy prices soar",
+              "title": "Energy bills are soaring - here are four things you can do",
               "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
               "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
               "image": "",
               "source": "BBC Business",
-              "published": 1798767277
+              "published": 1798794944
             },
             {
-              "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+              "title": "It's now easier to end a subscription - here's how to do it",
               "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
               "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
               "image": "",
               "source": "BBC Business",
-              "published": 1798762513
+              "published": 1798793990
             },
             {
-              "title": "Energy bills rise for millions as new price cap kicks in",
-              "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-              "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+              "title": "Why it's getting easier to end your subscriptions",
+              "link": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
+              "summary": "Why it's getting easier to end your subscriptions",
               "image": "",
               "source": "BBC Business",
-              "published": 1798761815
+              "published": 1798785707
+            },
+            {
+              "title": "Could you be entitled to a £100 energy payment?",
+              "link": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+              "summary": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse off despite the payment.",
+              "image": "",
+              "source": "BBC Business",
+              "published": 1798784288
+            },
+            {
+              "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+              "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+              "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+              "image": "",
+              "source": "BBC Business",
+              "published": 1798776627
             },
             {
               "title": "Why has the US banned Chinese cars?",
@@ -1365,28 +1389,12 @@
               "published": 1798126086
             },
             {
-              "title": "US and China agree to extend trade truce by six months",
-              "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-              "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1798122311
-            },
-            {
               "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
               "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
               "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
               "image": "",
               "source": "BBC Business",
               "published": 1798082417
-            },
-            {
-              "title": "Pet owners given more information on vet costs as reforms kick in",
-              "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-              "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
-              "image": "",
-              "source": "BBC Business",
-              "published": 1798038840
             },
             {
               "title": "We're optimistic about the new Spanish government",
@@ -1529,8 +1537,16 @@
           "name": "レスポンス",
           "url": "https://response.jp/rss/index.rdf",
           "status": "ok",
-          "updated": 1798771659,
+          "updated": 1798802168,
           "articles": [
+            {
+              "title": "2027年の自動車業界、注目すべきトレンド…全固体電池・自動運転・EU電池規制",
+              "link": "https://response.jp/article/2027/01/01/420906.html",
+              "summary": "",
+              "image": "",
+              "source": "レスポンス",
+              "published": 1798774203
+            },
             {
               "title": "スバル『インプレッサ』が今夏で日本向け生産終了へ、約35年の歴史に幕",
               "link": "https://response.jp/article/2027/01/01/420899.html",
@@ -1554,14 +1570,6 @@
               "image": "",
               "source": "レスポンス",
               "published": 1798687802
-            },
-            {
-              "title": "ダイナミックマップ、「SBI Open Innovation Conference 2026」に出展…高精度3次元地理空間データ事業を紹介",
-              "link": "https://response.jp/article/2026/12/29/420860.html",
-              "summary": "",
-              "image": "",
-              "source": "レスポンス",
-              "published": 1798535703
             }
           ]
         },
@@ -1832,24 +1840,8 @@
           "name": "Motor1 Design",
           "url": "https://www.motor1.com/rss/category/design/",
           "status": "ok",
-          "updated": 1798771659,
+          "updated": 1798802168,
           "articles": [
-            {
-              "title": "BMW Designers, Not Marketing, Were Behind The Return Of 'Neue Klasse'",
-              "link": "https://www.motor1.com/news/820590/bmw-designers-revived-neue-klasse-name/",
-              "summary": "BMW design chief Adrian van Hooydonk explains why the team brought back a name that defined a turning point in the company's history.",
-              "image": "https://cdn.motor1.com/images/mgl/E6PRQw/s3/bmw-neue-klasse-ev-concept.jpg",
-              "source": "Motor1 Design",
-              "published": 1798750800
-            },
-            {
-              "title": "'Where's The Design?' McLaren's Former Design Boss Isn't Impressed By Slate",
-              "link": "https://www.motor1.com/news/820581/frank-stephenson-not-impressed-slate-truck-design/",
-              "summary": "Frank Stephenson designed some of the world's most iconic cars, but Slate's minimalist pickup leaves him wondering where the design went.",
-              "image": "https://cdn.motor1.com/images/mgl/L36byl/s3/slate-truck.jpg",
-              "source": "Motor1 Design",
-              "published": 1798732800
-            },
             {
               "title": "Americans Have Officially Given Up On Colorful Cars",
               "link": "https://www.motor1.com/news/820349/most-popular-car-colors-2026/",
@@ -1993,6 +1985,22 @@
               "image": "https://cdn.motor1.com/images/mgl/ko8RpQ/s3/porsche-718-boxster-design-illustration-2026.jpg",
               "source": "Motor1 Design",
               "published": 1796205741
+            },
+            {
+              "title": "Range Rover Puts A Rare Ruby Into A One-Of-One Electric SUV",
+              "link": "https://www.motor1.com/news/817469/range-rover-sv-aura-ruby/",
+              "summary": "Garrard's 1.33-carat ruby and Royal School of Needlework embroidery turn this bespoke Range Rover SV Aura into rolling artwork.",
+              "image": "https://cdn.motor1.com/images/mgl/BX10jv/s3/range-rover-sv-aura-electric.jpg",
+              "source": "Motor1 Design",
+              "published": 1796203291
+            },
+            {
+              "title": "Gordon Murray Responds To McLaren's Lawsuit: 'We Will Robustly Defend The Claim' (Update)",
+              "link": "https://www.motor1.com/news/817126/mclaren-sues-gordon-murray-over-stolen-designs/",
+              "summary": "McLaren claims the GMA S1 looks a little too much like the iconic F1. But Gordon Murray Automotive responds.",
+              "image": "https://cdn.motor1.com/images/mgl/9m8oWb/s3/gordon-murray-special-vehicles-s1.jpg",
+              "source": "Motor1 Design",
+              "published": 1795966275
             }
           ]
         }
@@ -3037,8 +3045,24 @@
           "name": "designboom",
           "url": "https://www.designboom.com/feed/",
           "status": "ok",
-          "updated": 1798730541,
+          "updated": 1798802169,
           "articles": [
+            {
+              "title": "a trace of dinner transforms bones, shells, and glass bottles into glazes into ceramic glazes",
+              "link": "https://www.designboom.com/design/a-trace-of-dinner-transforms-bones-shells-and-glass-bottles-into-glazes-into-ceramic-glazes/",
+              "summary": "working with local restaurants, this KABK graduate develops ceramic glazes from food scraps and considers the environmental cost of materials.\nThe post a trace of dinner transforms bones, shells, and glass bottles into glazes into ceramic glazes appeared first on designboom.",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/trace-of-dinner-designboom-700-1-500x400-22b08q85r077.jpg",
+              "source": "designboom",
+              "published": 1798788306
+            },
+            {
+              "title": "designboom radar: exhibitions to see around the world this january",
+              "link": "https://www.designboom.com/art/january-2026-exhibition-radar/",
+              "summary": "explore our monthly round up of must-see art, design, and architecture exhibitions to check out around the world.\nThe post designboom radar: exhibitions to see around the world this january appeared first on designboom.",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/january-exhibition-radar-2027-designboom-700-500x400-22b08q85r357.jpg",
+              "source": "designboom",
+              "published": 1798787728
+            },
             {
               "title": "the intimacy of spoons and how they can change the taste of food",
               "link": "https://www.designboom.com/design/intimacy-spoons-how-changes-taste-food-cutlery/",
@@ -3102,22 +3126,6 @@
               "image": "https://www.designboom.com/wp-content/uploads/2026/12/designboom-lab-editor-700x560-1-500x400-22b08q85r996.png",
               "source": "designboom",
               "published": 1798620177
-            },
-            {
-              "title": "beyond buildings, sharjah architecture triennial 2026 frames architecture as a civic practice",
-              "link": "https://www.designboom.com/architecture/beyond-buildings-sharjah-architecture-triennial-2026-frames-architecture-as-a-civic-practice/",
-              "summary": "running november 14, 2026, to april 14, 2027, sharjah architecture triennial 2026 explores architecture as a tool for public life through installations, performances, films, and talks across the emirate.\nbanner: as the sun rests by badriyah alsalem | image © galleria media\nThe post beyond buildings, sharjah architecture triennial 2026 frames architecture as a civic practice appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/sharjah-architecture-designboom-700-500x400-22b08q85r380.jpg",
-              "source": "designboom",
-              "published": 1798617609
-            },
-            {
-              "title": "brick and glass-block screen revive former seoul mill turned into design headquarters by studio heech",
-              "link": "https://www.designboom.com/architecture/brick-glass-block-screen-former-seoul-mill-765-design-headquarters-studio-heech/",
-              "summary": "mill 765 preserves the ordinary neighborhood mill’s textures and proportions while introducing a translucent glass-block perimeter to diffuse daylight and soften the street boundary.\nThe post brick and glass-block screen revive former seoul mill turned into design headquarters by studio heech appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/brick-glass-block-screen-seoul-mill-765-design-headquarters-studio-heech-designboom-700-500x400-22b08q85r144.jpg",
-              "source": "designboom",
-              "published": 1798615558
             }
           ]
         }
@@ -3132,8 +3140,24 @@
           "name": "CoinPost",
           "url": "https://coinpost.jp/?feed=rss2",
           "status": "ok",
-          "updated": 1798771661,
+          "updated": 1798802169,
           "articles": [
+            {
+              "title": "2027年のビットコイン、「供給よりも需要」が価格を左右する可能性＝フィデリティ",
+              "link": "https://coinpost.jp/?p=750862",
+              "summary": "米フィデリティが2027年の仮想通貨市場を展望。ビットコインは供給より機関投資家などの需要が重要になる可能性を指摘し、AI投資との資金競争や米規制の動向にも言及した。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798779620
+            },
+            {
+              "title": "ビットコイン、史上初の2年連続下落 2027年の正月相場はショートカバーに期待｜仮想NISHI",
+              "link": "https://coinpost.jp/?p=753899",
+              "summary": "仮想通貨ビットコインは12月31日午前、約4週間ぶりの高値となる5万1,600ドル台まで上昇した。しかし、米長期金利の急上昇や原油高を背景に米国株が下落するなか、年明けの1日未明には一時4万8,900ドル付近まで反落。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798773330
+            },
             {
               "title": "量子対策加速の2026年 仮想通貨の時価総額トップ20、過去9年間における順位変動は",
               "link": "https://coinpost.jp/?p=753448",
@@ -3245,22 +3269,6 @@
               "image": "",
               "source": "CoinPost",
               "published": 1798534834
-            },
-            {
-              "title": "仮想通貨を知る人の投資経験率、日本12％・米国45％ SBI系調査",
-              "link": "https://coinpost.jp/?p=754028",
-              "summary": "SBI金融経済研究所が28日に公表した日米調査で、仮想通貨を知る人のうち投資経験がある割合は日本12％、米国45％だった。日本の20代は26％に上る。ステーブルコインの認知度や保有目的、金融資産に占める現預金の比率にも日米の違いが表れた。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798527626
-            },
-            {
-              "title": "ビットコインETF、初の年間純流出へ 13.3万BTC流出＝アナリスト",
-              "link": "https://coinpost.jp/?p=754015",
-              "summary": "ビットコイン現物ETFが2026年、2024年の取引開始以来初の年間純流出となる見込みだ。アナリスト集計で13万3,500BTC、Farsideの集計で74.5億ドルが流出。11月に急拡大した経緯と銘柄別の内訳をまとめた。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798525823
             }
           ]
         },
@@ -3268,8 +3276,80 @@
           "name": "Cointelegraph Japan",
           "url": "https://jp.cointelegraph.com/rss",
           "status": "ok",
-          "updated": 1798771661,
+          "updated": 1798802169,
           "articles": [
+            {
+              "title": "株式・ETFトークンの時価総額、2026年に約5倍 何に使う？ 暗号資産業界が描く2027年",
+              "link": "https://cointelegraph.jp/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "「ウォレットに入れておくだけなら、手間のかかる証券口座だ」。株式トークンの残高が急増する中、開発者の目が実際の使い道に向いている。送金から盗難対策まで、業界の経営者や創業者に2027年の抱負を聞いた。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798798980
+            },
+            {
+              "title": "暗号資産法案に大統領が3度の拒否権 ポーランド企業がラトビアでEUの認可を取る理由",
+              "link": "https://cointelegraph.jp/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "ポーランドで暗号資産の認可を出す当局が決まらず、決済会社や取引所がラトビアで免許を取得している。EU共通規制「MiCA」の下、他国で認可を取れば本国の顧客にもサービスを提供できる。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798796280
+            },
+            {
+              "title": "ビットコインの署名、従来方式も選べる案を支持 米当局の警告受け開発者が理由を説明",
+              "link": "https://cointelegraph.jp/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "ビットコインの改修案「Waystone」を巡り、開発者のマット・コラロ氏が見解を示した。新しいウォレットで何を採用するかと、利用者にどこまで選択を委ねるかを分けて考えるべきだという。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798793160
+            },
+            {
+              "title": "NY州、ステーブルコインの上場要件を緩和 条件満たせば個別承認は不要、10営業日前までに通知",
+              "link": "https://cointelegraph.jp/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "米ニューヨーク州が決済用ステーブルコインの上場手続きを見直した。連邦法「GENIUS法」に合わせて1月18日に発行規則も施行し、準備資産が一つの保管先に集中するのを防ぐ。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798789020
+            },
+            {
+              "title": "エヌビディア株トークン、1日で約23億円の売買 年初3カ月分を上回り、47％がわずか1時間に集中",
+              "link": "https://cointelegraph.jp/markets/nvidia-stock-token-nvdax-one-day-turnover-tops-first-quarter-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "クラーケンでエヌビディア株トークンの売買代金が24時間で約1405万ドル（約22億8000万円）に達した。最も取引が集中した1時間だけで、それまでの2026年の1日当たり最高額を超えた。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798786260
+            },
+            {
+              "title": "米当局、暗号方式の移行を前倒し ビットコインやイーサリアムの保有者に影響は？",
+              "link": "https://cointelegraph.jp/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "米国家安全保障局など5機関が、AIの進歩を受けて移行を急ぐべき暗号方式を公表した。専門家はイーサリアムの通常保有とステーキングで懸念の度合いが異なると説明する。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798783680
+            },
+            {
+              "title": "ビッテンソルの流出資金、19件の事件と接点か 別の被害で使われたウォレットに178万ドル送金",
+              "link": "https://cointelegraph.jp/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "ビッテンソルから流出した資金の一部が、過去の事件に使われたウォレットに送られていた。分析会社は12以上のブロックチェーンで資金のつながりを追った。管理者の特定には至っていない。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798780740
+            },
+            {
+              "title": "米予測市場で戦争や人の死への賭け禁止 トランプ大統領が署名、ポリマーケットの海外版は対象外",
+              "link": "https://cointelegraph.jp/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "米連邦政府の規制を受ける予測市場で、戦争や暗殺などに賭ける取引を禁じる法律が成立した。キューバへの米軍の攻撃直前に利益を狙った取引があり、内部情報利用への懸念が再燃している。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798775640
+            },
+            {
+              "title": "ビットコインは上昇、S&P500は下落 5万ドル攻防でグラスノードが注目した年末の2日間",
+              "link": "https://cointelegraph.jp/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "12月31日の米株式市場でS&P500とナスダック総合指数がそろって下落する中、ビットコインは5万ドル前後で推移した。10〜12月の大半で米株に出遅れていたビットコインに、年末にかけて変化が表れた。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798773660
+            },
             {
               "title": "ジーキャッシュが84％高、ビットコインは44％安 2026年12月30日時点の年初来騰落率を比較",
               "link": "https://cointelegraph.jp/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3437,78 +3517,6 @@
               "image": "",
               "source": "Cointelegraph Japan",
               "published": 1798701180
-            },
-            {
-              "title": "ソラナの融資サービスSaveが終了へ 新規借り入れを停止、1月12日に残る取引を解消",
-              "link": "https://cointelegraph.jp/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "5年以上続いた分散型金融サービスSaveが約1万ドル（約162万円）の被害を受け、翌日に終了を発表した。公式サイトから資産を引き出せるのは3月1日までとなる。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798699560
-            },
-            {
-              "title": "21シェアーズ、米暗号資産ETF9本を1月に終了へ イーサ、ソラナ、ドージコインの3本は28日に取引停止",
-              "link": "https://cointelegraph.jp/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "暗号資産運用会社21シェアーズが米国で上場投資信託3本の終了を追加で決めた。ソラナは主要7本で唯一の流出超。年0.21％の運用手数料を免除しても大手との差は埋まらなかった。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798697820
-            },
-            {
-              "title": "イーサリアム、検証者の二重投票への自動罰則を一時停止へ 1月7日に前倒し、一般利用者の対応は不要",
-              "link": "https://cointelegraph.jp/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "イーサリアム財団は検証者が不当に罰則を受ける危険に備え、対策を19日前倒しする。通常のウォレット利用者に作業は発生せず、相反するブロックを提案した場合の罰則も残る。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798694940
-            },
-            {
-              "title": "米地裁、個別株の無期限先物の承認を一時差し止め コインベースなど3社が対象",
-              "link": "https://cointelegraph.jp/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "米ニューヨークの連邦地裁は、満期のない個別株デリバティブの承認で米商品先物取引委員会が権限を越えた可能性が高いと判断した。対象は個別株に限られる。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798692660
-            },
-            {
-              "title": "米10年債利回りが一時5.1％超に ビットコインが4万5000ドルに下がるリスク、根拠は30日間の平均価格",
-              "link": "https://cointelegraph.jp/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "米長期金利が上昇した29日、ビットコインは取引量を加味した直近30日間の平均価格を巡る攻防になった。トレーダーが当時、下値の目安に挙げた水準とその理由を追う。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798689960
-            },
-            {
-              "title": "EUの暗号資産取引所、税務情報の収集期限は1月1日 未提出で出金制限も、対象者と各社の対応は？",
-              "link": "https://cointelegraph.jp/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "2026年より前に口座を開いた人は、本人確認済みでも税務上の居住地を申告する必要がある。未提出の場合にいつ、何が制限されるかは各社の対応によって異なる。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798687920
-            },
-            {
-              "title": "韓国公取委、アップビット運営会社の買収を認めず ネイバー系の計画、8市場で競争を制限する恐れ",
-              "link": "https://cointelegraph.jp/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "韓国の検索最大手と暗号資産取引所最大手の統合に、公正取引委員会が待ったをかけた。検索結果や広告での優遇に加え、ウォン建てステーブルコインへの影響も問題視した。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798685280
-            },
-            {
-              "title": "自分で稼いで計算費用を払うAIは「全面禁止すべき」 マイクロソフトAI部門CEOが警告",
-              "link": "https://cointelegraph.jp/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "AIが自ら稼いだ収入で動き続けるようになれば、人間が停止させるのは難しくなる。マイクロソフトのムスタファ・スレイマン氏が2027年の展望で警鐘を鳴らした。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798683240
-            },
-            {
-              "title": "ビットコイン、2027年末はいくら？ 最も慎重でも56％高、海外の専門家4人の価格予想を比較",
-              "link": "https://cointelegraph.jp/markets/bitcoin-price-predictions-2027-scaramucci-qureshi-kendrick-powell?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "ビットコインは2027年に15万ドル（約2437万円）に届くのか。強気派のシド・パウエル氏も年末にはそこから2割下がるとみる。海外の投資家ら4人の年末予想と、国内のアナリストが見込む回復時期を比べた。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798681860
             }
           ]
         }
@@ -3523,15 +3531,31 @@
           "name": "NHK 国際",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
           "status": "ok",
-          "updated": 1798771660,
+          "updated": 1798802169,
           "articles": [
+            {
+              "title": "北朝鮮 キム総書記 対空ミサイルの生産工場を視察",
+              "link": "https://news.web.nhk/newsweb/na/nd-20270101de00139",
+              "summary": "北朝鮮のメディアは、キム・ジョンウン（金正恩）総書記が軍需工場を視察し、この工場で生産された対空ミサイルで、12月、弾道ミサイルの迎撃に成功したと明らかにしました。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798801512
+            },
+            {
+              "title": "台湾総統「台湾は台湾 中国は中国 混同してはならない」と強調",
+              "link": "https://news.web.nhk/newsweb/na/nd-20270101de00055",
+              "summary": "アメリカのトランプ大統領が台湾を中国の一部だと表現したなどと報じられたことについて、台湾の頼清徳総統は「台湾は台湾、中国は中国であり台湾製と中国製を混同してはならない」と強調しました。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798784329
+            },
             {
               "title": "プーチン大統領 ゼレンスキー大統領 軍事侵攻めぐり新年演説",
               "link": "https://news.web.nhk/newsweb/na/nd-20270101de99823",
               "summary": "ロシアのプーチン大統領は、新年に向けた演説で、まもなく5年を迎えるウクライナへの軍事侵攻を継続する姿勢を示す一方、現在行われている一時的な停戦や今後の和平協議については言及しませんでした。\nまた、ウ…",
               "image": "",
               "source": "NHK 国際",
-              "published": 1798770419
+              "published": 1798770360
             },
             {
               "title": "EU ロシア産LNGの輸入を1月1日から全面的に禁止",
@@ -3547,7 +3571,7 @@
               "summary": "フランスのマクロン大統領は、大統領として最後となる新年のテレビ演説を行い、ウクライナでの平和の実現に向け、ロシアに抵抗するために必要な軍事面や財政面での支援を続けるべきだと強調しました。",
               "image": "",
               "source": "NHK 国際",
-              "published": 1798761589
+              "published": 1798761540
             },
             {
               "title": "ダウ平均株価 年間上昇率は3％に AIへの期待と懸念が交錯",
@@ -4084,22 +4108,6 @@
               "image": "",
               "source": "NHK 国際",
               "published": 1798218900
-            },
-            {
-              "title": "ローマ教皇 ウクライナ民間人の犠牲増加など懸念 平和実現訴え",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261226de97932",
-              "summary": "ローマ教皇レオ14世はクリスマスのメッセージで、ロシアによる軍事侵攻が続くウクライナや世界各地で続く紛争に言及したうえで、「力による支配ではなく法の力を信じる人々に感謝する」と述べ、平和の実現を訴えま…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798218479
-            },
-            {
-              "title": "ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261226de97918",
-              "summary": "経営再建中の日産自動車に対し、資本提携を含めさらなる関係強化を打診しているホンダが、EV用の電池の分野で連携を検討していることがわかりました。ホンダは今後、日産の株式の取得についても交渉したい考えです…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798215003
             }
           ]
         },
@@ -4107,15 +4115,39 @@
           "name": "BBC World",
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
           "status": "ok",
-          "updated": 1798771660,
+          "updated": 1798802169,
           "articles": [
             {
-              "title": "At least 60 dead after avalanche buries Kashmir village",
-              "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-              "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+              "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+              "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+              "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
               "image": "",
               "source": "BBC World",
-              "published": 1798767798
+              "published": 1798801409
+            },
+            {
+              "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+              "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+              "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798800097
+            },
+            {
+              "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+              "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+              "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798784023
+            },
+            {
+              "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+              "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+              "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798776627
             },
             {
               "title": "South Africans turn to drones to help tackle sky-high crime rate",
@@ -4124,22 +4156,6 @@
               "image": "",
               "source": "BBC World",
               "published": 1798763924
-            },
-            {
-              "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-              "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-              "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798760955
-            },
-            {
-              "title": "Trump says US working to get stranded Americans out of Cuba",
-              "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-              "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798753587
             },
             {
               "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
@@ -4238,14 +4254,6 @@
               "published": 1798635754
             },
             {
-              "title": "New Dune film to be released in China despite cancellation of premiere",
-              "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-              "summary": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798635081
-            },
-            {
               "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
               "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
               "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
@@ -4274,8 +4282,32 @@
           "name": "AUTOMATON",
           "url": "https://automaton-media.com/feed/",
           "status": "ok",
-          "updated": 1798754029,
+          "updated": 1798802169,
           "articles": [
+            {
+              "title": "Steamではここ最近「1日平均160本」も新作ゲームが出ていた。過半数がAI使用を開示、激変の3か月",
+              "link": "https://automaton-media.com/articles/newsjp/20270101-488077/",
+              "summary": "SteamDBを見ると、10月～12月にかけて1日あたり平均約160本ものゲームが発売されていたことが確認できる。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798779332
+            },
+            {
+              "title": "『フォールアウト4』の「幻の没エンディング」が今になって再現される。もっとやばい地球で目覚める“二度寝エンド”",
+              "link": "https://automaton-media.com/articles/newsjp/20270101-488069/",
+              "summary": "『フォールアウト4（Fallout 4）』にて“幻のバッドエンド”を再現したという動画が注目を集めている。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798770190
+            },
+            {
+              "title": "PS5のSIEなどソニーグループ5社が「アメリカ政府」を訴える。任天堂に続き、トランプ関税の“全額返還”を求めて",
+              "link": "https://automaton-media.com/articles/newsjp/20270101-488062/",
+              "summary": "ソニーグループの5社が現地時間2026年12月28日、米国政府を相手取る訴訟を提起していたことが明らかになった。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798764391
+            },
             {
               "title": "『Fate/Grand Order（FGO）』、『魔法使いの夜』コラボイベント復刻決定、1月6日から。「まほよ」のキャラクターたちのその後が、再び読める",
               "link": "https://automaton-media.com/articles/newsjp/20270101-488048/",
@@ -4699,30 +4731,6 @@
               "image": "",
               "source": "AUTOMATON",
               "published": 1798277670
-            },
-            {
-              "title": "人気YouTuber・たっくー氏が作るホラーゲーム『八月三十二日』インタビュー。自身の祖母の家を忠実に再現、数千の怪談を語ってきた男が考える「怖いゲーム」とは",
-              "link": "https://automaton-media.com/articles/interviewsjp/20261226-487292/",
-              "summary": "本稿では和風ホラーゲーム『八月三十二日』を手がけたたっくー氏にインタビューを実施。同氏はYouTubeチャンネル「たっくーTVれいでぃお」を運営している。YouTuberという立場の同氏がなぜゲーム制作に踏み込んだか、その詳細を訊いた。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798272691
-            },
-            {
-              "title": "Steamで開発者の本人確認が「爆速化した」との報告相次ぐ、まずは段階的運用からか。「3か月待ちが5分で終わる」新システム、“審査遅れ”の解消に期待",
-              "link": "https://automaton-media.com/articles/newsjp/20261226-487288/",
-              "summary": "Steamで、開発者の本人確認プロセスが刷新されたとの報告が上がり始めている。部分的な導入と見られるが、審査が速やかに終わるとしてすでに話題となっているようだ。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798271675
-            },
-            {
-              "title": "因習村生活シム『ほの暮しの庭』、岐阜県各務原市の「ふるさと納税」の返礼品になる。実は日本一ソフトウェアと縁深い各務原市、寄附すればほのぼのホラー人気作がもらえる",
-              "link": "https://automaton-media.com/articles/newsjp/20261226-487281/",
-              "summary": "日本一ソフトウェアは12月26日、岐阜県各務原市のふるさと納税返礼品に『ほの暮しの庭』が追加されたと発表した。約3万円の寄附をすることで、Nintendo Switch/Nintendo Switch 2/PS5版から選択し、ゲームソフトを受け取ることが可能となっている。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798262896
             }
           ]
         },
@@ -4730,8 +4738,24 @@
           "name": "gamebiz",
           "url": "https://gamebiz.jp/feed.rss",
           "status": "ok",
-          "updated": 1798730542,
+          "updated": 1798802170,
           "articles": [
+            {
+              "title": "Cygamesは、『ウマ娘 プリティーダービー』で新育成ウマ娘が登場する「モーリス登場! プレミアムガチャ」を開催",
+              "link": "https://gamebiz.jp/news/437400",
+              "summary": "Cygamesは、『ウマ娘 プリティーダービー』において、新育成ウマ娘が登場する「モーリス登場! プレミアム プリティーダービーガチャ」および「ウマ娘ストーリー解放キャンペーン」を1月1日0:00より開始した。\n「モーリス登場! プレミアム プリティーダービーガチャ」では、新たな育成ウマ娘として「★★★ [Radiant Hero]モーリス」がピックアップ対象として登場する。本ガチャでは、…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798787340
+            },
+            {
+              "title": "enish、『五等分の花嫁』の完全新作ゲーム『五等分の花嫁 クインテットメモリアル』を制作決定",
+              "link": "https://gamebiz.jp/news/437351",
+              "summary": "enish<3667>は、2027年1月1日、人気アニメ『五等分の花嫁』の完全新作ゲーム『五等分の花嫁 クインテットメモリアル』の制作決定を発表した。対応プラットフォームはiOS、Android、PCで、2027年のリリースを予定している。あわせて、既存の『五等分の花嫁 五つ子ちゃんはパズルを五等分できない。(ごとぱず)』公式Xアカウントを、新作ゲームの公式Xとしてリニューアルした。\n本作…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798774200
+            },
             {
               "title": "アニプレックス、『Fate/EXTRA Record』のオープニング映像を「TYPE-MOON Project 大晦日TVスペシャル2026」内にて公開",
               "link": "https://gamebiz.jp/news/437361",
@@ -4875,22 +4899,6 @@
               "image": "",
               "source": "gamebiz",
               "published": 1798632000
-            },
-            {
-              "title": "ポールHD、投資家からの質問に回答 AIでゲームデバッグは代替されるのか？「ヒトによる体験価値の評価は容易に代替できない」",
-              "link": "https://gamebiz.jp/news/437387",
-              "summary": "ポールトゥウィンホールディングス<3657>は12月30日、2027年1月期第3四半期決算の発表後に投資家から寄せられた主な質問と回答を公開した。国内ゲーム分野の受注拡大や海外事業の収益改善、AIによるゲームデバッグ業務への影響、今後の株主還元策などについて説明している。\n第3四半期累計では、国内ソリューションにおけるゲーム分野の好調と、海外ソリューションの収益構造改革が寄与し、営業利益が…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798623480
-            },
-            {
-              "title": "TOHO Games、『ハイキュー!! ALL Challengers』の事前登録者数が60万人を突破",
-              "link": "https://gamebiz.jp/news/437365",
-              "summary": "東宝<9602>のゲーム事業レーベル「TOHO Games（トウホウゲームス）」は、本日（12月30日）、同社が企画・制作・配信、G2 Studiosが開発・運営を行うアニメ「ハイキュー!!」の新作スマートフォン向けゲーム『ハイキュー!! ALL Challengers（オールチャレンジャーズ）』の事前登録者数が60万人を突破したことを発表した。\n■事前登録者数60万人突破！\n…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798617600
             }
           ]
         },
