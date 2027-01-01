@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": 1798802170,
+  "updated": 1798829771,
   "categories": [
     {
       "id": "ai",
@@ -834,7 +834,7 @@
           "name": "NHK 経済",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat5.xml",
           "status": "ok",
-          "updated": 1798802168,
+          "updated": 1798829768,
           "articles": [
             {
               "title": "日本郵便 はがきの料金を85円から120円に値上げへ 10月にも",
@@ -1099,38 +1099,6 @@
               "image": "",
               "source": "NHK 経済",
               "published": 1798402560
-            },
-            {
-              "title": "旅行会社に予約システム提供の会社 個人情報約235万件漏えいか",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261226de98257",
-              "summary": "旅行会社向けに予約などのシステムを提供する「USAEL」は、不正アクセスを受けて旅行を予約した人などの個人情報およそ235万件が漏えいしたおそれがあると発表しました。",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798285305
-            },
-            {
-              "title": "来年度予算案 与党“年度内成立目指す”野党“内容精査を”",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
-              "summary": "政府が25日、決定した来年度予算案について、与党側は、来年の通常国会で年度内の成立を目指す方針です。これに対し野党側は、規模が大きく内容を精査する必要があるなどとして、国会審議でただすことにしています…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798230799
-            },
-            {
-              "title": "来年度予算案決定 成長実現できるか実効性が焦点に",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
-              "summary": "政府は25日、一般会計の総額が過去最大の151兆円余りとなる来年度予算案を決定しました。過去最高を見込む税収などに支えられ、新たな国債発行額は39兆円余りに抑えましたが、今後は安定した経済成長を実現で…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798229238
-            },
-            {
-              "title": "ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261226de97918",
-              "summary": "経営再建中の日産自動車に対し、資本提携を含めさらなる関係強化を打診しているホンダが、EV用の電池の分野で連携を検討していることがわかりました。ホンダは今後、日産の株式の取得についても交渉したい考えです…",
-              "image": "",
-              "source": "NHK 経済",
-              "published": 1798215003
             }
           ]
         },
@@ -1577,8 +1545,16 @@
           "name": "Motor1 Industry",
           "url": "https://www.motor1.com/rss/category/industry/",
           "status": "ok",
-          "updated": 1798226473,
+          "updated": 1798829768,
           "articles": [
+            {
+              "title": "Trump Signs 35 Percent Tariff On Canadian Cars As Trade War Escalates",
+              "link": "https://www.motor1.com/news/820592/trump-canada-auto-tariff/",
+              "summary": "The higher tariff hits non-US content in Canadian-built vehicles and parts, but timing still depends on a Federal Register notice.",
+              "image": "",
+              "source": "Motor1 Industry",
+              "published": 1798788355
+            },
             {
               "title": "GM And Toyota Head For A Tight Sales Race As 2026 Comes To A Close",
               "link": "https://www.motor1.com/news/820047/gm-toyota-q4-sales-gap/",
@@ -1730,14 +1706,6 @@
               "image": "",
               "source": "Motor1 Industry",
               "published": 1797253200
-            },
-            {
-              "title": "Senator Blocks Chinese Car Ban As Mercedes-Benz Faces The Firing Line",
-              "link": "https://www.motor1.com/news/818685/rand-paul-chinese-car-ban/",
-              "summary": "Mercedes-Benz's ownership stake sits near the bill's threshold, while a Commerce Department waiver could still keep its US sales flowing.",
-              "image": "",
-              "source": "Motor1 Industry",
-              "published": 1797240600
             }
           ]
         }
@@ -1840,8 +1808,24 @@
           "name": "Motor1 Design",
           "url": "https://www.motor1.com/rss/category/design/",
           "status": "ok",
-          "updated": 1798802168,
+          "updated": 1798829768,
           "articles": [
+            {
+              "title": "BMW Designers, Not Marketing, Were Behind The Return Of 'Neue Klasse'",
+              "link": "https://www.motor1.com/news/820590/bmw-designers-revived-neue-klasse-name/",
+              "summary": "BMW design chief Adrian van Hooydonk explains why the team brought back a name that defined a turning point in the company's history.",
+              "image": "https://cdn.motor1.com/images/mgl/E6PRQw/s3/bmw-neue-klasse-ev-concept.jpg",
+              "source": "Motor1 Design",
+              "published": 1798750800
+            },
+            {
+              "title": "'Where's The Design?' McLaren's Former Design Boss Isn't Impressed By Slate",
+              "link": "https://www.motor1.com/news/820581/frank-stephenson-not-impressed-slate-truck-design/",
+              "summary": "Frank Stephenson designed some of the world's most iconic cars, but Slate's minimalist pickup leaves him wondering where the design went.",
+              "image": "https://cdn.motor1.com/images/mgl/L36byl/s3/slate-truck.jpg",
+              "source": "Motor1 Design",
+              "published": 1798732800
+            },
             {
               "title": "Americans Have Officially Given Up On Colorful Cars",
               "link": "https://www.motor1.com/news/820349/most-popular-car-colors-2026/",
@@ -1985,22 +1969,6 @@
               "image": "https://cdn.motor1.com/images/mgl/ko8RpQ/s3/porsche-718-boxster-design-illustration-2026.jpg",
               "source": "Motor1 Design",
               "published": 1796205741
-            },
-            {
-              "title": "Range Rover Puts A Rare Ruby Into A One-Of-One Electric SUV",
-              "link": "https://www.motor1.com/news/817469/range-rover-sv-aura-ruby/",
-              "summary": "Garrard's 1.33-carat ruby and Royal School of Needlework embroidery turn this bespoke Range Rover SV Aura into rolling artwork.",
-              "image": "https://cdn.motor1.com/images/mgl/BX10jv/s3/range-rover-sv-aura-electric.jpg",
-              "source": "Motor1 Design",
-              "published": 1796203291
-            },
-            {
-              "title": "Gordon Murray Responds To McLaren's Lawsuit: 'We Will Robustly Defend The Claim' (Update)",
-              "link": "https://www.motor1.com/news/817126/mclaren-sues-gordon-murray-over-stolen-designs/",
-              "summary": "McLaren claims the GMA S1 looks a little too much like the iconic F1. But Gordon Murray Automotive responds.",
-              "image": "https://cdn.motor1.com/images/mgl/9m8oWb/s3/gordon-murray-special-vehicles-s1.jpg",
-              "source": "Motor1 Design",
-              "published": 1795966275
             }
           ]
         }
@@ -3045,12 +3013,20 @@
           "name": "designboom",
           "url": "https://www.designboom.com/feed/",
           "status": "ok",
-          "updated": 1798802169,
+          "updated": 1798829769,
           "articles": [
             {
-              "title": "a trace of dinner transforms bones, shells, and glass bottles into glazes into ceramic glazes",
+              "title": "self-locking oyster-shell bioconcrete modules form artificial coral reef system in china’s waters",
+              "link": "https://www.designboom.com/design/self-locking-oyster-shell-bioconcrete-modules-artificial-coral-reef-system-china-waters-chengjun-li/",
+              "summary": "co-designed with local divers, fishers, and marine biologists, chengjun li’s xreef restores degraded coral reefs off china’s weizhou island.\nThe post self-locking oyster-shell bioconcrete modules form artificial coral reef system in china’s waters appeared first on designboom.",
+              "image": "https://www.designboom.com/wp-content/uploads/2027/01/xreef-modular-artificial-coral-reef-system-china-weizhou-island-designboom-700-500x400-22b08q85r504.jpg",
+              "source": "designboom",
+              "published": 1798799757
+            },
+            {
+              "title": "a trace of dinner transforms bones, shells, and glass bottles into ceramic glazes",
               "link": "https://www.designboom.com/design/a-trace-of-dinner-transforms-bones-shells-and-glass-bottles-into-glazes-into-ceramic-glazes/",
-              "summary": "working with local restaurants, this KABK graduate develops ceramic glazes from food scraps and considers the environmental cost of materials.\nThe post a trace of dinner transforms bones, shells, and glass bottles into glazes into ceramic glazes appeared first on designboom.",
+              "summary": "working with local restaurants, this KABK graduate develops ceramic glazes from food scraps and considers the environmental cost of materials.\nThe post a trace of dinner transforms bones, shells, and glass bottles into ceramic glazes appeared first on designboom.",
               "image": "https://www.designboom.com/wp-content/uploads/2026/12/trace-of-dinner-designboom-700-1-500x400-22b08q85r077.jpg",
               "source": "designboom",
               "published": 1798788306
@@ -3118,14 +3094,6 @@
               "image": "https://www.designboom.com/wp-content/uploads/2026/12/roar-white-case-law-office-chicago-interior-design-designboom700-500x400-22b08q85r613.jpg",
               "source": "designboom",
               "published": 1798624800
-            },
-            {
-              "title": "we are hiring – lab editor",
-              "link": "https://www.designboom.com/design/we-are-hiring-lab-editor-2027/",
-              "summary": "join designboom as a lab editor: write narrative-driven content, manage client campaigns, and turn editorial data into insights.\nThe post we are hiring – lab editor appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/designboom-lab-editor-700x560-1-500x400-22b08q85r996.png",
-              "source": "designboom",
-              "published": 1798620177
             }
           ]
         }
@@ -3276,8 +3244,24 @@
           "name": "Cointelegraph Japan",
           "url": "https://jp.cointelegraph.com/rss",
           "status": "ok",
-          "updated": 1798802169,
+          "updated": 1798829769,
           "articles": [
+            {
+              "title": "ビットコインの送金手数料 値上がりを歓迎する保有者がいる理由",
+              "link": "https://cointelegraph.jp/magazine/bitcoins-long-term-security-budget-problem-impending-crisis-or-fud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "送金にかかる費用を抑えたい利用者と、電気代をまかなう収入が欲しい採掘者。1回の取引に多くの支払いをまとめれば、双方の望みはかなうのか。開発者の間でも意見が割れている。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798806720
+            },
+            {
+              "title": "イーサリアム財団研究者、AIで暗号研究に進展と主張 専門家はビットコインへの当面の脅威を否定",
+              "link": "https://cointelegraph.jp/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "AIを使った暗号研究で新たな成果があったと研究チームが発表した。手法や第三者が検証できる証拠は未公表で、ビットコインやイーサリアムの資産が危険にさらされた事実は確認されていない。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798801920
+            },
             {
               "title": "株式・ETFトークンの時価総額、2026年に約5倍 何に使う？ 暗号資産業界が描く2027年",
               "link": "https://cointelegraph.jp/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3501,22 +3485,6 @@
               "image": "",
               "source": "Cointelegraph Japan",
               "published": 1798705260
-            },
-            {
-              "title": "ジーキャッシュ、匿名取引の証明も耐量子化へ 共同創業者が数週間以内の実現を目指す",
-              "link": "https://cointelegraph.jp/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "ジーキャッシュは12月17日に公開型アドレスで耐量子署名を導入した。次に目指すのは、送金の相手や金額を伏せたまま取引の正しさを証明する仕組みの更新だ。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798702680
-            },
-            {
-              "title": "XRP、20日分の上げ幅の76％が4日で消える ビットコインとイーサは約8割を維持",
-              "link": "https://cointelegraph.jp/markets/xrp-erases-three-quarters-december-rebound-bitcoin-ether-yen?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "円建てのXRPは12月5日から25日までに12％上昇し、そこから4日で8％下げた。ビットコインとイーサもそろって下げたが、安値から積み上げた値上がり分の大半を保っている。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798701180
             }
           ]
         }
@@ -3531,8 +3499,16 @@
           "name": "NHK 国際",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
           "status": "ok",
-          "updated": 1798802169,
+          "updated": 1798829769,
           "articles": [
+            {
+              "title": "トランプ政権 カナダ製自動車の追加関税を35％に引き上げへ",
+              "link": "https://news.web.nhk/newsweb/na/nd-20270101de00135",
+              "summary": "アメリカのトランプ政権は、カナダから輸入される自動車などに対する追加関税を従来の25％から35％に引き上げる意向を示しました。\n発動されれば、日系を含め各国の自動車メーカーのサプライチェーンに打撃とな…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798802258
+            },
             {
               "title": "北朝鮮 キム総書記 対空ミサイルの生産工場を視察",
               "link": "https://news.web.nhk/newsweb/na/nd-20270101de00139",
@@ -4060,54 +4036,6 @@
               "image": "",
               "source": "NHK 国際",
               "published": 1798315740
-            },
-            {
-              "title": "【詳細】ロシア ウクライナに軍事侵攻（12月26日の動き）",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261111de74087",
-              "summary": "ロシアによるウクライナに対する軍事侵攻が続いています。\nウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる26日（日本時間）の動きを…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798277040
-            },
-            {
-              "title": "クリスマス停戦終了 キーウに再び弾道ミサイル攻撃 1人死亡",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261226de98037",
-              "summary": "クリスマスにあわせたロシアとウクライナの一時的な停戦の期間が日本時間の26日朝終了し、1時間後にはウクライナの首都キーウが攻撃されて1人が死亡しました。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798276740
-            },
-            {
-              "title": "富士山と米レーニア山 両国立公園が初の姉妹提携へ",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261226de98026",
-              "summary": "日本とアメリカの2つの山、富士山とレーニア山がある国立公園どうしについて、両政府が姉妹公園として提携を結ぶ方向で調整していることがわかりました。\n日本と海外の国立公園が提携を結ぶのは初めてで、自然の…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798269600
-            },
-            {
-              "title": "フィンランド大統領“領空侵入はロシア巡航ミサイルの可能性”",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261226de97945",
-              "summary": "北欧フィンランドのストゥブ大統領は今週、フィンランドの領空に侵入し軍が撃墜した飛行物体がロシアの巡航ミサイルだった可能性が非常に高いと明らかにし、これを受けてNATO＝北大西洋条約機構は警戒する姿勢を…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798234560
-            },
-            {
-              "title": "「クリスマス停戦」終了 激しい戦闘の再開懸念も",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261226de97922",
-              "summary": "クリスマスにあわせたロシアとウクライナの一時的な停戦は日本時間の26日午前6時すぎに期限を迎えて終了しました。双方は相手側に停戦違反があったと非難していて激しい戦闘の再開も懸念されます。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798233540
-            },
-            {
-              "title": "キーウでクリスマスのパレード「平穏な時間を最大限楽しむ」",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261226de97937",
-              "summary": "ロシアとの一時的な停戦が2日目を迎えたウクライナの首都キーウでは伝統的な装いでクリスマスを祝うパレードが行われ、市民の間からはつかの間の停戦を喜ぶ声が聞かれました。",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798218900
             }
           ]
         },
@@ -4115,23 +4043,39 @@
           "name": "BBC World",
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
           "status": "ok",
-          "updated": 1798802169,
+          "updated": 1798829769,
           "articles": [
             {
-              "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+              "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+              "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+              "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798827482
+            },
+            {
+              "title": "Inside Havana shipyard targeted by US strikes",
+              "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+              "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798823558
+            },
+            {
+              "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
               "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
               "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
               "image": "",
               "source": "BBC World",
-              "published": 1798801409
+              "published": 1798820565
             },
             {
-              "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-              "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-              "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+              "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+              "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+              "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
               "image": "",
               "source": "BBC World",
-              "published": 1798800097
+              "published": 1798814395
             },
             {
               "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
@@ -4282,8 +4226,32 @@
           "name": "AUTOMATON",
           "url": "https://automaton-media.com/feed/",
           "status": "ok",
-          "updated": 1798802169,
+          "updated": 1798829769,
           "articles": [
+            {
+              "title": "ゲーム好きなら知っときたい。AUTOMATONライター陣が密かに推す「2027年期待の新作ゲーム」14選",
+              "link": "https://automaton-media.com/articles/columnjp/20270101-488095/",
+              "summary": "本稿では、年末年始企画第8弾としてAUTOMATONライター陣が「期待を寄せているけど、知名度が低そうな2027年の新作ゲーム」をピックアップ。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798797680
+            },
+            {
+              "title": "『エルデンリング』実写映画版の監督、ゲームが好きすぎてキャスト陣を集め「実演プレイ会」していた。7周遊んだ強火ファン、まずは“原作の布教”から",
+              "link": "https://automaton-media.com/articles/newsjp/20270101-488088/",
+              "summary": "ゲーム好きで知られる『エルデンリング』実写映画版の監督は、撮影前に出演者たちを集めて原作を実演プレイしていたという。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798792385
+            },
+            {
+              "title": "2026年のAUTOMATONで「特に読まれた新作ゲーム記事」紹介。逆立ちイライラ登山に最大50人そり遊びマルチ、年末年始に遊べる21作品",
+              "link": "https://automaton-media.com/articles/newsjp/20270101-487624/",
+              "summary": "反響の大きかったゲーム紹介記事を中心に毎週ピックアップする「Weekly Games」。年末年始版となる本稿では、21本の“今すぐ遊べる話題作”を紹介する。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798785328
+            },
             {
               "title": "Steamではここ最近「1日平均160本」も新作ゲームが出ていた。過半数がAI使用を開示、激変の3か月",
               "link": "https://automaton-media.com/articles/newsjp/20270101-488077/",
@@ -4707,30 +4675,6 @@
               "image": "",
               "source": "AUTOMATON",
               "published": 1798339311
-            },
-            {
-              "title": "スタイリッシュ荒ぶりリズムゲーム『UNBEATABLE』24時間限定で無料配布中、Epic Gamesストアにて。定価3200円の高評価ゲーム",
-              "link": "https://automaton-media.com/articles/newsjp/20261227-487324/",
-              "summary": "Epic Gamesストアにて12月27日、『UNBEATABLE』の無料配布が開始された。配布期間は12月28日午前1時まで。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798300854
-            },
-            {
-              "title": "『Escape from Tarkov』シーズン2まもなく開幕、舞台は青ヘル「国連軍」が支配する“if世界”。新マップに新ボス、「歩きながら弾込め」など新要素も",
-              "link": "https://automaton-media.com/articles/newsjp/20261226-487309/",
-              "summary": "Battlestate Gamesは12月26日、『Escape from Tarkov』のシーズン2「UNTAR Control」に向けたサーバーメンテナンスを開始した。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798282422
-            },
-            {
-              "title": "​おまけだけど、やっぱり嬉しい、喜び方もいろいろ。AUTOMATONライター陣が選ぶ「2026年で一番嬉しかった実績（トロフィー）」 大賞",
-              "link": "https://automaton-media.com/articles/columnjp/automaton-awards-2026-trophy-20261226-487255/",
-              "summary": "本稿では、年末企画第1弾としてAUTOMATONライター陣が「今年一番嬉しかった実績」をピックアップ。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798277670
             }
           ]
         },
