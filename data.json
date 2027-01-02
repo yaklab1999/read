@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": 1798829771,
+  "updated": 1798850787,
   "categories": [
     {
       "id": "ai",
@@ -11,8 +11,24 @@
           "name": "ITmedia AI＋",
           "url": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
           "status": "ok",
-          "updated": 1798771660,
+          "updated": 1798850785,
           "articles": [
+            {
+              "title": "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは",
+              "link": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+              "summary": "ビジネスを支えるAIへの投資をどう判断すればよいのか。実は、AI投資は「4つの問い」で整理できる。AIの価値や成果をつぶさない、投資の鍵とは。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798844400
+            },
+            {
+              "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+              "link": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+              "summary": "生成AIやAIエージェントが急速に浸透する一方、実務上のさまざまな課題が噴出した2026年。テクノロジーに対する期待と懸念が交錯する中、2027年は何を目指すべきなのでしょうか。",
+              "image": "",
+              "source": "ITmedia AI＋",
+              "published": 1798833600
+            },
             {
               "title": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
               "link": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
@@ -156,22 +172,6 @@
               "image": "",
               "source": "ITmedia AI＋",
               "published": 1798498800
-            },
-            {
-              "title": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」 1300社調査で判明",
-              "link": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html",
-              "summary": "LightResearchが1300社を対象に実施した調査によると、中堅・中小企業のAIエージェント活用では、活用方法が分からないことよりも、利用者が一部に限られることが課題になっている。利用が全社に広がらない原因はどこにあるのか。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798498800
-            },
-            {
-              "title": "ダイキン「問い合わせ仕分け」に限界 年間4000件をオラクルのAIでどうさばく？",
-              "link": "https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/",
-              "summary": "ダイキン工業の化学事業部には、海外から年間約4000件の問い合わせが寄せられる。翻訳や要約、企業調査にかかる作業をAIで効率化し、関連工数を月間約75時間削減した。",
-              "image": "",
-              "source": "ITmedia AI＋",
-              "published": 1798495200
             }
           ]
         },
@@ -834,8 +834,16 @@
           "name": "NHK 経済",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat5.xml",
           "status": "ok",
-          "updated": 1798829768,
+          "updated": 1798850784,
           "articles": [
+            {
+              "title": "ことしの日本経済 緩やかな成長見通し 個人消費は見方分かれる",
+              "link": "https://news.web.nhk/newsweb/na/nd-20270101de00168",
+              "summary": "ことし・2027年の日本経済について、民間エコノミストの予測では、企業の設備投資がけん引する形で緩やかな成長が続く見通しです。一方、個人消費の強さについては見方が分かれていて、賃上げなどを通じて力強い…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798834560
+            },
             {
               "title": "日本郵便 はがきの料金を85円から120円に値上げへ 10月にも",
               "link": "https://news.web.nhk/newsweb/na/nd-20270101de99989",
@@ -1983,7 +1991,7 @@
           "name": "Car Watch",
           "url": "https://car.watch.impress.co.jp/data/rss/1.0/car/feed.rdf",
           "status": "ok",
-          "updated": 1798771660,
+          "updated": 1798850785,
           "articles": [
             {
               "title": "マツダの新型「CX-5」の乗り味は“Zoom Zoom”なのか？ 改めてロングドライブで再確認してみた",
@@ -2120,14 +2128,6 @@
               "image": "",
               "source": "Car Watch",
               "published": 1798188824
-            },
-            {
-              "title": "いすゞA&Sが「クオン」のカスタム車を提案 「東京オートサロン2027」出展概要発表",
-              "link": "https://car.watch.impress.co.jp/docs/news/2168201.html",
-              "summary": "いすゞ自動車のグループ会社であるいすゞA&Sは12月25日、「東京オートサロン2027」（幕張メッセ：2027年1月15日～17日開催）の出展概要を発表。会場では、UDトラックスの大型トラック「クオン」のトラクタをベースにしたカスタム車をはじめ、計4台の車両が初公開される。",
-              "image": "",
-              "source": "Car Watch",
-              "published": 1798187990
             }
           ]
         },
@@ -2558,8 +2558,24 @@
           "name": "Motor1 Technology",
           "url": "https://www.motor1.com/rss/category/technology/",
           "status": "ok",
-          "updated": 1798698981,
+          "updated": 1798850784,
           "articles": [
+            {
+              "title": "GM Envisions A Steering Wheel With Interchangeable Controls",
+              "link": "https://www.motor1.com/news/820561/gm-steering-wheel-patent-wheelchair/",
+              "summary": "GM’s patent imagines control pucks and replaceable grips that move between the steering wheel, cabin mounts, and a wheelchair joystick.",
+              "image": "",
+              "source": "Motor1 Technology",
+              "published": 1798844400
+            },
+            {
+              "title": "China's Flying Car Dream Just Hit A Major Roadblock",
+              "link": "https://www.motor1.com/news/820595/xpeng-aridge-job-cuts-certification/",
+              "summary": "Aridge denies large-scale layoffs while the X3-F misses its 2026 target and engineers pivot toward the six-seat A868 program.",
+              "image": "",
+              "source": "Motor1 Technology",
+              "published": 1798830000
+            },
             {
               "title": "Renault Rules Out Range Extenders For Its Smallest EVs",
               "link": "https://www.motor1.com/news/820407/renault-range-extender-plans-small/",
@@ -2703,22 +2719,6 @@
               "image": "",
               "source": "Motor1 Technology",
               "published": 1796389200
-            },
-            {
-              "title": "Ford's $29,000 Fathom Will Have Hands-Free Driving. But It May Require A Subscription",
-              "link": "https://www.motor1.com/news/817683/ford-fathom-hands-free-driving-subscription/",
-              "summary": "Ford is bringing hands-free driving to the new Fathom pickup when it launches next year, but it could cost you extra every month.",
-              "image": "",
-              "source": "Motor1 Technology",
-              "published": 1796311018
-            },
-            {
-              "title": "Mercedes-Benz Is Bringing Meta's AI Glasses Into Its Cars",
-              "link": "https://www.motor1.com/news/817452/mercedes-benz-meta-ai-glasses/",
-              "summary": "Audio from Meta AI glasses links with MB.OS models so navigation, calls, and messages stay private while music fills the Mercedes-Benz cabin.",
-              "image": "",
-              "source": "Motor1 Technology",
-              "published": 1796199031
             }
           ]
         }
@@ -3013,8 +3013,16 @@
           "name": "designboom",
           "url": "https://www.designboom.com/feed/",
           "status": "ok",
-          "updated": 1798829769,
+          "updated": 1798850785,
           "articles": [
+            {
+              "title": "yilin wu catches passing clouds and gives them shape to stay",
+              "link": "https://www.designboom.com/art/yilin-wu-passing-clouds-shape-ceramics-clay-interview/",
+              "summary": "inspired by everyday encounters with the sky, the artist translates fleeting cloud formations into ceramic sculptures and unconventional plant vessels, giving physical form to moments that would otherwise disappear.\nThe post yilin wu catches passing clouds and gives them shape to stay appeared first on designboom.",
+              "image": "https://www.designboom.com/wp-content/uploads/2026/12/yilin-wu-passing-clouds-shape-ceramics-clay-designboom-700-500x400-22b08q85r654.jpg",
+              "source": "designboom",
+              "published": 1798839340
+            },
             {
               "title": "self-locking oyster-shell bioconcrete modules form artificial coral reef system in china’s waters",
               "link": "https://www.designboom.com/design/self-locking-oyster-shell-bioconcrete-modules-artificial-coral-reef-system-china-waters-chengjun-li/",
@@ -3086,14 +3094,6 @@
               "image": "https://www.designboom.com/wp-content/uploads/2026/12/naked-bath-all-same-yuval-zohar-japan-onsen-culture-sauna-channel-film-interview-designboom-700-500x400-22b08q85r310.jpg",
               "source": "designboom",
               "published": 1798629323
-            },
-            {
-              "title": "ROAR brings neuroscience design, spatial rhythm and chicago heritage to law office",
-              "link": "https://www.designboom.com/readers/roar-white-case-law-office-chicago-interior-design/",
-              "summary": "spanning three LEED gold floors, ROAR blends spatial rhythm with chicago’s parks, rail, and jazz heritage for white & case.\nThe post ROAR brings neuroscience design, spatial rhythm and chicago heritage to law office appeared first on designboom.",
-              "image": "https://www.designboom.com/wp-content/uploads/2026/12/roar-white-case-law-office-chicago-interior-design-designboom700-500x400-22b08q85r613.jpg",
-              "source": "designboom",
-              "published": 1798624800
             }
           ]
         }
@@ -3108,8 +3108,56 @@
           "name": "CoinPost",
           "url": "https://coinpost.jp/?feed=rss2",
           "status": "ok",
-          "updated": 1798802169,
+          "updated": 1798850786,
           "articles": [
+            {
+              "title": "アダム・バック、米政府の早急な暗号移行勧告受けビットコインの長期保管に2段構えの新署名を提案",
+              "link": "https://coinpost.jp/?p=754082",
+              "summary": "ブロックストリームのアダム・バックCEOが、米政府機関（NSA・NISTなど）の暗号技術の移行声明を受け、ビットコインの長期保管に向けた対策を示した。より強固な署名方式へ切り替え、量子コンピュータに強い署名を予備に備えるよう推奨した。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798844416
+            },
+            {
+              "title": "イーサリアム財団研究者、一部の楕円曲線暗号をAI活用で従来より効率的に解読できると推計",
+              "link": "https://coinpost.jp/?p=754075",
+              "summary": "イーサリアム財団の研究者サンソ氏は、楕円曲線暗号の一部で、公開鍵から秘密鍵を割り出すAI活用の解読法が、従来の最良手法より少ない計算で済むと推計した。ビットコインやイーサリアムのウォレットが使う曲線には言及していない。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798843200
+            },
+            {
+              "title": "イーサリアム、2027年上半期の導入を目指す量子対策の負荷試験を開始",
+              "link": "https://coinpost.jp/?p=754076",
+              "summary": "イーサリアムの量子コンピュータ対策を検証するテストネット「orb-devnet-2」が稼働した。ブロックを承認する投票を段階的に4倍へ増やし、一部のブロック提案を2秒遅らせて、ネットワークの処理能力を調べている。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798840202
+            },
+            {
+              "title": "バイナンス、改ざんサイトを開くだけで不正ログインの恐れがあるiPhone攻撃に注意喚起",
+              "link": "https://coinpost.jp/?p=754077",
+              "summary": "バイナンスは2日、iOSの脆弱性を突く攻撃ツールの公表を受け、iPhoneとiPadの即時更新を呼びかけた。細工されたサイトを開くだけでログイン済みのデータを盗まれ、仮想通貨口座に侵入される恐れがある。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798839604
+            },
+            {
+              "title": "ビットコインの2027年高値、米金融政策と量子対策次第で最大9万9000ドルか＝CryptoQuant",
+              "link": "https://coinpost.jp/?p=754078",
+              "summary": "仮想通貨分析企業CryptoQuantは、ビットコインの2027年の高値を7万4,000ドルから9万9,000ドルと予想した。米国の利上げ観測が和らぎ、量子コンピュータ対策で合意できれば、9万ドル台に届く可能性があると見ている。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798838406
+            },
+            {
+              "title": "ストラテジーのビットコイン保有量、2026年に18万2500BTC増加し発行上限の4％超に",
+              "link": "https://coinpost.jp/?p=754079",
+              "summary": "米ストラテジーのビットコイン保有量は2026年に計18万2,500BTC増え、85万5,000BTCに達した。増加分は年間採掘量を上回ったが、株式数の増加により1株あたりの保有量は9.6％減った。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798836608
+            },
             {
               "title": "2027年のビットコイン、「供給よりも需要」が価格を左右する可能性＝フィデリティ",
               "link": "https://coinpost.jp/?p=750862",
@@ -3189,54 +3237,6 @@
               "image": "",
               "source": "CoinPost",
               "published": 1798606843
-            },
-            {
-              "title": "仮想通貨の時価総額TOP20と国内発トークン、2026年の騰落率まとめ",
-              "link": "https://coinpost.jp/?p=753103",
-              "summary": "米上院でのクラリティー法案審議入り採決失敗、米中間選挙、AI・量子リスクへの懸念の高まりなどがあった2026年。本記事では同年の時価総額上位銘柄と国内発プロジェクトの仮想通貨の年間騰落率をまとめている。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798596054
-            },
-            {
-              "title": "2027年のビットコイン価格、6〜9万ドルで推移と予想＝コインシェアーズ",
-              "link": "https://coinpost.jp/?p=750466",
-              "summary": "コインシェアーズが2027年の仮想通貨市場展望レポートを発表。ビットコインの価格予想や、資産トークン化が投資家に与えるリターン、クラリティー法案などについて見解を示した。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798588807
-            },
-            {
-              "title": "ビットコイン量子対策、ウォレット間の署名前データ規格に草案",
-              "link": "https://coinpost.jp/?p=754034",
-              "summary": "ビットコインの量子対策「BIP-360」に対応するウォレット規格の草案が28日に公開された。既存ソフトの検証で判明した読み取り拒否などを避けるため、署名前データの共通形式「PSBT」に専用の2項目を設ける。草案の内容と現在の段階を伝える。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798552819
-            },
-            {
-              "title": "ビットコインは「失われた10年」か、価格は極めて割安＝ビットワイズ幹部",
-              "link": "https://coinpost.jp/?p=754016",
-              "summary": "ビットワイズのドラゴシュ氏が、ビットコインの「失われた10年」入りの可能性を指摘した。国家の準備資産採用の遅れや量子リスクを挙げる一方、複数のモデルは「極めて割安」を示すと分析している。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798551021
-            },
-            {
-              "title": "アルト86銘柄の過半が半値以下、HYPE除くとBTC下回る＝SoSoValue",
-              "link": "https://coinpost.jp/?p=754019",
-              "summary": "SoSoValueは28日、2026年初めにアルトコイン86銘柄へ同額ずつ投資した場合の検証結果を公表した。46銘柄が半値以下となり、1万ドルは5,813ドルに減少。HYPEを除くとビットコインの成績を下回る。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798549209
-            },
-            {
-              "title": "メタプラネット、ビットコインが貯まるクレジットカードを提供へ",
-              "link": "https://coinpost.jp/?p=754038",
-              "summary": "メタプラネットがビットコイン還元型クレジットカード「METAPLANETカード」の提供予定を発表。発行元のナッジには子会社を通じて出資する。事前登録は29日に開始したが、還元率や年会費は未定。還元の仕組みと各社の役割を整理する。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798534834
             }
           ]
         },
@@ -3244,8 +3244,24 @@
           "name": "Cointelegraph Japan",
           "url": "https://jp.cointelegraph.com/rss",
           "status": "ok",
-          "updated": 1798829769,
+          "updated": 1798850785,
           "articles": [
+            {
+              "title": "リップルの10億XRP、元日夜にロック解除 最初の5億枚の後は下落、残り5億枚の後は上昇",
+              "link": "https://cointelegraph.jp/markets/xrp-ripple-1-billion-escrow-release-price-reversed-january-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "元日午前9時に解除できるようになった10億XRP。最初の5億枚が動いたのは午後8時50分だった。5億枚ずつ、2回に分けて外れたロックの前後で相場を追うと、円建てでもドル建てでも値動きが逆転した。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798845360
+            },
+            {
+              "title": "ビットコイン、5万ドルを割って年越し 2026年は43.6％安、12月だけで17.2％下落",
+              "link": "https://cointelegraph.jp/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "大みそかに一時5万1000ドル（約829万円）を超えたビットコインは、年末の数時間で5万ドル（約812万円）を割り込んだ。年明けには、今度はこの節目が上値を抑え始めた。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798841040
+            },
             {
               "title": "ビットコインの送金手数料 値上がりを歓迎する保有者がいる理由",
               "link": "https://cointelegraph.jp/magazine/bitcoins-long-term-security-budget-problem-impending-crisis-or-fud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3469,22 +3485,6 @@
               "image": "",
               "source": "Cointelegraph Japan",
               "published": 1798710420
-            },
-            {
-              "title": "ポリゴンのステーブルコイン送金、年間1兆ドル突破 件数の約9割は100ドル未満",
-              "link": "https://cointelegraph.jp/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "ポリゴンで今年、ステーブルコインの送金額が1兆ドル（約162兆円）を超えた。中南米などで決済への採用が進む一方、予測市場ポリマーケットだけでも13億5000万件の取引があった。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798707240
-            },
-            {
-              "title": "ブラジルの暗号資産取引所がサービス停止 15チェーンで約670万ドル流出か、調査会社が推計",
-              "link": "https://cointelegraph.jp/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "ブラジル・ビットコインのウォレットで異常が見つかった。分析会社によると、最初に警報が出た後にも約250万ドル（約4億円）が外部に移った。取引所は損失額を公表していない。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798705260
             }
           ]
         }
@@ -3499,8 +3499,32 @@
           "name": "NHK 国際",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
           "status": "ok",
-          "updated": 1798829769,
+          "updated": 1798850785,
           "articles": [
+            {
+              "title": "アメリカとイスラエルがイランを攻撃 イランはミサイルで反撃",
+              "link": "https://news.web.nhk/newsweb/na/nd-20270102de00263",
+              "summary": "アメリカのトランプ大統領は、イランに対して大規模な攻撃を行ったと明らかにしました。イラン側は報復攻撃を行うとみられ、さらなる戦闘の激化やエネルギー市場などへの影響が懸念されます。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798849443
+            },
+            {
+              "title": "ロシアとウクライナ 年末年始の停戦 双方が違反主張して終了",
+              "link": "https://news.web.nhk/newsweb/na/nd-20270102de00205",
+              "summary": "ロシアとウクライナの年末年始にあわせた48時間の停戦は、日本時間の2日朝、終了しました。双方が相手の違反行為があったと主張し、反撃を行ったと明らかにしていて、激しい戦闘が再開することも懸念されます。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798839279
+            },
+            {
+              "title": "【詳細】ロシア ウクライナに軍事侵攻（1月1日の動き）",
+              "link": "https://news.web.nhk/newsweb/na/nd-20261125de81129",
+              "summary": "ロシアによるウクライナに対する軍事侵攻が続いています。\nウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる1日（日本時間）の動きを随…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798835037
+            },
             {
               "title": "トランプ政権 カナダ製自動車の追加関税を35％に引き上げへ",
               "link": "https://news.web.nhk/newsweb/na/nd-20270101de00135",
@@ -4043,8 +4067,24 @@
           "name": "BBC World",
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
           "status": "ok",
-          "updated": 1798829769,
+          "updated": 1798850785,
           "articles": [
+            {
+              "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+              "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+              "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798846966
+            },
+            {
+              "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+              "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+              "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798842053
+            },
             {
               "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
               "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
@@ -4062,28 +4102,12 @@
               "published": 1798823558
             },
             {
-              "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-              "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-              "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798820565
-            },
-            {
               "title": "As war drags on, what are Russians' hopes and fears for 2027?",
               "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
               "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
               "image": "",
               "source": "BBC World",
               "published": 1798814395
-            },
-            {
-              "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-              "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-              "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798784023
             },
             {
               "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -4196,14 +4220,6 @@
               "image": "",
               "source": "BBC World",
               "published": 1798635754
-            },
-            {
-              "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-              "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-              "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798619119
             },
             {
               "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
