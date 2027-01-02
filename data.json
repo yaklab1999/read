@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": 1798850787,
+  "updated": 1798876054,
   "categories": [
     {
       "id": "ai",
@@ -834,8 +834,40 @@
           "name": "NHK 経済",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat5.xml",
           "status": "ok",
-          "updated": 1798850784,
+          "updated": 1798876051,
           "articles": [
+            {
+              "title": "2027年 原発めぐる動き 島根原発3号機の審査は 泊原発再稼働は",
+              "link": "https://news.web.nhk/newsweb/na/nd-20270102de00442",
+              "summary": "ことしは、松江市に建設中の中国電力島根原子力発電所3号機が原子力規制委員会の審査に合格する見通しになっているほか、北海道電力が泊原発3号機の年内の再稼働を目指していて、原発をめぐる動きが注目されます。",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798873334
+            },
+            {
+              "title": "ペルシャ湾周辺でのタンカー接岸禁止へ イラン革命防衛隊",
+              "link": "https://news.web.nhk/newsweb/na/nd-20270102de00430",
+              "summary": "イランの革命防衛隊は2日、「現地時間の2日午後5時（日本時間の2日午後10時半）から、ペルシャ湾とオマーン湾の沿岸にある石油ターミナルへのタンカーの接岸を禁止する」としたうえで「違反した石油ターミナル…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798869540
+            },
+            {
+              "title": "デパートで初売り始まる 食品の福袋を増やす 物価高続くなか",
+              "link": "https://news.web.nhk/newsweb/na/nd-20270102de00356",
+              "summary": "都内の一部のデパートでは新春恒例の「初売り」が始まり、物価高が続くなか食品の福袋などを買い求める多くの人でにぎわっています。",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798863512
+            },
+            {
+              "title": "【エネルギー価格に影響は】アメリカとイスラエルがイラン攻撃",
+              "link": "https://news.web.nhk/newsweb/na/nd-20270102de00368",
+              "summary": "アメリカとイスラエルがイランに対して大規模な攻撃を行ったと明らかにしたことで、今後イラン側によるホルムズ海峡を航行する船舶への攻撃がいっそう激化したり、海峡を避けて原油を輸送するルートのパイプラインな…",
+              "image": "",
+              "source": "NHK 経済",
+              "published": 1798860939
+            },
             {
               "title": "ことしの日本経済 緩やかな成長見通し 個人消費は見方分かれる",
               "link": "https://news.web.nhk/newsweb/na/nd-20270101de00168",
@@ -1991,8 +2023,16 @@
           "name": "Car Watch",
           "url": "https://car.watch.impress.co.jp/data/rss/1.0/car/feed.rdf",
           "status": "ok",
-          "updated": 1798850785,
+          "updated": 1798876052,
           "articles": [
+            {
+              "title": "スズキの「e SKY」で一般道を走ったら、ユーザーに寄り添うような優しい軽バッテリEVだった",
+              "link": "https://car.watch.impress.co.jp/docs/news/impression/2168618.html",
+              "summary": "ガソリン軽ユーザーが違和感なく、これまでの運転感覚を変えることなく、スムーズにEV（電気自動車）へ乗り替えられる軽EVとして誕生した、スズキ「e SKY」。2026年10月に発表、11月に発売されてからあっという間に受注台数4000台超となり、当初の月販目標1000台を大きく上まわる大健闘を見せている。すでに2026年8月にクローズドコースでプロトタイプに試乗し、その実力を実感してはいるが、だからこそ一般道で試乗する機会を心待ちにしていた。過去の経験から、クローズドコースは路面状態が安定しているため、そこでよいと感じても一般道で同じように感じるとは限らないからだ。",
+              "image": "",
+              "source": "Car Watch",
+              "published": 1798851600
+            },
             {
               "title": "マツダの新型「CX-5」の乗り味は“Zoom Zoom”なのか？ 改めてロングドライブで再確認してみた",
               "link": "https://car.watch.impress.co.jp/docs/news/impression/2167866.html",
@@ -2112,22 +2152,6 @@
               "image": "",
               "source": "Car Watch",
               "published": 1798191696
-            },
-            {
-              "title": "カワサキ、「KLX230 DF」2027年モデル 価格は68万2000円",
-              "link": "https://car.watch.impress.co.jp/docs/news/2168235.html",
-              "summary": "カワサキモータースジャパンは、デュアルパーパスモデル「KLX230 DF」の2027年モデルを2027年2月27日に発売する。価格は68万2000円。",
-              "image": "",
-              "source": "Car Watch",
-              "published": 1798189377
-            },
-            {
-              "title": "パイオニアとCarUX、「CES2027」に共同出展 両社の技術を融合したソリューションを一般公開するのは初",
-              "link": "https://car.watch.impress.co.jp/docs/news/2168165.html",
-              "summary": "パイオニアは12月25日、2027年1月6日～9日に米国ラスベガスで開催される「CES 2027」にCarUXと共同出展すると発表した。パイオニアが2025年12月にCarUXグループに加わって以来、両社の技術を組み合わせた車室内ソリューションを一般公開するのは初めて。",
-              "image": "",
-              "source": "Car Watch",
-              "published": 1798188824
             }
           ]
         },
@@ -2558,24 +2582,8 @@
           "name": "Motor1 Technology",
           "url": "https://www.motor1.com/rss/category/technology/",
           "status": "ok",
-          "updated": 1798850784,
+          "updated": 1798876052,
           "articles": [
-            {
-              "title": "GM Envisions A Steering Wheel With Interchangeable Controls",
-              "link": "https://www.motor1.com/news/820561/gm-steering-wheel-patent-wheelchair/",
-              "summary": "GM’s patent imagines control pucks and replaceable grips that move between the steering wheel, cabin mounts, and a wheelchair joystick.",
-              "image": "",
-              "source": "Motor1 Technology",
-              "published": 1798844400
-            },
-            {
-              "title": "China's Flying Car Dream Just Hit A Major Roadblock",
-              "link": "https://www.motor1.com/news/820595/xpeng-aridge-job-cuts-certification/",
-              "summary": "Aridge denies large-scale layoffs while the X3-F misses its 2026 target and engineers pivot toward the six-seat A868 program.",
-              "image": "",
-              "source": "Motor1 Technology",
-              "published": 1798830000
-            },
             {
               "title": "Renault Rules Out Range Extenders For Its Smallest EVs",
               "link": "https://www.motor1.com/news/820407/renault-range-extender-plans-small/",
@@ -2719,6 +2727,22 @@
               "image": "",
               "source": "Motor1 Technology",
               "published": 1796389200
+            },
+            {
+              "title": "Ford's $29,000 Fathom Will Have Hands-Free Driving. But It May Require A Subscription",
+              "link": "https://www.motor1.com/news/817683/ford-fathom-hands-free-driving-subscription/",
+              "summary": "Ford is bringing hands-free driving to the new Fathom pickup when it launches next year, but it could cost you extra every month.",
+              "image": "",
+              "source": "Motor1 Technology",
+              "published": 1796311018
+            },
+            {
+              "title": "Mercedes-Benz Is Bringing Meta's AI Glasses Into Its Cars",
+              "link": "https://www.motor1.com/news/817452/mercedes-benz-meta-ai-glasses/",
+              "summary": "Audio from Meta AI glasses links with MB.OS models so navigation, calls, and messages stay private while music fills the Mercedes-Benz cabin.",
+              "image": "",
+              "source": "Motor1 Technology",
+              "published": 1796199031
             }
           ]
         }
@@ -3108,8 +3132,40 @@
           "name": "CoinPost",
           "url": "https://coinpost.jp/?feed=rss2",
           "status": "ok",
-          "updated": 1798850786,
+          "updated": 1798876053,
           "articles": [
+            {
+              "title": "【2027年展望】JPモルガン・UBS・シタデル証券はAIをどう見る？",
+              "link": "https://coinpost.jp/?p=753223",
+              "summary": "JPモルガン・UBS・シタデル証券の2027年展望について、AI需要、投資リスク、利上げ予測の要点をまとめて解説する。着目点は異なるが、いずれもAIがもたらす変化を分析している。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798873227
+            },
+            {
+              "title": "「2027年にAIがサトシの正体を特定」、米資産運用大手F・テンプルトンが予測",
+              "link": "https://coinpost.jp/?p=754098",
+              "summary": "米資産運用大手フランクリン・テンプルトンは、2027年にAIがビットコイン創設者サトシ・ナカモトの正体を特定すると予測。判明後のビットコイン価格は一時下落した後、不確実性の解消で回復するとみている。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798866007
+            },
+            {
+              "title": "仮想通貨Starknet（スタークネット）の独自チェーン、量子・AIの脅威から資産を100年守る設計目指す",
+              "link": "https://coinpost.jp/?p=754083",
+              "summary": "Starknet（スタークネット）の独自チェーン「Starknet L1」について、開発企業StarkWareのCEOが安全設計の4原則を示した。量子コンピュータやAIの脅威に備える。STRKは過去7日間で約33％上昇した。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798857620
+            },
+            {
+              "title": "Delphi Digitalの2027年見通し 上半期は「リスクオフ」、長期は通貨価値希薄に注目",
+              "link": "https://coinpost.jp/?p=751315",
+              "summary": "ブロックチェーン調査企業Delphi Digitalが2027年の市場見通しを公開した。マクロモデルは2026年11月にリスクオフへ転じ、2027年前半は株式25%、仮想通貨ゼロの防御的配分を推奨する。長期では通貨価値の希薄化と予測市場の拡大に強気の見方を示した。",
+              "image": "",
+              "source": "CoinPost",
+              "published": 1798855222
+            },
             {
               "title": "アダム・バック、米政府の早急な暗号移行勧告受けビットコインの長期保管に2段構えの新署名を提案",
               "link": "https://coinpost.jp/?p=754082",
@@ -3205,38 +3261,6 @@
               "image": "",
               "source": "CoinPost",
               "published": 1798683623
-            },
-            {
-              "title": "量子対策加速の2026年、仮想通貨市場を重要ニュースから振り返る",
-              "link": "https://coinpost.jp/?p=752850",
-              "summary": "2026年は イラン攻撃や米上院でのクラリティー法案審議入り採決失敗、米中間選挙など、仮想通貨相場は米国の動向から大きな影響を受けた。本記事では、量子対策の加速など1年間の重要ニュースを振り返る。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798682444
-            },
-            {
-              "title": "米政府、銀行も使う暗号技術の期限を8年早め2027年末に ビットコインの方式も早期移行対象",
-              "link": "https://coinpost.jp/?p=754045",
-              "summary": "米国家安全保障局（NSA）など5機関が31日、早期移行すべき暗号技術4種類を示した。ビットコインやイーサリアムの署名方式も、名指しされていないが範囲に入る。銀行も使うP-256は、使用期限が8年早まり2027年末となった。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798681833
-            },
-            {
-              "title": "ブラックロック、2027年はAI活用企業に注目 ビットコインと金の分散効果に疑問符",
-              "link": "https://coinpost.jp/?p=750517",
-              "summary": "ブラックロックが2027年グローバル見通しを公表した。AIはインフラ構築から導入・活用の段階へ移り、米国株の投資判断をオーバーウェイトに引き上げた。3つの主要テーマと債券・分散投資の方針をまとめる。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798675212
-            },
-            {
-              "title": "モルガン・スタンレーの2027年見通し、AI投資の収益化とインフレが焦点",
-              "link": "https://coinpost.jp/?p=752432",
-              "summary": "米モルガン・スタンレーが2027年の市場見通しを公開した。世界経済は堅調な成長が続く一方、インフレとAI投資の収益化が焦点になると分析している。",
-              "image": "",
-              "source": "CoinPost",
-              "published": 1798606843
             }
           ]
         },
@@ -3244,8 +3268,40 @@
           "name": "Cointelegraph Japan",
           "url": "https://jp.cointelegraph.com/rss",
           "status": "ok",
-          "updated": 1798850785,
+          "updated": 1798876052,
           "articles": [
+            {
+              "title": "自分が死んだらビットコインはどうなる？ 遺言があっても家族が受け取れないケース",
+              "link": "https://cointelegraph.jp/magazine/bitcoin-inheritances-a-guide-for-heirs-and-the-not-yet-dead?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "「ビットコインは子どもに残す」。そう書き残しても、肝心の保管場所を本人しか知らなかったらどうなるか。取引所に預けた場合と、自分で管理していた場合とで、家族が最初にぶつかる壁は違う。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798868940
+            },
+            {
+              "title": "米ビットコイン現物ETF、初の年間純流出 2026年は72億9000万ドル、10月末までの流入超が一転",
+              "link": "https://cointelegraph.jp/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "米ビットコイン現物ETFは2026年10月末まで流入超だった。11月に過去最大の資金流出を記録し、年間では72億9000万ドル（約1兆1844億円）の流出超に転じた。ファンド別で最も資金が流出したのはグレースケールのGBTCだった。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798863360
+            },
+            {
+              "title": "スペースX株トークン、元日夜の売買代金はエヌビディアの44倍 約5370万円の半分超がわずか2分に集中",
+              "link": "https://cointelegraph.jp/markets/spacex-stock-token-turnover-44-times-nvidia-new-year-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "米株式市場が休みの元日夜、クラーケンでスペースX株トークンの売買が急増した。午後9時からの3時間で531件が成立。うち286件は、最初の取引からわずか2分間に集中した。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798856880
+            },
+            {
+              "title": "Relayで1090万ドル流出か 全対応チェーンで一時停止、従来の入金先に送金しないよう要請",
+              "link": "https://cointelegraph.jp/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "summary": "異なるブロックチェーン間で暗号資産を移せるRelayが、元日に全対応チェーンでサービスを一時停止した。流出額は調査者の推計で1090万ドル（約17億7000万円）。運営側は従来の入金アドレスに送金しないよう呼びかけた。",
+              "image": "",
+              "source": "Cointelegraph Japan",
+              "published": 1798850580
+            },
             {
               "title": "リップルの10億XRP、元日夜にロック解除 最初の5億枚の後は下落、残り5億枚の後は上昇",
               "link": "https://cointelegraph.jp/markets/xrp-ripple-1-billion-escrow-release-price-reversed-january-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3453,38 +3509,6 @@
               "image": "",
               "source": "Cointelegraph Japan",
               "published": 1798719120
-            },
-            {
-              "title": "実家に忘れたビットコインが数百万ドルに 大学時代に1万ドルで買い、25歳で気づいた女性",
-              "link": "https://cointelegraph.jp/magazine/3-people-who-unexpectedly-became-crypto-millionaires-and-one-who-didnt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "卒業の日に受け取った茶封筒を、夫との会話でふと思い出した。ビットコインで思いがけず大金を手にした女性と、大学でもらったコインを10倍で売って喜んだ男性。その後の人生はどう変わったのか。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798716180
-            },
-            {
-              "title": "ビットコイン、70％上がっても2026年の高値に届かない 2027年末の価格を独自試算",
-              "link": "https://cointelegraph.jp/markets/bitcoin-2027-price-outlook-200-day-average-halving-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "ビットコインが10万ドル（約1625万円）を取り戻すには、足元の2倍以上に上がる必要がある。過去3回の半減期を控えた年の値動きを、現在の200日移動平均に当てはめると、届くのは1回だけだった。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798714380
-            },
-            {
-              "title": "BitMartで暗号資産の不正移転、被害総額は未公表 創業者と暫定清算人が管理責任を巡り対立",
-              "link": "https://cointelegraph.jp/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "8月から出金を待つ利用者がいる暗号資産取引所BitMartで、12月に資産の不正移転が相次いだ。ウォレットの鍵の引き渡しと移行の遅れを巡り、双方の主張が食い違っている。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798712760
-            },
-            {
-              "title": "コインベースのビットコイン無期限先物、清算機関の変更も 米裁判で争う「先物」と「スワップ」の違い",
-              "link": "https://cointelegraph.jp/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "summary": "米当局は暗号資産の無期限先物をスワップとしてすぐに上場し直せるとみる。一方、コインベースが利用する清算機関にはスワップを扱う認可がない。",
-              "image": "",
-              "source": "Cointelegraph Japan",
-              "published": 1798710420
             }
           ]
         }
@@ -3499,15 +3523,63 @@
           "name": "NHK 国際",
           "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml",
           "status": "ok",
-          "updated": 1798850785,
+          "updated": 1798876052,
           "articles": [
             {
-              "title": "アメリカとイスラエルがイランを攻撃 イランはミサイルで反撃",
+              "title": "【速報中】アメリカとイスラエル イランを攻撃 イラン側も報復",
               "link": "https://news.web.nhk/newsweb/na/nd-20270102de00263",
-              "summary": "アメリカのトランプ大統領は、イランに対して大規模な攻撃を行ったと明らかにしました。イラン側は報復攻撃を行うとみられ、さらなる戦闘の激化やエネルギー市場などへの影響が懸念されます。",
+              "summary": "アメリカとイスラエルは共同でイランへの大規模な攻撃を行ったと明らかにしました。\nイランはただちに報復としてアメリカやイスラエルの基地などに対しミサイル攻撃を開始し、戦闘の激化やエネルギー市場などへの影…",
               "image": "",
               "source": "NHK 国際",
-              "published": 1798849443
+              "published": 1798873506
+            },
+            {
+              "title": "ペルシャ湾周辺でのタンカー接岸禁止へ イラン革命防衛隊",
+              "link": "https://news.web.nhk/newsweb/na/nd-20270102de00430",
+              "summary": "イランの革命防衛隊は2日、「現地時間の2日午後5時（日本時間の2日午後10時半）から、ペルシャ湾とオマーン湾の沿岸にある石油ターミナルへのタンカーの接岸を禁止する」としたうえで「違反した石油ターミナル…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798869540
+            },
+            {
+              "title": "【デスク解説】アメリカとイスラエル イランに大規模攻撃",
+              "link": "https://news.web.nhk/newsweb/na/nd-20270102de00308",
+              "summary": "アメリカとイスラエルは共同でイランへの大規模な攻撃を行ったと明らかにしました。\nイランはただちに報復としてアメリカやイスラエルの基地などに対しミサイル攻撃を開始し、戦闘の激化やエネルギー市場などへの影…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798866506
+            },
+            {
+              "title": "米中央軍 イラン攻撃で“すべての爆弾の母”使用と発表",
+              "link": "https://news.web.nhk/newsweb/na/nd-20270102de00394",
+              "summary": "中東地域を管轄するアメリカ中央軍は1日、SNSへの投稿で、イランの革命防衛隊が使っているとする島に対し通常兵器で最大の破壊力を持つ爆弾を使用したと明らかにしました。",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798865040
+            },
+            {
+              "title": "トランプ大統領 モジタバ師の殺害は「五分五分 あるいは7対3」",
+              "link": "https://news.web.nhk/newsweb/na/nd-20270102de00392",
+              "summary": "アメリカのトランプ大統領は1日夜、有力紙ニューヨーク・タイムズの取材に対して、アメリカの攻撃目標はイランの最高指導者モジタバ師と革命防衛隊の総司令官がともに出席していたとみられる会合だったと明らかにし…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798864060
+            },
+            {
+              "title": "【エネルギー価格に影響は】アメリカとイスラエルがイラン攻撃",
+              "link": "https://news.web.nhk/newsweb/na/nd-20270102de00368",
+              "summary": "アメリカとイスラエルがイランに対して大規模な攻撃を行ったと明らかにしたことで、今後イラン側によるホルムズ海峡を航行する船舶への攻撃がいっそう激化したり、海峡を避けて原油を輸送するルートのパイプラインな…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798860939
+            },
+            {
+              "title": "キューバ アメリカが攻撃の施設を公開 製造無人機は“防衛用”",
+              "link": "https://news.web.nhk/newsweb/na/nd-20270102de00259",
+              "summary": "キューバ当局はアメリカの攻撃を受けた施設をメディアに公開し、一部の施設では無人機を製造していたことを認める一方、攻撃用ではないと主張しました。\n攻撃用無人機などの開発が脅威だとするアメリカ側の立場に根…",
+              "image": "",
+              "source": "NHK 国際",
+              "published": 1798857739
             },
             {
               "title": "ロシアとウクライナ 年末年始の停戦 双方が違反主張して終了",
@@ -4044,22 +4116,6 @@
               "image": "",
               "source": "NHK 国際",
               "published": 1798366380
-            },
-            {
-              "title": "【詳細】ロシア ウクライナに軍事侵攻（12月27日の動き）",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261111de74088",
-              "summary": "ロシアによるウクライナに対する軍事侵攻が続いています。\nウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライナ情勢をめぐる27日（日本時間）の動きを…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798349220
-            },
-            {
-              "title": "ゼレンスキー大統領 “ロシアが大規模攻撃を準備”",
-              "link": "https://news.web.nhk/newsweb/na/nd-20261227de98359",
-              "summary": "ウクライナでは、ロシアとの一時的な停戦の期間が終了したあと、首都キーウなどが攻撃を受けました。ゼレンスキー大統領は、ロシアが年末に向けて大規模攻撃を準備しているという認識を示し、事態の悪化を防ぐため、…",
-              "image": "",
-              "source": "NHK 国際",
-              "published": 1798315740
             }
           ]
         },
@@ -4067,15 +4123,47 @@
           "name": "BBC World",
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
           "status": "ok",
-          "updated": 1798850785,
+          "updated": 1798876052,
           "articles": [
             {
-              "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-              "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-              "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+              "title": "What we know about US and Israel's latest strikes on Iran",
+              "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+              "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
               "image": "",
               "source": "BBC World",
-              "published": 1798846966
+              "published": 1798876012
+            },
+            {
+              "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+              "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+              "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798872792
+            },
+            {
+              "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+              "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+              "summary": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798869682
+            },
+            {
+              "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+              "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+              "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798860533
+            },
+            {
+              "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+              "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+              "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+              "image": "",
+              "source": "BBC World",
+              "published": 1798857232
             },
             {
               "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
@@ -4108,14 +4196,6 @@
               "image": "",
               "source": "BBC World",
               "published": 1798814395
-            },
-            {
-              "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-              "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-              "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798776627
             },
             {
               "title": "South Africans turn to drones to help tackle sky-high crime rate",
@@ -4198,14 +4278,6 @@
               "published": 1798658266
             },
             {
-              "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-              "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-              "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-              "image": "",
-              "source": "BBC World",
-              "published": 1798656564
-            },
-            {
               "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
               "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
               "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
@@ -4242,8 +4314,40 @@
           "name": "AUTOMATON",
           "url": "https://automaton-media.com/feed/",
           "status": "ok",
-          "updated": 1798829769,
+          "updated": 1798876052,
           "articles": [
+            {
+              "title": "『白銀の城』次なるストーリー展開を示唆する隠しイベントが発見される。“眠り姫”モチーフと噂される少女の、謎の行動",
+              "link": "https://automaton-media.com/articles/newsjp/20270102-488165/",
+              "summary": "『白銀の城』にて、メインストーリー第一章のクリア後に、次章の展開を予感させる隠しイベントが用意されているようだ。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798868497
+            },
+            {
+              "title": "『パズドラ』放置ゲーム『タスクバー＆ドラゴンズ』継続的に“1万人”に遊ばれ、年末年始のSteamで存在感示す。山本Pは「TOP10入り」目指す宣言",
+              "link": "https://automaton-media.com/articles/newsjp/20270102-488158/",
+              "summary": "ガンホーが早期アクセス配信中の『タスクバー＆ドラゴンズ』が、年末年始にかけて多くのプレイヤーで賑わっている。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798861084
+            },
+            {
+              "title": "今回のSteamウィンターセールでは『バルダーズ・ゲート 3』『エルデンリング』が売上トップ2との調査報告。リリースから3年以上経っても売れまくり",
+              "link": "https://automaton-media.com/articles/newsjp/20270102-488139/",
+              "summary": "Alinea Analyticsは独自の分析に基づき、「Steam ウィンターセール 2026」開催期間中の1週間に、特に売上が好調だったゲームを発表した。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798855923
+            },
+            {
+              "title": "『スプラトゥーン』公式アカウントが投稿した動画に「4」という数字があると話題に。続編の匂わせか、集団幻覚か",
+              "link": "https://automaton-media.com/articles/newsjp/spla-20260102-488132/",
+              "summary": "任天堂は1月1日、スプラトゥーン公式アカウントに新年を祝う動画を投稿した。その動画に「4」の数字が含まれているのではとプレイヤーの間で騒ぎが巻き起こっている。",
+              "image": "",
+              "source": "AUTOMATON",
+              "published": 1798852489
+            },
             {
               "title": "ゲーム好きなら知っときたい。AUTOMATONライター陣が密かに推す「2027年期待の新作ゲーム」14選",
               "link": "https://automaton-media.com/articles/columnjp/20270101-488095/",
@@ -4659,38 +4763,6 @@
               "image": "",
               "source": "AUTOMATON",
               "published": 1798354083
-            },
-            {
-              "title": "『勝利の女神：NIKKE』公式PCランチャーが「管理外のドメイン」につながる現象発生、運営はさっそく調査対応へ。現時点では、セキュリティ上の脅威は確認されず",
-              "link": "https://automaton-media.com/articles/newsjp/20261227-487361/",
-              "summary": "『勝利の女神：NIKKE』の公式PCランチャーにおいて、一部機能で使用しているドメインのひとつが、運営の管理下にないと明らかになった。なお現時点では、セキュリティ上の脅威は確認されていないという。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798352616
-            },
-            {
-              "title": "雪の降る夜、少年たちは学校に火を放つ。記憶のかけらが繋がって、ふたりの“危うい関係”が描かれる短編ノベルゲーム『A Personal Winter』をもう遊んだか",
-              "link": "https://automaton-media.com/articles/special-column/20261227-487352/",
-              "summary": "『A Personal Winter』は物語が時系列に沿って展開されていくわけではない。描かれた断片的なエピソードの中では、少年たちの抱える危うさや、親密さなどが描かれている。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798351558
-            },
-            {
-              "title": "『ペルソナ３ リロード』が70％オフで約2300円。『サイレントヒル2』リメイク版は72％オフの約2400円といずれも最安値級。今週の高割引率PCゲーム",
-              "link": "https://automaton-media.com/articles/newsjp/20261227-487343/",
-              "summary": "本稿ではSteamにてここ1週間でセールが開始されたタイトルを紹介しているが、今週は「Steamウィンターセール」の開幕翌週。そのため観測範囲を先週にまで広げている。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798346554
-            },
-            {
-              "title": "東方二次創作“肉弾幕ごっこ”対戦アクション『東方肉弾幕』無料版が公開。小高和剛氏率いるトゥーキョーゲームスが、“クトゥルフ系の新作ゲーム”を手がける模様。今週の見逃せないゲーム記事7選",
-              "link": "https://automaton-media.com/articles/newsjp/20261227-487331/",
-              "summary": "今週のAUTOMATONにて反響の大きかったゲーム紹介系記事を中心に、7本の記事をピックアップ。今週は『東方肉弾幕』のほか、『Untangle The Internet』などが話題となった。",
-              "image": "",
-              "source": "AUTOMATON",
-              "published": 1798339311
             }
           ]
         },
@@ -4698,8 +4770,16 @@
           "name": "gamebiz",
           "url": "https://gamebiz.jp/feed.rss",
           "status": "ok",
-          "updated": 1798802170,
+          "updated": 1798876053,
           "articles": [
+            {
+              "title": "プレイフルマインドカンパニーが事業停止 破産手続開始の申し立てへ オンラインショップも営業停止",
+              "link": "https://gamebiz.jp/news/437401",
+              "summary": "キャラクターグッズなどの企画・販売を手掛けるプレイフルマインドカンパニーは、2026年12月30日をもって事業を停止したと発表した。近日中に裁判所に破産手続開始の申し立てを行う予定としている。\nこれに伴い、同社が運営するオンラインショップも営業を停止した。既に注文を受け付けた商品についても、未発送商品の発送はできない状況となっている。また、既に支払いを済ませた商品代金についても、現時点では同社…",
+              "image": "",
+              "source": "gamebiz",
+              "published": 1798875540
+            },
             {
               "title": "Cygamesは、『ウマ娘 プリティーダービー』で新育成ウマ娘が登場する「モーリス登場! プレミアムガチャ」を開催",
               "link": "https://gamebiz.jp/news/437400",
@@ -4851,14 +4931,6 @@
               "image": "",
               "source": "gamebiz",
               "published": 1798641060
-            },
-            {
-              "title": "WFS、『ヘブンバーンズレッド』で最⼤170連無料＆3,000クォーツをプレゼント！ 「ヘブバン迎春2027キャンペーンを開催︕",
-              "link": "https://gamebiz.jp/news/437329",
-              "summary": "ライトフライヤースタジオとKeyは、ドラマチックRPG『ヘブンバーンズレッド』において、2027年1 ⽉1⽇0:00から、「ヘブバン迎春2027キャンペーン」を開催することを発表した。期間中にログインした方に、お年⽟として3,000クォーツをプレゼント！ さらに、おみくじログインボーナスで最⼤100連、ビンゴミッションクリアで最⼤70連、あわせて最 ⼤170連のガチャを無料で引くことができる。ま…",
-              "image": "",
-              "source": "gamebiz",
-              "published": 1798632000
             }
           ]
         },
